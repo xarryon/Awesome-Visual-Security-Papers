@@ -6,7 +6,7 @@ const input = readFileSync(new URL('data.js',root),'utf8')
 const papers = JSON.parse(input.slice(input.indexOf('['),input.lastIndexOf(']')+1))
 const updated = process.argv[2] ?? '2026-12-30'
 assert(/^\d{4}-\d{2}-\d{2}$/.test(updated),'请使用 YYYY-MM-DD 格式的更新日期')
-const types = {d:'AI 生成检测', p:'隐私保护', w:'图像水印'}
+const types = {d:'AI视觉生成检测', p:'隐私保护', w:'视觉水印'}
 const clean = s => s.replaceAll('|','\\|').replaceAll('[','\\[').replaceAll(']','\\]').replaceAll('<','&lt;').replaceAll('>','&gt;')
 const link = (label,url) => '['+clean(label)+']('+url.replaceAll('(','%28').replaceAll(')','%29')+')'
 const key = s => s.toLowerCase().replace(/[^a-z0-9]/g,'')
@@ -30,42 +30,48 @@ const lines=[]
 const put=(...s)=>lines.push(...s)
 const anchor=k=>'<a name="'+k+'"></a>'
 const nav=(label,k)=>link(label,'#'+k)
-put('# PaperScope · 视觉安全论文库','',
-  '**AI 生成检测 · 隐私保护 · 图像水印**','',
-  '按会议和年份整理图像与视频安全研究，收录论文原文、作者公开的代码和可核对的会议来源。','',
-  '**'+papers.length+' 篇论文**　·　'+current.length+' 个会议　·　'+grouped.size+' 届　·　'+papers.filter(p=>p.code).length+' 条代码或项目链接　·　更新于 '+updated,'',
-  '**[在线检索论文](https://xarryon.github.io/Awesome-Visual-Security-Papers/)**　·　'+nav('会议目录','venues')+'　·　'+nav('收录说明','scope')+'　·　'+nav('补充论文','contribute'),'',
-  '| AI 生成检测 | 隐私保护 | 图像水印 |','| :--- | :--- | :--- |',
-  '| '+Object.keys(types).map(t=>'**'+counts(papers,t)+' 篇**').join(' | ')+' |',
+put('# 视觉安全论文库','',
+  '**本项目主要围绕 AI视觉生成检测 | 隐私保护 | 视觉水印 方向对以往顶会论文进行汇总**','',
+  '![视觉安全论文库：AI视觉生成检测、隐私保护、视觉水印](./visual-security.png)','',
+  '按会议和年份整理视觉安全研究，收录论文原文、作者公开的代码和可核对的会议来源，方便研究人员进行快速调研。','',
+  '更新于 '+updated+'　·　'+nav('会议目录','venues')+'　·　'+nav('收录说明','scope')+'　·　'+nav('补充论文','contribute'),'',
+  '| AI视觉生成检测 | 隐私保护 | 视觉水印 |','| :--- | :--- | :--- |',
   '| 生成图像与视频检测、深度伪造、篡改定位和溯源 | 人脸匿名化、身份保护、视觉数据与生成模型隐私 | 水印嵌入与检测、鲁棒性和版权追踪 |','')
-if(!grouped.has('acmmm2027'))put('> **[ACM MM 2027](https://2027.acmmm.org/) · 录用名单待公布**','>','> 会议将于 2027 年 11 月 8–12 日在香港举行。可先查看 '+nav('ACM MM 2026','acmmm2026')+' 的三个研究方向。','')
-put(anchor('venues'),'','## 会议目录','','点击年份列中的篇数可跳到对应会议。表中仅统计本库收录量，横线表示本库暂无该届记录。','',
+put(anchor('venues'),'','## 会议目录','','点击篇数定位到对应会议。展开会议后，再点击研究方向查看论文。横线表示本库暂无该届记录。','',
   '| 会议 | '+years.join(' | ')+' | 合计 |','| :--- | '+years.map(()=>':---:').join(' | ')+' | ---: |')
 for(const v of current){
   const cells=years.map(y=>{const k=key(v)+y;return grouped.has(k)?nav(String(grouped.get(k).length),k):'—'})
   put('| **'+v+'** | '+cells.join(' | ')+' | '+papers.filter(x=>x.venue===v).length+' |')
 }
-put('',anchor('scope'),'','## 收录说明','',
-  '每篇论文按主要方向计数一次，关键词可体现交叉研究。收录范围包括主会论文和正式数据集与评测赛道。各届覆盖程度不同，最终题名和作者信息以正式论文集为准。','',
-  '整理参考 [Awesome AIGC Image/Video Detection](https://github.com/ant-research/Awesome-AIGC-Image-Video-Detection)。题录来自各会议论文集、[CVF](https://openaccess.thecvf.com/)、[DBLP](https://dblp.org/)、[OpenReview](https://openreview.net/)、[Paper Copilot](https://github.com/papercopilot/paperlists)、[Still Coming Soon](https://github.com/Calvin1989/still-coming-soon) 和作者预印本。','',
-  anchor('contribute'),'','## 补充论文','','欢迎通过 Issue 或 Pull Request 补充论文。请附会议和年份、完整标题、作者、研究方向、论文链接及录用依据。如有公开代码，也欢迎一并提供。','')
-for(const y of years)for(const v of current){
+for(const y of years){
+ put('','## '+y,'')
+ for(const v of current){
   const k=key(v)+y,rows=grouped.get(k)
   if(!rows)continue
-  const tabs=Object.keys(types).filter(t=>counts(rows,t))
-  put('---','',anchor(k),'','## '+v+' '+y,'',
-    tabs.map(t=>nav(types[t]+' '+counts(rows,t)+' 篇',k+'-'+t)).join('　·　')+'　·　'+nav('回到会议目录','venues'),'')
-  for(const t of tabs){
-    put(anchor(k+'-'+t),'','### '+types[t]+' · '+counts(rows,t)+' 篇','','| 论文 | 关键词 | 资源 |','| :--- | :--- | :--- |')
-    for(const r of rows.filter(p=>p.topic===t)){
-      const res=[r.pdf&&link('PDF',r.pdf),r.code&&link('代码',r.code),r.source!==r.url&&link('出处',r.source)].filter(Boolean)
+  const title=v.replaceAll('&','&amp;')+' '+y
+  put(anchor(k),'','<details>','<summary><strong>'+title+'</strong>　·　'+rows.length+' 篇</summary>','')
+  for(const [t,label] of Object.entries(types)){
+    const subset=rows.filter(p=>p.topic===t)
+    put(anchor(k+'-'+t),'','<details>','<summary>　<strong>'+label+'</strong>　·　'+subset.length+' 篇</summary>','')
+    if(subset.length)put('| 论文 | 关键词 | 资源 |','| :--- | :--- | :--- |')
+    else put('本库尚未收录本届该方向的论文。')
+    for(const r of subset){
+      const res=[r.pdf&&link('PDF',r.pdf),r.code&&link('代码',r.code)].filter(Boolean)
       put('| '+link(r.title,r.url)+' | '+clean(r.tags.join('、'))+' | '+(res.join(' · ')||'—')+' |')
     }
-    put('')
+    put('','</details>','')
   }
+  put('</details>','')
+ }
+ put(nav('回到会议目录','venues'),'')
 }
-put(nav('回到会议目录','venues'),'')
+put(anchor('scope'),'','## 收录说明','',
+  '每篇论文按主要方向计数一次，关键词可体现交叉研究。收录范围包括主会论文和正式数据集与评测赛道。各届覆盖程度不同，最终题名和作者信息以正式论文集为准。','',
+  anchor('contribute'),'','## 补充论文','','欢迎通过 Issue 或 Pull Request 补充论文。请附会议和年份、完整标题、作者、研究方向、论文链接及录用依据。如有公开代码，也欢迎一并提供。','')
 const md=lines.join('\n')
+assert.equal((md.match(/^<details>$/gm)||[]).length,grouped.size*4)
+assert.equal((md.match(/^\| \[/gm)||[]).length,papers.length)
+assert(!md.includes('[出处]('))
 const anchors=[...md.matchAll(/<a name="([^"]+)"><\/a>/g)].map(m=>m[1])
 assert(new Set(anchors).size===anchors.length)
 for(const [,target] of md.matchAll(/\]\(#([^)]+)\)/g))assert(anchors.includes(target),'缺少锚点 '+target)

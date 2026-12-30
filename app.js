@@ -61,7 +61,7 @@ function draw(){
  }
 }
 new ResizeObserver(draw).observe($('wave'));draw();
-const topics={all:"全部主题",d:"AI 生成检测",p:"隐私保护",w:"图像水印"};
+const topics={all:"全部主题",d:"AI视觉生成检测",p:"隐私保护",w:"视觉水印"};
 const keys=['d','p','w'],data=window.PAPERS;
 const venues=[...new Set(data.map(x=>x.venue))],years=[...new Set([2027,...data.map(x=>x.year)])].sort((a,b)=>b-a);
 const order=['ACM MM','CVPR','ICCV','ECCV','NeurIPS','ICML','ICLR','AAAI','IJCAI','USENIX Security','ACM CCS','IEEE S&P','NDSS'];
@@ -71,7 +71,7 @@ const normalize=s=>String(s).normalize('NFKD').toLowerCase().replace(/\p{M}/gu,'
 function haystack(r){
  let s=[r.venue,aliases[r.venue]||'',r.year,r.title,r.authors,...r.tags,topics[r.topic]].join(' ').toLowerCase();
  if(r.topic==='d')s+=' aigc 生成式人工智能检测 ai生成检测';
- if(r.topic==='w'||/watermark/.test(s))s+=' watermark 图像水印';
+ if(r.topic==='w'||/watermark/.test(s))s+=' watermark 视觉水印 图像水印';
  if(r.topic==='p')s+=' privacy 隐私保护';
  for(const [re,label] of [[/deep.?fake|face forgery|伪造/,'deepfake 深伪 深度伪造 换脸'],[/diffusion/,'扩散模型'],[/video/,'视频'],[/image/,'图像 图片'],[/face|facial/,'人脸 面部'],[/localization/,'定位'],[/zero.shot/,'零样本'],[/benchmark|dataset/,'评测 基准 数据集'],[/anonym|de.ident/,'匿名化 去标识'],[/robust/,'鲁棒性'],[/explain/,'解释性'],[/training.free/,'免训练'],[/attribution/,'归因 溯源']])if(re.test(s))s+=' '+label;
  return normalize(s)+' '+normalize(r.venue+r.year)+' '+(r.venue==='ACM MM'?'mm'+r.year+' acmmm'+r.year:'')
@@ -80,7 +80,7 @@ const index=new Map(data.map(r=>[r.id,haystack(r)])), byId=new Map(data.map(r=>[
 let saved=new Set(),persist=true;
 try{saved=new Set(JSON.parse(localStorage.getItem('paperscope.saved.v1')||'[]').filter(id=>byId.has(id)))}catch{persist=false}
 const defaults=()=>({view:'papers',venue:'',year:'',topic:'all',q:''});
-let state=defaults(),expanded=new Set(),closed=new Set(),filtered=[],toastTimer;
+let state=defaults(),filtered=[],toastTimer;
 const form=$('search'),q=$('q'),dialog=$('dialog');
 function readHash(){
  const p=new URLSearchParams(location.hash.slice(1));state=defaults();
@@ -88,7 +88,7 @@ function readHash(){
  if(venues.includes(p.get('venue')))state.venue=p.get('venue');
  if(years.includes(+p.get('year')))state.year=p.get('year');
  if(keys.includes(p.get('topic')))state.topic=p.get('topic');
- state.q=p.get('q')||'';q.value=state.q;expanded.clear();closed.clear();render()
+ state.q=p.get('q')||'';q.value=state.q;render()
 }
 function storeHash(push=false){
  const p=new URLSearchParams();
@@ -96,7 +96,7 @@ function storeHash(push=false){
  try{history[push?'pushState':'replaceState'](null,'',p.size?'#'+p.toString():location.pathname+location.search)}catch{}
 }
 function change(patch,push=true){
- state={...state,...patch};q.value=state.q;expanded.clear();closed.clear();storeHash(push);render()
+ state={...state,...patch};q.value=state.q;storeHash(push);render()
 }
 function setView(view){change({...defaults(),view});window.scrollTo(0,0)}
 function parseQuery(s){
@@ -127,21 +127,35 @@ function paper(r){
  <div class="content">
  <h3><button class="paper-title" data-paper="${r.id}">${text(r.title)}</button></h3>
  <p class="authors" title="${text(r.authors)}">${text(r.authors)}</p>
- <div class="meta">${tags(r)}${link(r.url,icon('paper')+'论文','related','打开论文页面')}${r.code?link(r.code,icon('github')+'代码','related','查看代码仓库'):''}</div>
+ <div class="meta">${tags(r)}${r.pdf?link(r.pdf,icon('paper')+'PDF','related','打开论文 PDF'):''}${r.code?link(r.code,icon('github')+'代码','related','查看代码仓库'):''}</div>
  </div>${bookmark(r)}</article>`
 }
 function group([k,rows]){
- const open=expanded.has(k),fold=closed.has(k),n=rows.length,shown=open?n:6;
- const sums=keys.map(t=>`<button ${count(rows,t)?'':'disabled'} title="${topics[t]} · ${count(rows,t)} 篇" data-only="${t}" data-group="${text(k)}"><b class="${t}"></b>${topics[t]} ${count(rows,t)}</button>`).join('');
- return `<section class="group ${fold?'fold':''}" id="group-${rows[0].id}">
- <div class="group-head" data-fold="${text(k)}"><div class="group-title"><h2><button aria-expanded="${!fold}">${text(k)}</button></h2><small>${n} 篇</small></div>
- <div class="head-actions">${state.topic==='all'?`<div class="sum">${sums}</div>`:''}${icon('up')}</div></div>
- <div class="body">${rows.slice(0,shown).map(paper).join('')}${n>6?`<button class="more" data-expand="${text(k)}">${open?'收起列表':'查看其余 '+(n-6)+' 篇论文'} ${icon(open?'up':'down',16)}</button>`:''}</div></section>`
+ const sections=keys.filter(t=>state.topic==='all'||state.topic===t).map(t=>{
+   const papers=rows.filter(r=>r.topic===t);
+   return `<details class="track" data-track="${t}" data-ids="${papers.map(r=>r.id).join(' ')}">
+    <summary><span class="track-title ${t}">${icon(t,18)}${topics[t]}</span><span class="total">${papers.length} 篇</span>${icon('down',16)}</summary>
+    <div class="entries"></div></details>`
+ }).join('');
+ return `<details class="group" data-session="${text(k)}">
+  <summary class="group-head"><span class="group-title">${text(k)}</span><span class="total">${rows.length} 篇</span>${icon('down')}</summary>
+  ${sections}</details>`
 }
+// Only render the papers when their research direction is opened.
+$('results').addEventListener('toggle',e=>{
+ const box=e.target;
+ if(box.matches('.group')&&!box.open){
+   box.querySelectorAll('.track[open]').forEach(item=>item.open=false)
+ }
+ if(!box.matches('.track')||!box.open)return;
+ const list=box.querySelector('.entries');
+ const rows=box.dataset.ids.split(' ').filter(Boolean).map(id=>byId.get(id));
+ list.innerHTML=rows.length?rows.map(paper).join(''):'<p class="no-papers">本库暂无符合当前条件的论文。</p>'
+},true);
 function overview(groups,soon){
  const rows=groups.map(([k,a])=>`<tr><td><button data-jump="${text(k)}">${text(k)}</button></td>${keys.map(t=>`<td>${count(a,t)?`<button data-topic="${t}" data-jump="${text(k)}">${count(a,t)}</button>`:'–'}</td>`).join('')}<td><button data-jump="${text(k)}">${a.length}</button></td></tr>`).join('');
  return `<h2>会议总览</h2><p class="guide">点击会议或篇数查看论文。统计仅涵盖本库已收录的论文，每篇按一个主要方向计数。</p>
- <div class="table-wrap"><table><thead><tr><th>会议与年份</th><th>AI 生成检测</th><th>隐私保护</th><th>图像水印</th><th>合计</th></tr></thead><tbody>${soon?'<tr><td><button data-act="soon">ACM MM 2027</button></td><td colspan="4" class="pending"><button data-act="soon">录用名单待公布</button></td></tr>':''}${rows}</tbody></table></div>`
+ <div class="table-wrap"><table><thead><tr><th>会议与年份</th><th>AI视觉生成检测</th><th>隐私保护</th><th>视觉水印</th><th>合计</th></tr></thead><tbody>${soon?'<tr><td><button data-act="soon">ACM MM 2027</button></td><td colspan="4" class="pending"><button data-act="soon">录用名单待公布</button></td></tr>':''}${rows}</tbody></table></div>`
 }
 
 function render(){
@@ -155,7 +169,7 @@ function render(){
  $('topics').innerHTML=Object.entries(topics).map(([k,v])=>`<button data-topic="${k}" aria-pressed="${k===state.topic}">${icon(k)}${v}</button>`).join('');
  const soonScope=(!venue||venue==='ACM MM')&&!savedMode;
  const pending=soonScope&&year==='2027'&&!data.some(x=>x.venue==='ACM MM'&&x.year===2027);
- $('summary').innerHTML=savedMode?'收藏保存在当前浏览器，可按会议和主题检索或导出。':`汇集 <strong>${venues.length}</strong> 个顶会的 <strong>${data.length}</strong> 篇论文，涵盖 AI 生成检测、隐私保护与图像水印`;
+ $('summary').innerHTML=savedMode?'收藏保存在当前浏览器，可按会议和主题检索或导出。':`汇集 <strong>${venues.length}</strong> 个顶会的 <strong>${data.length}</strong> 篇论文，涵盖 AI视觉生成检测、隐私保护与视觉水印`;
  document.querySelector('h1').textContent=savedMode?'我的收藏':'视觉安全论文库';
  const pool=data.filter(r=>(!savedMode||saved.has(r.id))&&(!year||r.year===+year)&&(state.topic==='all'||r.topic===state.topic)&&query.words.every(w=>index.get(r.id).includes(w)));
  const venueScroll=$('venues').scrollLeft;
@@ -208,9 +222,9 @@ function about(){
  show(`<div class="hline"><h2 id="dialog-title">收录说明</h2>${closeButton()}</div>
  <div class="info"><p>本库精选 2023–2026 年视觉安全相关论文，按会议、年份和主要研究方向归类。更新日期为 2026 年 12 月 30 日。</p>
  <h3>三个研究方向</h3>
- <p>AI 生成检测包括合成图像或视频识别、深度伪造取证、局部篡改定位和生成模型溯源。隐私保护聚焦视觉数据、人脸身份和生成模型中的隐私风险。图像水印涵盖嵌入、检测、鲁棒性与版权追踪。</p>
+ <p>AI视觉生成检测包括合成图像或视频识别、深度伪造取证、局部篡改定位和生成模型溯源。隐私保护聚焦视觉数据、人脸身份和生成模型中的隐私风险。视觉水印涵盖嵌入、检测、鲁棒性与版权追踪。</p>
  <h3>数据与出处</h3>
- <p>参考 ${link('https://github.com/ant-research/Awesome-AIGC-Image-Video-Detection','Awesome AIGC Image/Video Detection')} 的目录和资源链接。论文元数据整理自会议论文集、${link('https://openaccess.thecvf.com/','CVF')}、${link('https://dblp.org/','DBLP')}、${link('https://openreview.net/','OpenReview')}、${link('https://github.com/papercopilot/paperlists','Paper Copilot')}、${link('https://github.com/Calvin1989/still-coming-soon','Still Coming Soon')} 及作者预印本。点击标题可查看具体来源。</p>
+ <p>参考 ${link('https://github.com/ant-research/Awesome-AIGC-Image-Video-Detection','Awesome AIGC Image/Video Detection')} 的目录和资源链接。论文元数据整理自会议论文集、${link('https://openaccess.thecvf.com/','CVF')}、${link('https://dblp.org/','DBLP')}、${link('https://openreview.net/','OpenReview')}、${link('https://github.com/papercopilot/paperlists','Paper Copilot')}、${link('https://github.com/Calvin1989/still-coming-soon','Still Coming Soon')} 及作者预印本。点击论文详情中的标题可打开论文页面。</p>
  <p>收录主会及正式数据集和评测赛道，按题名、关键词等筛选。交叉研究只计入一个主方向。各会议和年份覆盖程度不同，篇数仅为本站统计。预印本与最终出版版本可能有差异。</p>
  <h3>检索与收藏</h3>
  <p>可输入“ACM MM2026 水印”或用空格组合作者和关键词。收藏仅存于当前浏览器。导出会包含筛选结果中的全部论文。本站为静态索引，未来会议需在录用名单发布后另行更新。</p>
@@ -228,12 +242,10 @@ function bib(r){
 }`
 }
 function detail(r){
- const source=r.url!==r.source?link(r.source,'收录依据','ghost'):'';
  show(`<div class="hline"><span>${text(r.venue)} · ${r.year}</span>${closeButton()}</div>
- <h2 id="dialog-title">${text(r.title)}</h2><p class="authors">${text(r.authors)}</p>
+ <h2 id="dialog-title">${link(r.url,text(r.title),'paper-link','打开论文页面')}</h2><p class="authors">${text(r.authors)}</p>
  ${tags(r,false)}
- <p class="note">论文来源　${text(new URL(r.url).hostname)}${r.note?' · '+text(r.note):''}</p>
- <div class="detail-actions">${link(r.url,icon('paper')+'查看论文','primary')}${r.pdf?link(r.pdf,'PDF','ghost'):''}${r.code?link(r.code,icon('github')+'代码','ghost'):''}${source}<button class="ghost" data-save="${r.id}">${saved.has(r.id)?'取消收藏':'收藏'}</button></div>
+ <div class="detail-actions">${r.pdf?link(r.pdf,icon('paper')+'PDF','primary'):''}${r.code?link(r.code,icon('github')+'代码','ghost'):''}<button class="ghost" data-save="${r.id}">${saved.has(r.id)?'取消收藏':'收藏'}</button></div>
  <details><summary>BibTeX 引用</summary><pre id="bib">${text(bib(r))}</pre><button class="ghost" data-act="copy">${icon('copy',16)}复制 BibTeX</button></details>`)
 }
 async function copy(){
@@ -244,6 +256,14 @@ function jump(k,topic){
  const year=k.slice(-4),venue=k.slice(0,-5);
  const wasPending=parseQuery(state.q).year==='2027'||state.year==='2027';
  change({venue,year,view:state.view==='saved'?'saved':'papers',topic:topic||(wasPending?'all':state.topic),q:wasPending?'':parseQuery(state.q).remainder});
+ const block=$('results').querySelector('.group');
+ if(block){
+  block.open=true;
+  if(topic){
+   const track=block.querySelector('[data-track="'+topic+'"]');
+   if(track)track.open=true
+  }
+ }
  $('workspace').scrollIntoView({block:'start'})
 }
 function clearQueryFilter(field,value){
@@ -261,7 +281,17 @@ function toggleSave(id,button){
  if(adding)saved.add(id);else saved.delete(id);
  try{localStorage.setItem('paperscope.saved.v1',JSON.stringify([...saved]));persist=true}catch{persist=false}
  if(dialog.open)button.textContent=adding?'取消收藏':'收藏';
- if(state.view==='saved')render();
+ if(state.view==='saved'){
+   const opened=new Map([...$('results').querySelectorAll('.group[open]')].map(box=>[box.dataset.session,[...box.querySelectorAll('.track[open]')].map(x=>x.dataset.track)]));
+   render();
+   for(const box of $('results').querySelectorAll('.group')){
+     const tracks=opened.get(box.dataset.session);
+     if(tracks){
+       box.open=true;
+       for(const sub of box.querySelectorAll('.track'))sub.open=tracks.includes(sub.dataset.track)
+     }
+   }
+ }
  else{
    $('saved-count').textContent=saved.size||'';
    const b=document.querySelector('article [data-save="'+id+'"]');
@@ -270,7 +300,7 @@ function toggleSave(id,button){
  toast((adding?'已加入收藏':'已取消收藏')+(persist?'':'（仅本次有效）'))
 }
 document.addEventListener('click',e=>{
- const el=e.target.closest('button,[data-act],[data-fold]');if(!el)return;
+ const el=e.target.closest('button,[data-act]');if(!el)return;
  const d=el.dataset;
  if(d.act){
    e.preventDefault();
@@ -288,25 +318,17 @@ document.addEventListener('click',e=>{
  }
  if(d.view){setView(d.view);return}
  if(d.jump){jump(d.jump,d.topic);return}
- if(d.only){jump(d.group,d.only);return}
  if(d.topic){const topBar=!!el.closest('.toolbar');change({topic:d.topic});if(!topBar)$('workspace').scrollIntoView();return}
  if(d.venue!=null){clearQueryFilter('venue',d.venue);if(innerWidth>940&&$('workspace').getBoundingClientRect().top<0)$('workspace').scrollIntoView();return}
  if(d.paper){detail(byId.get(d.paper));return}
  if(d.tag){const filters=parseQuery(state.q);change({q:d.tag,venue:filters.venue||state.venue,year:filters.year||state.year});$('workspace').scrollIntoView();return}
  if(d.save){toggleSave(d.save,el);return}
- if(d.expand){const k=d.expand,node=el.closest('.group'),id=node.id,was=expanded.has(k);was?expanded.delete(k):expanded.add(k);render();if(was)$(id)?.scrollIntoView();return}
- const fold=el.closest('[data-fold]');if(fold){
-    const k=fold.dataset.fold;
-    if(closed.has(k))closed.delete(k);else closed.add(k);
-    fold.closest('.group').classList.toggle('fold',closed.has(k));
-    fold.querySelector('button').setAttribute('aria-expanded',String(!closed.has(k)))
- }
 });
 $('year').addEventListener('change',e=>clearQueryFilter('year',e.target.value));
 $('venue-mobile').addEventListener('change',e=>clearQueryFilter('venue',e.target.value));
 form.addEventListener('submit',e=>{e.preventDefault();change({q:q.value.trim()});q.blur();$('workspace').scrollIntoView()});
 let timer;
-q.addEventListener('input',e=>{clearTimeout(timer);if(!e.isComposing)timer=setTimeout(()=>change({q:q.value},false),135)});
+q.addEventListener('input',e=>{clearTimeout(timer);if(!e.isComposing)timer=setTimeout(()=>{if(q.value!==state.q)change({q:q.value},false)},135)});
 document.addEventListener('keydown',e=>{
  if(dialog.open||e.ctrlKey||e.altKey||e.metaKey)return;
  if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus();q.select()}

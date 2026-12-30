@@ -2,13 +2,13 @@
 
 **本项目主要围绕 AI视觉生成检测 | 隐私保护 | 视觉水印 方向对以往顶会论文进行汇总**
 
+![视觉安全论文库：AI视觉生成检测、隐私保护、视觉水印](./visual-security.png)
+
 按会议和年份整理视觉安全研究，收录论文原文、作者公开的代码和可核对的会议来源，方便研究人员进行快速调研。
 
-** 更新于 2026-12-30
+更新于 2026-12-30　·　[会议目录](#venues)　·　[收录说明](#scope)　·　[补充论文](#contribute)
 
-** [会议目录](#venues)　·　[收录说明](#scope)　·　[补充论文](#contribute)
-
-| AI 生成检测 | 隐私保护 | 图像水印 |
+| AI视觉生成检测 | 隐私保护 | 视觉水印 |
 | :--- | :--- | :--- |
 | 生成图像与视频检测、深度伪造、篡改定位和溯源 | 人脸匿名化、身份保护、视觉数据与生成模型隐私 | 水印嵌入与检测、鲁棒性和版权追踪 |
 
@@ -16,7 +16,7 @@
 
 ## 会议目录
 
-点击年份列中的篇数可跳到对应会议。表中仅统计本库收录量，横线表示本库暂无该届记录。
+点击篇数定位到对应会议。展开会议后，再点击研究方向查看论文。横线表示本库暂无该届记录。
 
 | 会议 | 2026 | 2025 | 2024 | 2023 | 合计 |
 | :--- | :---: | :---: | :---: | :---: | ---: |
@@ -34,242 +34,249 @@
 | **IEEE S&P** | [1](#ieeesp2026) | [3](#ieeesp2025) | [3](#ieeesp2024) | [1](#ieeesp2023) | 8 |
 | **NDSS** | [2](#ndss2026) | [3](#ndss2025) | [3](#ndss2024) | — | 8 |
 
-<a name="scope"></a>
-
-## 收录说明
-
-每篇论文按主要方向计数一次，关键词可体现交叉研究。收录范围包括主会论文和正式数据集与评测赛道。各届覆盖程度不同，最终题名和作者信息以正式论文集为准。
-
-<a name="contribute"></a>
-
-## 补充论文
-
-欢迎通过 Issue 或 Pull Request 补充论文。请附会议和年份、完整标题、作者、研究方向、论文链接及录用依据。如有公开代码，也欢迎一并提供。
-
----
+## 2026
 
 <a name="acmmm2026"></a>
 
-## ACM MM 2026
-
-[AI 生成检测 27 篇](#acmmm2026-d)　·　[隐私保护 15 篇](#acmmm2026-p)　·　[图像水印 10 篇](#acmmm2026-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>ACM MM 2026</strong>　·　52 篇</summary>
 
 <a name="acmmm2026-d"></a>
 
-### AI 生成检测 · 27 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　27 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [Mind the Rift: Cross-Scale Coupling Mismatch for AI-Generated Video Detection](https://doi.org/10.1145/3767308.3835693) | 生成视频、跨尺度 | [PDF](https://arxiv.org/pdf/2609.00742) · [代码](https://github.com/Litsay/RIFT) · [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=89) |
-| [LEGO: LoRA-Enabled Generator-Oriented Framework for Synthetic Image Detection](https://doi.org/10.1145/3767308.3835877) | 合成图像、LoRA | [代码](https://github.com/seanstep/LEGO_LoRA_Enabled_Generator_Oriented_Framework) · [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=34) |
-| [Learning to Falsify: Hierarchical Multiple Instance Learning for High Resolution AI-Generated Image Detection](https://doi.org/10.1145/3767308.3836365) | 生成图像、高分辨率 | [代码](https://github.com/HuiGuanLab/LTF) · [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=54) |
-| [Generalizing Video DeepFake Detection by Self-generated Audio-visual Pseudo-fakes](https://doi.org/10.1145/3767308.3835941) | 视频深伪、视听检测 | [代码](https://github.com/OUC-VAS/AVPF) · [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=66) |
-| [Smoothing the Semantic Landscape: Generalizable AI-Generated Image Detection via Text-Induced Flatness](https://doi.org/10.1145/3767308.3836264) | 生成图像、泛化检测 | [代码](https://github.com/Yanmou-Hui/SLS) · [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=131) |
-| [SphereVideo: Prototype-anchored Hyperspherical Boundary for Continual AI-generated Video Detection](https://doi.org/10.1145/3767308.3835218) | 生成视频、持续学习 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=27) |
-| [Direct Discrepancy Replay: Distribution-Discrepancy Condensation and Manifold-Consistent Replay for Continual Face Forgery Detection](https://doi.org/10.1145/3767308.3835808) | 人脸伪造、持续学习 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=31) |
-| [DDL: A Large-Scale Dataset for Deepfake Detection and Localization in Diversified Real-World Scenarios](https://doi.org/10.1145/3767308.3838639) | 深伪定位、数据集 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=41) |
-| [Multi-Tool Image Editing Attribution in Facial Forgery](https://doi.org/10.1145/3767308.3835066) | 人脸伪造、编辑溯源 | [PDF](https://arxiv.org/pdf/2609.02751) · [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=59) |
-| [Rethinking Deepfake Detection: From Passive Observation to Active Creation via Probing Reconstruction Discrepancy](https://doi.org/10.1145/3767308.3835606) | 深伪检测、重建 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=71) |
-| [Defake-o3: From Speculative Rationales to Verifiable Evidence for Explainable AIGI Detection](https://doi.org/10.1145/3767308.3835683) | 可解释检测、生成图像 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=83) |
-| [LAVA: Layered Audio-Visual Anti-tampering Watermarking for Robust Deepfake Detection and Localization](https://doi.org/10.1145/3767308.3836262) | 视听检测、主动水印 | [PDF](https://arxiv.org/pdf/2604.23957) · [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=83) |
-| [HydraPrompt: An Adaptive and Asymmetric Framework of Vision-Language Models for Synthetic Image Detection](https://doi.org/10.1145/3767308.3836508) | 合成图像、视觉语言模型 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=92) |
-| [Beyond Surface Artifacts: Capturing Shared Latent Forgery Knowledge Across Modalities](https://doi.org/10.1145/3767308.3832543) | 多模态、伪造检测 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=97) |
-| [F²-Adapter: A Focus-and-Forget Framework for Generalizable CLIP-based Face Forgery Detection](https://doi.org/10.1145/3767308.3835895) | 人脸伪造、CLIP | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=109) |
-| [Anchor-Regularized Adaptation for Generalizable AI-Generated Image Detection with DINOv3](https://doi.org/10.1145/3767308.3836598) | 生成图像、DINOv3 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=111) |
-| [DVAR: Adversarial Multi-Agent Debate for Video Authenticity Detection](https://doi.org/10.1145/3767308.3836490) | 视频鉴伪、多智能体 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=128) |
-| [REPSR: Reconstruction Error Phase Structure Response for AI-Generated Image Detection](https://doi.org/10.1145/3767308.3836542) | 生成图像、重建误差 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=129) |
-| [Adaptive Forensic Feature Refinement via Intrinsic Importance Perception](https://doi.org/10.1145/3767308.3836052) | 合成图像、特征提取 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=130) |
-| [Fine Granularity Matters: Bidomain Artifact-Aware CLIP for General Face Forgery Detection](https://doi.org/10.1145/3767308.3836110) | 人脸伪造、CLIP | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=130) |
-| [Towards Generalizable Deepfake Detection: Mitigating Training Bias via Generalization Bound Tightening](https://doi.org/10.1145/3767308.3836204) | 泛化检测、训练偏差 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=131) |
-| [LaP-Forensics: Latent-Pixel Consistency Guided Multimodal Reasoning for Deepfake Detection](https://doi.org/10.1145/3767308.3836367) | 深伪检测、多模态 | [PDF](https://arxiv.org/pdf/2607.25962) · [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=149) |
-| [DIMF: Dual-Identity Mamba Fusion for Source-Aware Deepfake Detection](https://doi.org/10.1145/3767308.3836026) | 深伪检测、来源识别 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=150) |
-| [MARE: Multimodal Alignment and Reinforcement for Explainable Deepfake Detection via Vision-Language Models](https://doi.org/10.1145/3767308.3835666) | 可解释检测、视觉语言模型 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=154) |
-| [Deviating from Real and Aligning with Fake: An Asymmetric Evidence Comparison for RAG-based AI-Generated Image Detection](https://doi.org/10.1145/3767308.3835836) | 生成图像、检索增强 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=160) |
-| [Mining Forgery Traces from Reconstruction Error: A Weakly Supervised Framework for Multimodal Deepfake Temporal Localization](https://doi.org/10.1145/3767308.3835391) | 多模态、时序定位 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=161) |
-| [Align, Don’t Blend: Orthogonal Supervision Disentanglement As the Key to Generalizable AI-Generated Image Detection](https://doi.org/10.1145/3767308.3836274) | 生成图像、泛化检测 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=168) |
+| [Mind the Rift: Cross-Scale Coupling Mismatch for AI-Generated Video Detection](https://doi.org/10.1145/3767308.3835693) | 生成视频、跨尺度 | [PDF](https://arxiv.org/pdf/2609.00742) · [代码](https://github.com/Litsay/RIFT) |
+| [LEGO: LoRA-Enabled Generator-Oriented Framework for Synthetic Image Detection](https://doi.org/10.1145/3767308.3835877) | 合成图像、LoRA | [代码](https://github.com/seanstep/LEGO_LoRA_Enabled_Generator_Oriented_Framework) |
+| [Learning to Falsify: Hierarchical Multiple Instance Learning for High Resolution AI-Generated Image Detection](https://doi.org/10.1145/3767308.3836365) | 生成图像、高分辨率 | [代码](https://github.com/HuiGuanLab/LTF) |
+| [Generalizing Video DeepFake Detection by Self-generated Audio-visual Pseudo-fakes](https://doi.org/10.1145/3767308.3835941) | 视频深伪、视听检测 | [代码](https://github.com/OUC-VAS/AVPF) |
+| [Smoothing the Semantic Landscape: Generalizable AI-Generated Image Detection via Text-Induced Flatness](https://doi.org/10.1145/3767308.3836264) | 生成图像、泛化检测 | [代码](https://github.com/Yanmou-Hui/SLS) |
+| [SphereVideo: Prototype-anchored Hyperspherical Boundary for Continual AI-generated Video Detection](https://doi.org/10.1145/3767308.3835218) | 生成视频、持续学习 | — |
+| [Direct Discrepancy Replay: Distribution-Discrepancy Condensation and Manifold-Consistent Replay for Continual Face Forgery Detection](https://doi.org/10.1145/3767308.3835808) | 人脸伪造、持续学习 | — |
+| [DDL: A Large-Scale Dataset for Deepfake Detection and Localization in Diversified Real-World Scenarios](https://doi.org/10.1145/3767308.3838639) | 深伪定位、数据集 | — |
+| [Multi-Tool Image Editing Attribution in Facial Forgery](https://doi.org/10.1145/3767308.3835066) | 人脸伪造、编辑溯源 | [PDF](https://arxiv.org/pdf/2609.02751) |
+| [Rethinking Deepfake Detection: From Passive Observation to Active Creation via Probing Reconstruction Discrepancy](https://doi.org/10.1145/3767308.3835606) | 深伪检测、重建 | — |
+| [Defake-o3: From Speculative Rationales to Verifiable Evidence for Explainable AIGI Detection](https://doi.org/10.1145/3767308.3835683) | 可解释检测、生成图像 | — |
+| [LAVA: Layered Audio-Visual Anti-tampering Watermarking for Robust Deepfake Detection and Localization](https://doi.org/10.1145/3767308.3836262) | 视听检测、主动水印 | [PDF](https://arxiv.org/pdf/2604.23957) |
+| [HydraPrompt: An Adaptive and Asymmetric Framework of Vision-Language Models for Synthetic Image Detection](https://doi.org/10.1145/3767308.3836508) | 合成图像、视觉语言模型 | — |
+| [Beyond Surface Artifacts: Capturing Shared Latent Forgery Knowledge Across Modalities](https://doi.org/10.1145/3767308.3832543) | 多模态、伪造检测 | — |
+| [F²-Adapter: A Focus-and-Forget Framework for Generalizable CLIP-based Face Forgery Detection](https://doi.org/10.1145/3767308.3835895) | 人脸伪造、CLIP | — |
+| [Anchor-Regularized Adaptation for Generalizable AI-Generated Image Detection with DINOv3](https://doi.org/10.1145/3767308.3836598) | 生成图像、DINOv3 | — |
+| [DVAR: Adversarial Multi-Agent Debate for Video Authenticity Detection](https://doi.org/10.1145/3767308.3836490) | 视频鉴伪、多智能体 | — |
+| [REPSR: Reconstruction Error Phase Structure Response for AI-Generated Image Detection](https://doi.org/10.1145/3767308.3836542) | 生成图像、重建误差 | — |
+| [Adaptive Forensic Feature Refinement via Intrinsic Importance Perception](https://doi.org/10.1145/3767308.3836052) | 合成图像、特征提取 | — |
+| [Fine Granularity Matters: Bidomain Artifact-Aware CLIP for General Face Forgery Detection](https://doi.org/10.1145/3767308.3836110) | 人脸伪造、CLIP | — |
+| [Towards Generalizable Deepfake Detection: Mitigating Training Bias via Generalization Bound Tightening](https://doi.org/10.1145/3767308.3836204) | 泛化检测、训练偏差 | — |
+| [LaP-Forensics: Latent-Pixel Consistency Guided Multimodal Reasoning for Deepfake Detection](https://doi.org/10.1145/3767308.3836367) | 深伪检测、多模态 | [PDF](https://arxiv.org/pdf/2607.25962) |
+| [DIMF: Dual-Identity Mamba Fusion for Source-Aware Deepfake Detection](https://doi.org/10.1145/3767308.3836026) | 深伪检测、来源识别 | — |
+| [MARE: Multimodal Alignment and Reinforcement for Explainable Deepfake Detection via Vision-Language Models](https://doi.org/10.1145/3767308.3835666) | 可解释检测、视觉语言模型 | — |
+| [Deviating from Real and Aligning with Fake: An Asymmetric Evidence Comparison for RAG-based AI-Generated Image Detection](https://doi.org/10.1145/3767308.3835836) | 生成图像、检索增强 | — |
+| [Mining Forgery Traces from Reconstruction Error: A Weakly Supervised Framework for Multimodal Deepfake Temporal Localization](https://doi.org/10.1145/3767308.3835391) | 多模态、时序定位 | — |
+| [Align, Don’t Blend: Orthogonal Supervision Disentanglement As the Key to Generalizable AI-Generated Image Detection](https://doi.org/10.1145/3767308.3836274) | 生成图像、泛化检测 | — |
+
+</details>
 
 <a name="acmmm2026-p"></a>
 
-### 隐私保护 · 15 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　15 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [Beyond Visual Evidence: Revealing and Mitigating Relational Privacy Leakage in Document MLLMs](https://doi.org/10.1145/3767308.3835901) | 文档隐私、多模态 | [PDF](https://arxiv.org/pdf/2608.12911) · [代码](https://github.com/xubeining/Beyond-Visual-Evidence) · [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=34) |
-| [Do Protective Perturbations Really Protect Portrait Privacy under Real-world Image Transformations?](https://doi.org/10.1145/3767308.3836342) | 人脸隐私、防护扰动 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=84) |
-| [Towards Privacy-Preserving Federated Prompt Tuning under Data Heterogeneity: A Subspace-Decomposed Expert Approach](https://doi.org/10.1145/3767308.3835291) | 联邦学习、提示微调 | [PDF](https://arxiv.org/pdf/2607.21417) · [代码](https://github.com/yuCoryx/FedSEPT) · [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=62) |
-| [Imperceptible and Reversible Adversarial Examples against Vision-Language Models for Privacy Protection](https://doi.org/10.1145/3767308.3835758) | 对抗样本、视觉语言模型 | [PDF](https://arxiv.org/pdf/2607.10329) · [代码](https://github.com/luqi-glory/CloakDiff) · [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=167) |
-| [PrismDM: An Accurate and Efficient Framework for Privacy-Preserving Diffusion Model Sampling](https://doi.org/10.1145/3767308.3835110) | 扩散模型、隐私采样 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=25) |
-| [PrivFDM: Differentially Private Federated Diffusion Models for Image Synthesis](https://doi.org/10.1145/3767308.3836289) | 差分隐私、联邦学习、扩散模型 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=54) |
-| [Emo-DVS: A Multimodal Benchmark for Privacy-Aware Emotion Recognition with Event Cameras](https://doi.org/10.1145/3767308.3834941) | 情绪识别、事件相机 | [PDF](https://arxiv.org/pdf/2609.06928) · [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=79) |
-| [Pri-UAVFace: Toward Minimal-MPC Few-Shot Adaptation for Privacy-Preserving UAV Face Recognition](https://doi.org/10.1145/3767308.3836294) | 人脸识别、无人机 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=91) |
-| [TailorProtect: Meta-learning-based Tailored Text-enhanced Facial Privacy Protection](https://doi.org/10.1145/3767308.3835520) | 人脸隐私、元学习 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=108) |
-| [3DGFA: 3D Gaze-consistent Face Anonymization](https://doi.org/10.1145/3767308.3835742) | 人脸匿名化、视线保持 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=110) |
-| [Adv-Tokens: Target-Aware Residual Identity Token Injection for Transferable Facial Privacy Protection](https://doi.org/10.1145/3767308.3835568) | 人脸隐私、身份保护 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=130) |
-| [DiffDAP: Dual-Adversarial Identity-Guided Diffusion for Proactive Face Privacy Protection](https://doi.org/10.1145/3767308.3835977) | 人脸隐私、扩散模型 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=132) |
-| [Noise as a Probe: Membership Inference Attacks on Diffusion Models Leveraging Initial Noise](https://doi.org/10.1145/3767308.3836139) | 成员推断、扩散模型 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=132) |
-| [FedMMDP: A Federated Multimodal Domain Personalization Framework with Modality Alignment and Privacy Preservation](https://doi.org/10.1145/3767308.3835427) | 多模态、联邦学习 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=140) |
-| [Plug-and-Play Identity: Generative Pseudo-Identities for Privacy-Preserving Face Recognition](https://doi.org/10.1145/3767308.3835307) | 人脸识别、身份保护 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=163) |
+| [Beyond Visual Evidence: Revealing and Mitigating Relational Privacy Leakage in Document MLLMs](https://doi.org/10.1145/3767308.3835901) | 文档隐私、多模态 | [PDF](https://arxiv.org/pdf/2608.12911) · [代码](https://github.com/xubeining/Beyond-Visual-Evidence) |
+| [Do Protective Perturbations Really Protect Portrait Privacy under Real-world Image Transformations?](https://doi.org/10.1145/3767308.3836342) | 人脸隐私、防护扰动 | — |
+| [Towards Privacy-Preserving Federated Prompt Tuning under Data Heterogeneity: A Subspace-Decomposed Expert Approach](https://doi.org/10.1145/3767308.3835291) | 联邦学习、提示微调 | [PDF](https://arxiv.org/pdf/2607.21417) · [代码](https://github.com/yuCoryx/FedSEPT) |
+| [Imperceptible and Reversible Adversarial Examples against Vision-Language Models for Privacy Protection](https://doi.org/10.1145/3767308.3835758) | 对抗样本、视觉语言模型 | [PDF](https://arxiv.org/pdf/2607.10329) · [代码](https://github.com/luqi-glory/CloakDiff) |
+| [PrismDM: An Accurate and Efficient Framework for Privacy-Preserving Diffusion Model Sampling](https://doi.org/10.1145/3767308.3835110) | 扩散模型、隐私采样 | — |
+| [PrivFDM: Differentially Private Federated Diffusion Models for Image Synthesis](https://doi.org/10.1145/3767308.3836289) | 差分隐私、联邦学习、扩散模型 | — |
+| [Emo-DVS: A Multimodal Benchmark for Privacy-Aware Emotion Recognition with Event Cameras](https://doi.org/10.1145/3767308.3834941) | 情绪识别、事件相机 | [PDF](https://arxiv.org/pdf/2609.06928) |
+| [Pri-UAVFace: Toward Minimal-MPC Few-Shot Adaptation for Privacy-Preserving UAV Face Recognition](https://doi.org/10.1145/3767308.3836294) | 人脸识别、无人机 | — |
+| [TailorProtect: Meta-learning-based Tailored Text-enhanced Facial Privacy Protection](https://doi.org/10.1145/3767308.3835520) | 人脸隐私、元学习 | — |
+| [3DGFA: 3D Gaze-consistent Face Anonymization](https://doi.org/10.1145/3767308.3835742) | 人脸匿名化、视线保持 | — |
+| [Adv-Tokens: Target-Aware Residual Identity Token Injection for Transferable Facial Privacy Protection](https://doi.org/10.1145/3767308.3835568) | 人脸隐私、身份保护 | — |
+| [DiffDAP: Dual-Adversarial Identity-Guided Diffusion for Proactive Face Privacy Protection](https://doi.org/10.1145/3767308.3835977) | 人脸隐私、扩散模型 | — |
+| [Noise as a Probe: Membership Inference Attacks on Diffusion Models Leveraging Initial Noise](https://doi.org/10.1145/3767308.3836139) | 成员推断、扩散模型 | — |
+| [FedMMDP: A Federated Multimodal Domain Personalization Framework with Modality Alignment and Privacy Preservation](https://doi.org/10.1145/3767308.3835427) | 多模态、联邦学习 | — |
+| [Plug-and-Play Identity: Generative Pseudo-Identities for Privacy-Preserving Face Recognition](https://doi.org/10.1145/3767308.3835307) | 人脸识别、身份保护 | — |
+
+</details>
 
 <a name="acmmm2026-w"></a>
 
-### 图像水印 · 10 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　10 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [WARP: A Unified Benchmark for Invisible Image Watermarking – Robustness and Protection Against Attacks](https://doi.org/10.1145/3767308.3835888) | 不可见水印、评测基准 | [PDF](https://arxiv.org/pdf/2609.40031) · [代码](https://github.com/ispras/wibe) · [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=82) |
-| [StructMark: Robust and Diversity-Preserving Watermarking for Diffusion Models](https://doi.org/10.1145/3767308.3836046) | 扩散模型、生成式水印 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=82) |
-| [GIFGuard: Proactive Forensics against Deepfakes in Facial GIFs via Spatiotemporal Watermarking](https://doi.org/10.1145/3767308.3836167) | 人脸动图、时空水印 | [PDF](https://arxiv.org/pdf/2604.26519) · [代码](https://github.com/vpsg-research/GIFGuard) · [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=83) |
-| [GenWM-Bench: A New Benchmark on Diffusion Model Watermarks Against Multi-Level Attacks](https://doi.org/10.1145/3767308.3832553) | 扩散模型、评测基准 | [代码](https://github.com/REPO-EXP/GenWM-Bench) · [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=98) |
-| [MoE-Shield: Adaptive Watermark Decoding via Mixture-of-Experts for Multi-Attack Robustness](https://doi.org/10.1145/3767308.3836556) | 鲁棒水印、混合专家 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=47) |
-| [From Payloads to Intrinsic Property: A Graph-Based Semantic Paradigm for Robust Watermarking](https://doi.org/10.1145/3767308.3835184) | 语义水印、鲁棒水印 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=79) |
-| [ALIEN: Analytic Latent Watermarking for Controllable Generation](https://doi.org/10.1145/3767308.3835961) | 潜空间水印、扩散模型 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=82) |
-| [DualAlign: write-read Alignment for Robust Image Watermarking](https://doi.org/10.1145/3767308.3836222) | 鲁棒水印、读写对齐 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=83) |
-| [High-Fidelity Face Content Recovery via Tamper-Resilient Versatile Watermarking](https://doi.org/10.1145/3767308.3835208) | 人脸水印、内容恢复 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=137) |
-| [LEGO: Enhancing Watermark Robustness Against Multiple Distortions via Task Vectors](https://doi.org/10.1145/3767308.3836474) | 鲁棒水印、多重失真 | [出处](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=142) |
+| [WARP: A Unified Benchmark for Invisible Image Watermarking – Robustness and Protection Against Attacks](https://doi.org/10.1145/3767308.3835888) | 不可见水印、评测基准 | [PDF](https://arxiv.org/pdf/2609.40031) · [代码](https://github.com/ispras/wibe) |
+| [StructMark: Robust and Diversity-Preserving Watermarking for Diffusion Models](https://doi.org/10.1145/3767308.3836046) | 扩散模型、生成式水印 | — |
+| [GIFGuard: Proactive Forensics against Deepfakes in Facial GIFs via Spatiotemporal Watermarking](https://doi.org/10.1145/3767308.3836167) | 人脸动图、时空水印 | [PDF](https://arxiv.org/pdf/2604.26519) · [代码](https://github.com/vpsg-research/GIFGuard) |
+| [GenWM-Bench: A New Benchmark on Diffusion Model Watermarks Against Multi-Level Attacks](https://doi.org/10.1145/3767308.3832553) | 扩散模型、评测基准 | [代码](https://github.com/REPO-EXP/GenWM-Bench) |
+| [MoE-Shield: Adaptive Watermark Decoding via Mixture-of-Experts for Multi-Attack Robustness](https://doi.org/10.1145/3767308.3836556) | 鲁棒水印、混合专家 | — |
+| [From Payloads to Intrinsic Property: A Graph-Based Semantic Paradigm for Robust Watermarking](https://doi.org/10.1145/3767308.3835184) | 语义水印、鲁棒水印 | — |
+| [ALIEN: Analytic Latent Watermarking for Controllable Generation](https://doi.org/10.1145/3767308.3835961) | 潜空间水印、扩散模型 | — |
+| [DualAlign: write-read Alignment for Robust Image Watermarking](https://doi.org/10.1145/3767308.3836222) | 鲁棒水印、读写对齐 | — |
+| [High-Fidelity Face Content Recovery via Tamper-Resilient Versatile Watermarking](https://doi.org/10.1145/3767308.3835208) | 人脸水印、内容恢复 | — |
+| [LEGO: Enhancing Watermark Robustness Against Multiple Distortions via Task Vectors](https://doi.org/10.1145/3767308.3836474) | 鲁棒水印、多重失真 | — |
 
----
+</details>
+
+</details>
 
 <a name="cvpr2026"></a>
 
-## CVPR 2026
-
-[AI 生成检测 48 篇](#cvpr2026-d)　·　[隐私保护 26 篇](#cvpr2026-p)　·　[图像水印 13 篇](#cvpr2026-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>CVPR 2026</strong>　·　87 篇</summary>
 
 <a name="cvpr2026-d"></a>
 
-### AI 生成检测 · 48 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　48 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [A Difference-in-Difference Approach to Detecting AI-Generated Images](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_A_Difference-in-Difference_Approach_to_Detecting_AI-Generated_Images_CVPR_2026_paper.html) | 生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Qi_A_Difference-in-Difference_Approach_to_Detecting_AI-Generated_Images_CVPR_2026_paper.pdf) · [代码](https://github.com/Qixinyi1122-lucky/DID) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [FVBench: Benchmarking Deepfake Video Detection Capability of Large Multimodal Models](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_FVBench_Benchmarking_Deepfake_Video_Detection_Capability_of_Large_Multimodal_Models_CVPR_2026_paper.html) | 视频检测、深度伪造、评测基准 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_FVBench_Benchmarking_Deepfake_Video_Detection_Capability_of_Large_Multimodal_Models_CVPR_2026_paper.pdf) · [代码](https://github.com/IntMeGroup/FVBench) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [CoCoVideo: The High-Quality Commercial-Model-Based Contrastive Benchmark for AI-Generated Video Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_CoCoVideo_The_High-Quality_Commercial-Model-Based_Contrastive_Benchmark_for_AI-Generated_Video_Detection_CVPR_2026_paper.html) | 视频检测、评测基准 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Feng_CoCoVideo_The_High-Quality_Commercial-Model-Based_Contrastive_Benchmark_for_AI-Generated_Video_Detection_CVPR_2026_paper.pdf) · [代码](https://github.com/DonoToT/CoCoVideo) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Decoupling Bias, Aligning Distributions: Synergistic Fairness Optimization for Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Ding_Decoupling_Bias_Aligning_Distributions_Synergistic_Fairness_Optimization_for_Deepfake_Detection_CVPR_2026_paper.html) | 深度伪造、公平性 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Ding_Decoupling_Bias_Aligning_Distributions_Synergistic_Fairness_Optimization_for_Deepfake_Detection_CVPR_2026_paper.pdf) · [代码](https://github.com/ywh1093/Fairness-Optimization) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Scaling Up AI-Generated Image Detection with Generator-Aware Prototypes](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_Scaling_Up_AI-Generated_Image_Detection_with_Generator-Aware_Prototypes_CVPR_2026_paper.html) | 生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Qin_Scaling_Up_AI-Generated_Image_Detection_with_Generator-Aware_Prototypes_CVPR_2026_paper.pdf) · [代码](https://github.com/UltraCapture/GAPL) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Attribution as Retrieval: Model-Agnostic AI-Generated Image Attribution](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Attribution_as_Retrieval_Model-Agnostic_AI-Generated_Image_Attribution_CVPR_2026_paper.html) | 生成溯源、生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_Attribution_as_Retrieval_Model-Agnostic_AI-Generated_Image_Attribution_CVPR_2026_paper.pdf) · [代码](https://github.com/hongsong-wang/LIDA) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [SAIDO: Generalizable Detection of AI-Generated Images via Scene-Aware and Importance-Guided Dynamic Optimization in Continual Learning](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_SAIDO_Generalizable_Detection_of_AI-Generated_Images_via_Scene-Aware_and_Importance-Guided_CVPR_2026_paper.html) | 生成图像检测、泛化能力、持续学习 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Hu_SAIDO_Generalizable_Detection_of_AI-Generated_Images_via_Scene-Aware_and_Importance-Guided_CVPR_2026_paper.pdf) · [代码](https://github.com/edu-yinzhaoxia/SAIDO-CVPR-2026) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Diversity over Uniformity: Rethinking Representation in Generated Image Detection](https://openaccess.thecvf.com/content/CVPR2026/html/He_Diversity_over_Uniformity_Rethinking_Representation_in_Generated_Image_Detection_CVPR_2026_paper.html) | 生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/He_Diversity_over_Uniformity_Rethinking_Representation_in_Generated_Image_Detection_CVPR_2026_paper.pdf) · [代码](https://github.com/Yanmou-Hui/DoU) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [SimLBR: Learning to Detect Fake Images by Learning to Detect Real Images](https://openaccess.thecvf.com/content/CVPR2026/html/Dhakal_SimLBR_Learning_to_Detect_Fake_Images_by_Learning_to_Detect_CVPR_2026_paper.html) | 生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Dhakal_SimLBR_Learning_to_Detect_Fake_Images_by_Learning_to_Detect_CVPR_2026_paper.pdf) · [代码](https://github.com/mvrl/SimLBR) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Training-free Detection of Generated Videos via Spatial-Temporal Likelihoods](https://openaccess.thecvf.com/content/CVPR2026/html/Hayun_Training-free_Detection_of_Generated_Videos_via_Spatial-Temporal_Likelihoods_CVPR_2026_paper.html) | 视频检测、免训练 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Hayun_Training-free_Detection_of_Generated_Videos_via_Spatial-Temporal_Likelihoods_CVPR_2026_paper.pdf) · [代码](https://github.com/OmerBenHayun/STALL) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Tutor-Student Reinforcement Learning: A Dynamic Curriculum for Robust Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Lei_Tutor-Student_Reinforcement_Learning_A_Dynamic_Curriculum_for_Robust_Deepfake_Detection_CVPR_2026_paper.html) | 深度伪造 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Lei_Tutor-Student_Reinforcement_Learning_A_Dynamic_Curriculum_for_Robust_Deepfake_Detection_CVPR_2026_paper.pdf) · [代码](https://github.com/wannac1/TSRL) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [UniGenDet: A Unified Generative-Discriminative Framework for Co-Evolutionary Image Generation and Generated Image Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_UniGenDet_A_Unified_Generative-Discriminative_Framework_for_Co-Evolutionary_Image_Generation_and_CVPR_2026_paper.html) | 生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_UniGenDet_A_Unified_Generative-Discriminative_Framework_for_Co-Evolutionary_Image_Generation_and_CVPR_2026_paper.pdf) · [代码](https://github.com/Zhangyr2022/UniGenDet) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Unleashing Vision-Language Semantics for Deepfake Video Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Unleashing_Vision-Language_Semantics_for_Deepfake_Video_Detection_CVPR_2026_paper.html) | 视频检测、深度伪造、多模态 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhu_Unleashing_Vision-Language_Semantics_for_Deepfake_Video_Detection_CVPR_2026_paper.pdf) · [代码](https://github.com/mala-lab/VLAForge) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [IncreFA: Breaking the Static Wall of Generative Model Attribution](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_IncreFA_Breaking_the_Static_Wall_of_Generative_Model_Attribution_CVPR_2026_paper.html) | 模型溯源 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Qin_IncreFA_Breaking_the_Static_Wall_of_Generative_Model_Attribution_CVPR_2026_paper.pdf) · [代码](https://github.com/Ant0ny44/IncreFA) · [出处](https://github.com/ant-research/Awesome-AIGC-Image-Video-Detection#research-papers) |
-| [Skyra: AI-Generated Video Detection via Grounded Artifact Reasoning](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Skyra_AI-Generated_Video_Detection_via_Grounded_Artifact_Reasoning_CVPR_2026_paper.html) | 视频检测、可解释性 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Skyra_AI-Generated_Video_Detection_via_Grounded_Artifact_Reasoning_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Detecting Compressed AI-Generated Images via Phase Spectrum Robustness](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Detecting_Compressed_AI-Generated_Images_via_Phase_Spectrum_Robustness_CVPR_2026_paper.html) | 生成图像检测、频域分析 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Detecting_Compressed_AI-Generated_Images_via_Phase_Spectrum_Robustness_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Locate-Then-Examine: Grounded Region Reasoning Improves Detection of AI-Generated Images](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_Locate-Then-Examine_Grounded_Region_Reasoning_Improves_Detection_of_AI-Generated_Images_CVPR_2026_paper.html) | 生成图像检测、可解释性、区域分析 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Ji_Locate-Then-Examine_Grounded_Region_Reasoning_Improves_Detection_of_AI-Generated_Images_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Investigating Self-Supervised Representations for Audio-Visual Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Boldisor_Investigating_Self-Supervised_Representations_for_Audio-Visual_Deepfake_Detection_CVPR_2026_paper.html) | 音视频检测、深度伪造 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Boldisor_Investigating_Self-Supervised_Representations_for_Audio-Visual_Deepfake_Detection_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [ActivityForensics: A Comprehensive Benchmark for Localizing Manipulated Activity in Videos](https://openaccess.thecvf.com/content/CVPR2026/html/Bao_ActivityForensics_A_Comprehensive_Benchmark_for_Localizing_Manipulated_Activity_in_Videos_CVPR_2026_paper.html) | 视频检测、篡改检测、评测基准 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Bao_ActivityForensics_A_Comprehensive_Benchmark_for_Localizing_Manipulated_Activity_in_Videos_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Cross-modal Representation Learning for Diffusion-generated Image Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Gong_Cross-modal_Representation_Learning_for_Diffusion-generated_Image_Detection_CVPR_2026_paper.html) | 生成图像检测、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Gong_Cross-modal_Representation_Learning_for_Diffusion-generated_Image_Detection_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Detecting AI-Generated Forgeries via Iterative Manifold Deviation Amplification](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Detecting_AI-Generated_Forgeries_via_Iterative_Manifold_Deviation_Amplification_CVPR_2026_paper.html) | 生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Detecting_AI-Generated_Forgeries_via_Iterative_Manifold_Deviation_Amplification_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Inconsistency-aware Multimodal Schrodinger Bridge for Deepfake Localization](https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_Inconsistency-aware_Multimodal_Schrodinger_Bridge_for_Deepfake_Localization_CVPR_2026_paper.html) | 深度伪造、多模态、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Xiong_Inconsistency-aware_Multimodal_Schrodinger_Bridge_for_Deepfake_Localization_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Structural-Semantic Perception for Diffusion-Guided Temporal Forgery Localization](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_Structural-Semantic_Perception_for_Diffusion-Guided_Temporal_Forgery_Localization_CVPR_2026_paper.html) | 视频检测、篡改检测、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Cao_Structural-Semantic_Perception_for_Diffusion-Guided_Temporal_Forgery_Localization_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [ReAlign: Generalizable Image Forgery Detection via Reasoning-Aligned Representation](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_ReAlign_Generalizable_Image_Forgery_Detection_via_Reasoning-Aligned_Representation_CVPR_2026_paper.html) | 篡改检测、泛化能力、可解释性 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Huang_ReAlign_Generalizable_Image_Forgery_Detection_via_Reasoning-Aligned_Representation_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [AVFakeBench: A Comprehensive Audio-Video Forgery Detection Benchmark for AV-LMMs](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_AVFakeBench_A_Comprehensive_Audio-Video_Forgery_Detection_Benchmark_for_AV-LMMs_CVPR_2026_paper.html) | 音视频检测、视频检测、篡改检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Xia_AVFakeBench_A_Comprehensive_Audio-Video_Forgery_Detection_Benchmark_for_AV-LMMs_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Your One-Stop Solution for AI-Generated Video Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Your_One-Stop_Solution_for_AI-Generated_Video_Detection_CVPR_2026_paper.html) | 视频检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Ma_Your_One-Stop_Solution_for_AI-Generated_Video_Detection_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [X-AVDT: Audio-Visual Cross-Attention for Robust Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_X-AVDT_Audio-Visual_Cross-Attention_for_Robust_Deepfake_Detection_CVPR_2026_paper.html) | 音视频检测、深度伪造 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_X-AVDT_Audio-Visual_Cross-Attention_for_Robust_Deepfake_Detection_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [GEM-TFL: Bridging Weak and Full Supervision for Forgery Localization through EM-Guided Decomposition and Temporal Refinement](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_GEM-TFL_Bridging_Weak_and_Full_Supervision_for_Forgery_Localization_through_CVPR_2026_paper.html) | 视频检测、篡改检测、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhu_GEM-TFL_Bridging_Weak_and_Full_Supervision_for_Forgery_Localization_through_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [VMD-FACT: A New Video Dataset and MLLM-based method for Detecting Realistic AI-Generated Video Misinformation](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_VMD-FACT_A_New_Video_Dataset_and_MLLM-based_method_for_Detecting_CVPR_2026_paper.html) | 视频检测、评测基准、多模态 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_VMD-FACT_A_New_Video_Dataset_and_MLLM-based_method_for_Detecting_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Pixels Don't Lie (But Your Detector Might): Bootstrapping MLLM-as-a-Judge for Trustworthy Deepfake Detection and Reasoning Supervision](https://openaccess.thecvf.com/content/CVPR2026/html/Kuckreja_Pixels_Dont_Lie_But_Your_Detector_Might_Bootstrapping_MLLM-as-a-Judge_for_CVPR_2026_paper.html) | 深度伪造、多模态、可解释性 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Kuckreja_Pixels_Dont_Lie_But_Your_Detector_Might_Bootstrapping_MLLM-as-a-Judge_for_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Omni-Fake: Benchmarking Unified Multimodal Social Media Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Omni-Fake_Benchmarking_Unified_Multimodal_Social_Media_Deepfake_Detection_CVPR_2026_paper.html) | 深度伪造、评测基准、多模态 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Omni-Fake_Benchmarking_Unified_Multimodal_Social_Media_Deepfake_Detection_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [TriDF: Evaluating Perception, Detection, and Hallucination for Interpretable DeepFake Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.html) | 深度伪造、可解释性、评测基准 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Detect Any AI-Counterfeited Text Image](https://openaccess.thecvf.com/content/CVPR2026/html/Qu_Detect_Any_AI-Counterfeited_Text_Image_CVPR_2026_paper.html) | 文档图像 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Qu_Detect_Any_AI-Counterfeited_Text_Image_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Agent4FaceForgery: Multi-Agent LLM Framework for Realistic Face Forgery Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_Agent4FaceForgery_Multi-Agent_LLM_Framework_for_Realistic_Face_Forgery_Detection_CVPR_2026_paper.html) | 深度伪造、篡改检测、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Lai_Agent4FaceForgery_Multi-Agent_LLM_Framework_for_Realistic_Face_Forgery_Detection_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Beyond \[CLS\] Token: Query-Driven Token-Level Forgery Purification for Generalizable Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Beyond_CLS_Token_Query-Driven_Token-Level_Forgery_Purification_for_Generalizable_Deepfake_CVPR_2026_paper.html) | 深度伪造、篡改检测、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_Beyond_CLS_Token_Query-Driven_Token-Level_Forgery_Purification_for_Generalizable_Deepfake_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [DiffusionFF: A Diffusion-based Framework for Joint Face Forgery Detection and Fine-Grained Artifact Localization](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_DiffusionFF_A_Diffusion-based_Framework_for_Joint_Face_Forgery_Detection_and_CVPR_2026_paper.html) | 深度伪造、篡改检测、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Peng_DiffusionFF_A_Diffusion-based_Framework_for_Joint_Face_Forgery_Detection_and_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Towards Generalizable AI-Generated Image Detection via Image-Adaptive Prompt Learning](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Towards_Generalizable_AI-Generated_Image_Detection_via_Image-Adaptive_Prompt_Learning_CVPR_2026_paper.html) | 生成图像检测、泛化能力、提示学习 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Towards_Generalizable_AI-Generated_Image_Detection_via_Image-Adaptive_Prompt_Learning_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [A Debiased Reconstruction-based Framework for Training-Free Detection of AI-Generated Images](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_A_Debiased_Reconstruction-based_Framework_for_Training-Free_Detection_of_AI-Generated_Images_CVPR_2026_paper.html) | 生成图像检测、免训练、图像重建 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Choi_A_Debiased_Reconstruction-based_Framework_for_Training-Free_Detection_of_AI-Generated_Images_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [DFD-HR: Generalizable Deepfake Detection via Hierarchical Routing Learning](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_DFD-HR_Generalizable_Deepfake_Detection_via_Hierarchical_Routing_Learning_CVPR_2026_paper.html) | 深度伪造、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Sun_DFD-HR_Generalizable_Deepfake_Detection_via_Hierarchical_Routing_Learning_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Enabling Supervised Learning of Generative Signatures for Generalized AI-Generated Images Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Fei_Enabling_Supervised_Learning_of_Generative_Signatures_for_Generalized_AI-Generated_Images_CVPR_2026_paper.html) | 生成图像检测、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Fei_Enabling_Supervised_Learning_of_Generative_Signatures_for_Generalized_AI-Generated_Images_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [PPM-CLIP: Probabilistic Prompt Modeling for Generalizable AI-Generated Image Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PPM-CLIP_Probabilistic_Prompt_Modeling_for_Generalizable_AI-Generated_Image_Detection_CVPR_2026_paper.html) | 生成图像检测、多模态、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_PPM-CLIP_Probabilistic_Prompt_Modeling_for_Generalizable_AI-Generated_Image_Detection_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Learning Forgery-Aware Lip Representations Without Forgery Priors](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Learning_Forgery-Aware_Lip_Representations_Without_Forgery_Priors_CVPR_2026_paper.html) | 深度伪造、篡改检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_Learning_Forgery-Aware_Lip_Representations_Without_Forgery_Priors_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [A Sanity Check for Multi-In-Domain Face Forgery Detection in the Real World](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_A_Sanity_Check_for_Multi-In-Domain_Face_Forgery_Detection_in_the_CVPR_2026_paper.html) | 深度伪造、篡改检测、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Cheng_A_Sanity_Check_for_Multi-In-Domain_Face_Forgery_Detection_in_the_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [DeepfakeImpact: A Two-Stage Benchmark with Real-World Impact in Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Gong_DeepfakeImpact_A_Two-Stage_Benchmark_with_Real-World_Impact_in_Deepfake_Detection_CVPR_2026_paper.html) | 深度伪造、评测基准、真实场景 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Gong_DeepfakeImpact_A_Two-Stage_Benchmark_with_Real-World_Impact_in_Deepfake_Detection_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Layer Consistency Matters: Elegant Latent Transition Discrepancy for Generalizable Synthetic Image Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Layer_Consistency_Matters_Elegant_Latent_Transition_Discrepancy_for_Generalizable_Synthetic_CVPR_2026_paper.html) | 生成图像检测、泛化能力、差异分析 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_Layer_Consistency_Matters_Elegant_Latent_Transition_Discrepancy_for_Generalizable_Synthetic_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Zero-shot Detection of AI-Generated Image via RAW-RGB Alignment](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Zero-shot_Detection_of_AI-Generated_Image_via_RAW-RGB_Alignment_CVPR_2026_paper.html) | 生成图像检测、零样本 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_Zero-shot_Detection_of_AI-Generated_Image_via_RAW-RGB_Alignment_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Editprint: General Digital Image Forensics via Editing Fingerprint with Self-Augmentation Training](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Editprint_General_Digital_Image_Forensics_via_Editing_Fingerprint_with_Self-Augmentation_CVPR_2026_paper.html) | 生成溯源、图像取证 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_Editprint_General_Digital_Image_Forensics_via_Editing_Fingerprint_with_Self-Augmentation_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [SAGA: Source Attribution of Generative AI Videos](https://openaccess.thecvf.com/content/CVPR2026/html/Kundu_SAGA_Source_Attribution_of_Generative_AI_Videos_CVPR_2026_paper.html) | 视频检测、生成溯源 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Kundu_SAGA_Source_Attribution_of_Generative_AI_Videos_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
+| [A Difference-in-Difference Approach to Detecting AI-Generated Images](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_A_Difference-in-Difference_Approach_to_Detecting_AI-Generated_Images_CVPR_2026_paper.html) | 生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Qi_A_Difference-in-Difference_Approach_to_Detecting_AI-Generated_Images_CVPR_2026_paper.pdf) · [代码](https://github.com/Qixinyi1122-lucky/DID) |
+| [FVBench: Benchmarking Deepfake Video Detection Capability of Large Multimodal Models](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_FVBench_Benchmarking_Deepfake_Video_Detection_Capability_of_Large_Multimodal_Models_CVPR_2026_paper.html) | 视频检测、深度伪造、评测基准 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_FVBench_Benchmarking_Deepfake_Video_Detection_Capability_of_Large_Multimodal_Models_CVPR_2026_paper.pdf) · [代码](https://github.com/IntMeGroup/FVBench) |
+| [CoCoVideo: The High-Quality Commercial-Model-Based Contrastive Benchmark for AI-Generated Video Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_CoCoVideo_The_High-Quality_Commercial-Model-Based_Contrastive_Benchmark_for_AI-Generated_Video_Detection_CVPR_2026_paper.html) | 视频检测、评测基准 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Feng_CoCoVideo_The_High-Quality_Commercial-Model-Based_Contrastive_Benchmark_for_AI-Generated_Video_Detection_CVPR_2026_paper.pdf) · [代码](https://github.com/DonoToT/CoCoVideo) |
+| [Decoupling Bias, Aligning Distributions: Synergistic Fairness Optimization for Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Ding_Decoupling_Bias_Aligning_Distributions_Synergistic_Fairness_Optimization_for_Deepfake_Detection_CVPR_2026_paper.html) | 深度伪造、公平性 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Ding_Decoupling_Bias_Aligning_Distributions_Synergistic_Fairness_Optimization_for_Deepfake_Detection_CVPR_2026_paper.pdf) · [代码](https://github.com/ywh1093/Fairness-Optimization) |
+| [Scaling Up AI-Generated Image Detection with Generator-Aware Prototypes](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_Scaling_Up_AI-Generated_Image_Detection_with_Generator-Aware_Prototypes_CVPR_2026_paper.html) | 生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Qin_Scaling_Up_AI-Generated_Image_Detection_with_Generator-Aware_Prototypes_CVPR_2026_paper.pdf) · [代码](https://github.com/UltraCapture/GAPL) |
+| [Attribution as Retrieval: Model-Agnostic AI-Generated Image Attribution](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Attribution_as_Retrieval_Model-Agnostic_AI-Generated_Image_Attribution_CVPR_2026_paper.html) | 生成溯源、生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_Attribution_as_Retrieval_Model-Agnostic_AI-Generated_Image_Attribution_CVPR_2026_paper.pdf) · [代码](https://github.com/hongsong-wang/LIDA) |
+| [SAIDO: Generalizable Detection of AI-Generated Images via Scene-Aware and Importance-Guided Dynamic Optimization in Continual Learning](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_SAIDO_Generalizable_Detection_of_AI-Generated_Images_via_Scene-Aware_and_Importance-Guided_CVPR_2026_paper.html) | 生成图像检测、泛化能力、持续学习 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Hu_SAIDO_Generalizable_Detection_of_AI-Generated_Images_via_Scene-Aware_and_Importance-Guided_CVPR_2026_paper.pdf) · [代码](https://github.com/edu-yinzhaoxia/SAIDO-CVPR-2026) |
+| [Diversity over Uniformity: Rethinking Representation in Generated Image Detection](https://openaccess.thecvf.com/content/CVPR2026/html/He_Diversity_over_Uniformity_Rethinking_Representation_in_Generated_Image_Detection_CVPR_2026_paper.html) | 生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/He_Diversity_over_Uniformity_Rethinking_Representation_in_Generated_Image_Detection_CVPR_2026_paper.pdf) · [代码](https://github.com/Yanmou-Hui/DoU) |
+| [SimLBR: Learning to Detect Fake Images by Learning to Detect Real Images](https://openaccess.thecvf.com/content/CVPR2026/html/Dhakal_SimLBR_Learning_to_Detect_Fake_Images_by_Learning_to_Detect_CVPR_2026_paper.html) | 生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Dhakal_SimLBR_Learning_to_Detect_Fake_Images_by_Learning_to_Detect_CVPR_2026_paper.pdf) · [代码](https://github.com/mvrl/SimLBR) |
+| [Training-free Detection of Generated Videos via Spatial-Temporal Likelihoods](https://openaccess.thecvf.com/content/CVPR2026/html/Hayun_Training-free_Detection_of_Generated_Videos_via_Spatial-Temporal_Likelihoods_CVPR_2026_paper.html) | 视频检测、免训练 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Hayun_Training-free_Detection_of_Generated_Videos_via_Spatial-Temporal_Likelihoods_CVPR_2026_paper.pdf) · [代码](https://github.com/OmerBenHayun/STALL) |
+| [Tutor-Student Reinforcement Learning: A Dynamic Curriculum for Robust Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Lei_Tutor-Student_Reinforcement_Learning_A_Dynamic_Curriculum_for_Robust_Deepfake_Detection_CVPR_2026_paper.html) | 深度伪造 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Lei_Tutor-Student_Reinforcement_Learning_A_Dynamic_Curriculum_for_Robust_Deepfake_Detection_CVPR_2026_paper.pdf) · [代码](https://github.com/wannac1/TSRL) |
+| [UniGenDet: A Unified Generative-Discriminative Framework for Co-Evolutionary Image Generation and Generated Image Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_UniGenDet_A_Unified_Generative-Discriminative_Framework_for_Co-Evolutionary_Image_Generation_and_CVPR_2026_paper.html) | 生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_UniGenDet_A_Unified_Generative-Discriminative_Framework_for_Co-Evolutionary_Image_Generation_and_CVPR_2026_paper.pdf) · [代码](https://github.com/Zhangyr2022/UniGenDet) |
+| [Unleashing Vision-Language Semantics for Deepfake Video Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Unleashing_Vision-Language_Semantics_for_Deepfake_Video_Detection_CVPR_2026_paper.html) | 视频检测、深度伪造、多模态 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhu_Unleashing_Vision-Language_Semantics_for_Deepfake_Video_Detection_CVPR_2026_paper.pdf) · [代码](https://github.com/mala-lab/VLAForge) |
+| [IncreFA: Breaking the Static Wall of Generative Model Attribution](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_IncreFA_Breaking_the_Static_Wall_of_Generative_Model_Attribution_CVPR_2026_paper.html) | 模型溯源 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Qin_IncreFA_Breaking_the_Static_Wall_of_Generative_Model_Attribution_CVPR_2026_paper.pdf) · [代码](https://github.com/Ant0ny44/IncreFA) |
+| [Skyra: AI-Generated Video Detection via Grounded Artifact Reasoning](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Skyra_AI-Generated_Video_Detection_via_Grounded_Artifact_Reasoning_CVPR_2026_paper.html) | 视频检测、可解释性 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Skyra_AI-Generated_Video_Detection_via_Grounded_Artifact_Reasoning_CVPR_2026_paper.pdf) |
+| [Detecting Compressed AI-Generated Images via Phase Spectrum Robustness](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Detecting_Compressed_AI-Generated_Images_via_Phase_Spectrum_Robustness_CVPR_2026_paper.html) | 生成图像检测、频域分析 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Detecting_Compressed_AI-Generated_Images_via_Phase_Spectrum_Robustness_CVPR_2026_paper.pdf) |
+| [Locate-Then-Examine: Grounded Region Reasoning Improves Detection of AI-Generated Images](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_Locate-Then-Examine_Grounded_Region_Reasoning_Improves_Detection_of_AI-Generated_Images_CVPR_2026_paper.html) | 生成图像检测、可解释性、区域分析 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Ji_Locate-Then-Examine_Grounded_Region_Reasoning_Improves_Detection_of_AI-Generated_Images_CVPR_2026_paper.pdf) |
+| [Investigating Self-Supervised Representations for Audio-Visual Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Boldisor_Investigating_Self-Supervised_Representations_for_Audio-Visual_Deepfake_Detection_CVPR_2026_paper.html) | 音视频检测、深度伪造 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Boldisor_Investigating_Self-Supervised_Representations_for_Audio-Visual_Deepfake_Detection_CVPR_2026_paper.pdf) |
+| [ActivityForensics: A Comprehensive Benchmark for Localizing Manipulated Activity in Videos](https://openaccess.thecvf.com/content/CVPR2026/html/Bao_ActivityForensics_A_Comprehensive_Benchmark_for_Localizing_Manipulated_Activity_in_Videos_CVPR_2026_paper.html) | 视频检测、篡改检测、评测基准 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Bao_ActivityForensics_A_Comprehensive_Benchmark_for_Localizing_Manipulated_Activity_in_Videos_CVPR_2026_paper.pdf) |
+| [Cross-modal Representation Learning for Diffusion-generated Image Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Gong_Cross-modal_Representation_Learning_for_Diffusion-generated_Image_Detection_CVPR_2026_paper.html) | 生成图像检测、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Gong_Cross-modal_Representation_Learning_for_Diffusion-generated_Image_Detection_CVPR_2026_paper.pdf) |
+| [Detecting AI-Generated Forgeries via Iterative Manifold Deviation Amplification](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Detecting_AI-Generated_Forgeries_via_Iterative_Manifold_Deviation_Amplification_CVPR_2026_paper.html) | 生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Detecting_AI-Generated_Forgeries_via_Iterative_Manifold_Deviation_Amplification_CVPR_2026_paper.pdf) |
+| [Inconsistency-aware Multimodal Schrodinger Bridge for Deepfake Localization](https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_Inconsistency-aware_Multimodal_Schrodinger_Bridge_for_Deepfake_Localization_CVPR_2026_paper.html) | 深度伪造、多模态、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Xiong_Inconsistency-aware_Multimodal_Schrodinger_Bridge_for_Deepfake_Localization_CVPR_2026_paper.pdf) |
+| [Structural-Semantic Perception for Diffusion-Guided Temporal Forgery Localization](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_Structural-Semantic_Perception_for_Diffusion-Guided_Temporal_Forgery_Localization_CVPR_2026_paper.html) | 视频检测、篡改检测、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Cao_Structural-Semantic_Perception_for_Diffusion-Guided_Temporal_Forgery_Localization_CVPR_2026_paper.pdf) |
+| [ReAlign: Generalizable Image Forgery Detection via Reasoning-Aligned Representation](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_ReAlign_Generalizable_Image_Forgery_Detection_via_Reasoning-Aligned_Representation_CVPR_2026_paper.html) | 篡改检测、泛化能力、可解释性 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Huang_ReAlign_Generalizable_Image_Forgery_Detection_via_Reasoning-Aligned_Representation_CVPR_2026_paper.pdf) |
+| [AVFakeBench: A Comprehensive Audio-Video Forgery Detection Benchmark for AV-LMMs](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_AVFakeBench_A_Comprehensive_Audio-Video_Forgery_Detection_Benchmark_for_AV-LMMs_CVPR_2026_paper.html) | 音视频检测、视频检测、篡改检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Xia_AVFakeBench_A_Comprehensive_Audio-Video_Forgery_Detection_Benchmark_for_AV-LMMs_CVPR_2026_paper.pdf) |
+| [Your One-Stop Solution for AI-Generated Video Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Your_One-Stop_Solution_for_AI-Generated_Video_Detection_CVPR_2026_paper.html) | 视频检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Ma_Your_One-Stop_Solution_for_AI-Generated_Video_Detection_CVPR_2026_paper.pdf) |
+| [X-AVDT: Audio-Visual Cross-Attention for Robust Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_X-AVDT_Audio-Visual_Cross-Attention_for_Robust_Deepfake_Detection_CVPR_2026_paper.html) | 音视频检测、深度伪造 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_X-AVDT_Audio-Visual_Cross-Attention_for_Robust_Deepfake_Detection_CVPR_2026_paper.pdf) |
+| [GEM-TFL: Bridging Weak and Full Supervision for Forgery Localization through EM-Guided Decomposition and Temporal Refinement](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_GEM-TFL_Bridging_Weak_and_Full_Supervision_for_Forgery_Localization_through_CVPR_2026_paper.html) | 视频检测、篡改检测、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhu_GEM-TFL_Bridging_Weak_and_Full_Supervision_for_Forgery_Localization_through_CVPR_2026_paper.pdf) |
+| [VMD-FACT: A New Video Dataset and MLLM-based method for Detecting Realistic AI-Generated Video Misinformation](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_VMD-FACT_A_New_Video_Dataset_and_MLLM-based_method_for_Detecting_CVPR_2026_paper.html) | 视频检测、评测基准、多模态 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_VMD-FACT_A_New_Video_Dataset_and_MLLM-based_method_for_Detecting_CVPR_2026_paper.pdf) |
+| [Pixels Don't Lie (But Your Detector Might): Bootstrapping MLLM-as-a-Judge for Trustworthy Deepfake Detection and Reasoning Supervision](https://openaccess.thecvf.com/content/CVPR2026/html/Kuckreja_Pixels_Dont_Lie_But_Your_Detector_Might_Bootstrapping_MLLM-as-a-Judge_for_CVPR_2026_paper.html) | 深度伪造、多模态、可解释性 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Kuckreja_Pixels_Dont_Lie_But_Your_Detector_Might_Bootstrapping_MLLM-as-a-Judge_for_CVPR_2026_paper.pdf) |
+| [Omni-Fake: Benchmarking Unified Multimodal Social Media Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Omni-Fake_Benchmarking_Unified_Multimodal_Social_Media_Deepfake_Detection_CVPR_2026_paper.html) | 深度伪造、评测基准、多模态 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Omni-Fake_Benchmarking_Unified_Multimodal_Social_Media_Deepfake_Detection_CVPR_2026_paper.pdf) |
+| [TriDF: Evaluating Perception, Detection, and Hallucination for Interpretable DeepFake Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.html) | 深度伪造、可解释性、评测基准 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf) |
+| [Detect Any AI-Counterfeited Text Image](https://openaccess.thecvf.com/content/CVPR2026/html/Qu_Detect_Any_AI-Counterfeited_Text_Image_CVPR_2026_paper.html) | 文档图像 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Qu_Detect_Any_AI-Counterfeited_Text_Image_CVPR_2026_paper.pdf) |
+| [Agent4FaceForgery: Multi-Agent LLM Framework for Realistic Face Forgery Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_Agent4FaceForgery_Multi-Agent_LLM_Framework_for_Realistic_Face_Forgery_Detection_CVPR_2026_paper.html) | 深度伪造、篡改检测、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Lai_Agent4FaceForgery_Multi-Agent_LLM_Framework_for_Realistic_Face_Forgery_Detection_CVPR_2026_paper.pdf) |
+| [Beyond \[CLS\] Token: Query-Driven Token-Level Forgery Purification for Generalizable Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Beyond_CLS_Token_Query-Driven_Token-Level_Forgery_Purification_for_Generalizable_Deepfake_CVPR_2026_paper.html) | 深度伪造、篡改检测、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_Beyond_CLS_Token_Query-Driven_Token-Level_Forgery_Purification_for_Generalizable_Deepfake_CVPR_2026_paper.pdf) |
+| [DiffusionFF: A Diffusion-based Framework for Joint Face Forgery Detection and Fine-Grained Artifact Localization](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_DiffusionFF_A_Diffusion-based_Framework_for_Joint_Face_Forgery_Detection_and_CVPR_2026_paper.html) | 深度伪造、篡改检测、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Peng_DiffusionFF_A_Diffusion-based_Framework_for_Joint_Face_Forgery_Detection_and_CVPR_2026_paper.pdf) |
+| [Towards Generalizable AI-Generated Image Detection via Image-Adaptive Prompt Learning](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Towards_Generalizable_AI-Generated_Image_Detection_via_Image-Adaptive_Prompt_Learning_CVPR_2026_paper.html) | 生成图像检测、泛化能力、提示学习 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Towards_Generalizable_AI-Generated_Image_Detection_via_Image-Adaptive_Prompt_Learning_CVPR_2026_paper.pdf) |
+| [A Debiased Reconstruction-based Framework for Training-Free Detection of AI-Generated Images](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_A_Debiased_Reconstruction-based_Framework_for_Training-Free_Detection_of_AI-Generated_Images_CVPR_2026_paper.html) | 生成图像检测、免训练、图像重建 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Choi_A_Debiased_Reconstruction-based_Framework_for_Training-Free_Detection_of_AI-Generated_Images_CVPR_2026_paper.pdf) |
+| [DFD-HR: Generalizable Deepfake Detection via Hierarchical Routing Learning](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_DFD-HR_Generalizable_Deepfake_Detection_via_Hierarchical_Routing_Learning_CVPR_2026_paper.html) | 深度伪造、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Sun_DFD-HR_Generalizable_Deepfake_Detection_via_Hierarchical_Routing_Learning_CVPR_2026_paper.pdf) |
+| [Enabling Supervised Learning of Generative Signatures for Generalized AI-Generated Images Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Fei_Enabling_Supervised_Learning_of_Generative_Signatures_for_Generalized_AI-Generated_Images_CVPR_2026_paper.html) | 生成图像检测、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Fei_Enabling_Supervised_Learning_of_Generative_Signatures_for_Generalized_AI-Generated_Images_CVPR_2026_paper.pdf) |
+| [PPM-CLIP: Probabilistic Prompt Modeling for Generalizable AI-Generated Image Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PPM-CLIP_Probabilistic_Prompt_Modeling_for_Generalizable_AI-Generated_Image_Detection_CVPR_2026_paper.html) | 生成图像检测、多模态、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_PPM-CLIP_Probabilistic_Prompt_Modeling_for_Generalizable_AI-Generated_Image_Detection_CVPR_2026_paper.pdf) |
+| [Learning Forgery-Aware Lip Representations Without Forgery Priors](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Learning_Forgery-Aware_Lip_Representations_Without_Forgery_Priors_CVPR_2026_paper.html) | 深度伪造、篡改检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_Learning_Forgery-Aware_Lip_Representations_Without_Forgery_Priors_CVPR_2026_paper.pdf) |
+| [A Sanity Check for Multi-In-Domain Face Forgery Detection in the Real World](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_A_Sanity_Check_for_Multi-In-Domain_Face_Forgery_Detection_in_the_CVPR_2026_paper.html) | 深度伪造、篡改检测、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Cheng_A_Sanity_Check_for_Multi-In-Domain_Face_Forgery_Detection_in_the_CVPR_2026_paper.pdf) |
+| [DeepfakeImpact: A Two-Stage Benchmark with Real-World Impact in Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Gong_DeepfakeImpact_A_Two-Stage_Benchmark_with_Real-World_Impact_in_Deepfake_Detection_CVPR_2026_paper.html) | 深度伪造、评测基准、真实场景 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Gong_DeepfakeImpact_A_Two-Stage_Benchmark_with_Real-World_Impact_in_Deepfake_Detection_CVPR_2026_paper.pdf) |
+| [Layer Consistency Matters: Elegant Latent Transition Discrepancy for Generalizable Synthetic Image Detection](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Layer_Consistency_Matters_Elegant_Latent_Transition_Discrepancy_for_Generalizable_Synthetic_CVPR_2026_paper.html) | 生成图像检测、泛化能力、差异分析 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_Layer_Consistency_Matters_Elegant_Latent_Transition_Discrepancy_for_Generalizable_Synthetic_CVPR_2026_paper.pdf) |
+| [Zero-shot Detection of AI-Generated Image via RAW-RGB Alignment](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Zero-shot_Detection_of_AI-Generated_Image_via_RAW-RGB_Alignment_CVPR_2026_paper.html) | 生成图像检测、零样本 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_Zero-shot_Detection_of_AI-Generated_Image_via_RAW-RGB_Alignment_CVPR_2026_paper.pdf) |
+| [Editprint: General Digital Image Forensics via Editing Fingerprint with Self-Augmentation Training](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Editprint_General_Digital_Image_Forensics_via_Editing_Fingerprint_with_Self-Augmentation_CVPR_2026_paper.html) | 生成溯源、图像取证 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_Editprint_General_Digital_Image_Forensics_via_Editing_Fingerprint_with_Self-Augmentation_CVPR_2026_paper.pdf) |
+| [SAGA: Source Attribution of Generative AI Videos](https://openaccess.thecvf.com/content/CVPR2026/html/Kundu_SAGA_Source_Attribution_of_Generative_AI_Videos_CVPR_2026_paper.html) | 视频检测、生成溯源 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Kundu_SAGA_Source_Attribution_of_Generative_AI_Videos_CVPR_2026_paper.pdf) |
+
+</details>
 
 <a name="cvpr2026-p"></a>
 
-### 隐私保护 · 26 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　26 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [FedMOP: Achieving Enhanced Privacy and Performance in Federated Learning via Momentum Orthogonal Projection](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FedMOP_Achieving_Enhanced_Privacy_and_Performance_in_Federated_Learning_via_CVPR_2026_paper.html) | 联邦学习 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_FedMOP_Achieving_Enhanced_Privacy_and_Performance_in_Federated_Learning_via_CVPR_2026_paper.pdf) · [代码](https://github.com/zyl123456aB/FedMOP) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [DP-FedAdamW: An Efficient Optimizer for Differentially Private Federated Large Models](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_DP-FedAdamW_An_Efficient_Optimizer_for_Differentially_Private_Federated_Large_Models_CVPR_2026_paper.html) | 差分隐私、联邦学习、多模态 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Liu_DP-FedAdamW_An_Efficient_Optimizer_for_Differentially_Private_Federated_Large_Models_CVPR_2026_paper.pdf) · [代码](https://github.com/junkangLiu0/DP-FedAdamW) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Personalized Federated Training of Diffusion Models with Privacy Guarantees](https://openaccess.thecvf.com/content/CVPR2026/html/Patel_Personalized_Federated_Training_of_Diffusion_Models_with_Privacy_Guarantees_CVPR_2026_paper.html) | 联邦学习、防止滥用、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Patel_Personalized_Federated_Training_of_Diffusion_Models_with_Privacy_Guarantees_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Black-box Membership Inference Attacks on the Pre-training Data of Image-generation Models](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_Black-box_Membership_Inference_Attacks_on_the_Pre-training_Data_of_Image-generation_CVPR_2026_paper.html) | 成员推断 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Qi_Black-box_Membership_Inference_Attacks_on_the_Pre-training_Data_of_Image-generation_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Reinforcement-Guided Synthetic Data Generation for Privacy-Sensitive Identity Recognition](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Reinforcement-Guided_Synthetic_Data_Generation_for_Privacy-Sensitive_Identity_Recognition_CVPR_2026_paper.html) | 身份保护、生成隐私 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Jia_Reinforcement-Guided_Synthetic_Data_Generation_for_Privacy-Sensitive_Identity_Recognition_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Adapter Shield: A Unified Framework with Built-in Authentication for Preventing Unauthorized Zero-Shot Image-to-Image Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Adapter_Shield_A_Unified_Framework_with_Built-in_Authentication_for_Preventing_CVPR_2026_paper.html) | 防止滥用、零样本 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Jia_Adapter_Shield_A_Unified_Framework_with_Built-in_Authentication_for_Preventing_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Unsafe2Safe: Controllable Image Anonymization for Downstream Utility](https://openaccess.thecvf.com/content/CVPR2026/html/Dinh_Unsafe2Safe_Controllable_Image_Anonymization_for_Downstream_Utility_CVPR_2026_paper.html) | 匿名化 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Dinh_Unsafe2Safe_Controllable_Image_Anonymization_for_Downstream_Utility_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [No Way To Steal My Face: Proactive Defense Against Identity-Preserving Personalized Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_No_Way_To_Steal_My_Face_Proactive_Defense_Against_Identity-Preserving_CVPR_2026_paper.html) | 身份保护、个性化生成 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Xiong_No_Way_To_Steal_My_Face_Proactive_Defense_Against_Identity-Preserving_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Towards Cross-Modal Preservation, Consistency and Alignment for Privacy-Preserving Visible-Infrared Person Re-Identification](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_Towards_Cross-Modal_Preservation_Consistency_and_Alignment_for_Privacy-Preserving_Visible-Infrared_Person_CVPR_2026_paper.html) | 身份保护 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Xie_Towards_Cross-Modal_Preservation_Consistency_and_Alignment_for_Privacy-Preserving_Visible-Infrared_Person_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [From Measurement to Mitigation: Quantifying and Reducing Identity Leakage in Image Representation Encoders with Linear Subspace Removal](https://openaccess.thecvf.com/content/CVPR2026/html/George_From_Measurement_to_Mitigation_Quantifying_and_Reducing_Identity_Leakage_in_CVPR_2026_paper.html) | 身份保护、隐私泄露 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/George_From_Measurement_to_Mitigation_Quantifying_and_Reducing_Identity_Leakage_in_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Do Vision-Language Models Leak What They Learn? Adaptive Token-Weighted Model Inversion Attacks](https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_Do_Vision-Language_Models_Leak_What_They_Learn_Adaptive_Token-Weighted_Model_CVPR_2026_paper.html) | 反演攻击、多模态、隐私泄露 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Nguyen_Do_Vision-Language_Models_Leak_What_They_Learn_Adaptive_Token-Weighted_Model_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Revisiting Geometric Obfuscation with Dual Convergent Lines for Privacy-Preserving Image Queries in Visual Localization](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Revisiting_Geometric_Obfuscation_with_Dual_Convergent_Lines_for_Privacy-Preserving_Image_CVPR_2026_paper.html) | 匿名化、位置隐私、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_Revisiting_Geometric_Obfuscation_with_Dual_Convergent_Lines_for_Privacy-Preserving_Image_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [PrivateEyes: Gaze-Preserving Anonymization for Data Sharing](https://openaccess.thecvf.com/content/CVPR2026/html/Gupta_PrivateEyes_Gaze-Preserving_Anonymization_for_Data_Sharing_CVPR_2026_paper.html) | 匿名化、数据共享 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Gupta_PrivateEyes_Gaze-Preserving_Anonymization_for_Data_Sharing_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [PrivSynth: Alternating and Control-Based Optimization for Privacy and Utility in Synthetic Data](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_PrivSynth_Alternating_and_Control-Based_Optimization_for_Privacy_and_Utility_in_CVPR_2026_paper.html) | 视觉隐私 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_PrivSynth_Alternating_and_Control-Based_Optimization_for_Privacy_and_Utility_in_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [DeepProtect: Proactive Face-Swapping Defense using Identity Blending and Attribute Distortion](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_DeepProtect_Proactive_Face-Swapping_Defense_using_Identity_Blending_and_Attribute_Distortion_CVPR_2026_paper.html) | 身份保护、换脸防护 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Lee_DeepProtect_Proactive_Face-Swapping_Defense_using_Identity_Blending_and_Attribute_Distortion_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Protego: User-Centric Pose-Invariant Privacy Protection Against Face Recognition-Induced Digital Footprint Exposure](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Protego_User-Centric_Pose-Invariant_Privacy_Protection_Against_Face_Recognition-Induced_Digital_Footprint_CVPR_2026_paper.html) | 身份保护、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_Protego_User-Centric_Pose-Invariant_Privacy_Protection_Against_Face_Recognition-Induced_Digital_Footprint_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [What Your Features Reveal: Data-Efficient Black-Box Feature Inversion Attack for Split DNNs](https://openaccess.thecvf.com/content/CVPR2026/html/Ren_What_Your_Features_Reveal_Data-Efficient_Black-Box_Feature_Inversion_Attack_for_CVPR_2026_paper.html) | 反演攻击 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Ren_What_Your_Features_Reveal_Data-Efficient_Black-Box_Feature_Inversion_Attack_for_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [FedAlign: Differentially Private Distribution Alignment for Non-IID Federated Learning](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_FedAlign_Differentially_Private_Distribution_Alignment_for_Non-IID_Federated_Learning_CVPR_2026_paper.html) | 差分隐私、联邦学习 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_FedAlign_Differentially_Private_Distribution_Alignment_for_Non-IID_Federated_Learning_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [SAGE: Style-Adaptive Generalization for Privacy-Constrained Semantic Segmentation Across Domains](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SAGE_Style-Adaptive_Generalization_for_Privacy-Constrained_Semantic_Segmentation_Across_Domains_CVPR_2026_paper.html) | 视觉隐私、语义分割、域泛化 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Li_SAGE_Style-Adaptive_Generalization_for_Privacy-Constrained_Semantic_Segmentation_Across_Domains_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [LDP-Slicing: Local Differential Privacy for Images via Randomized Bit-Plane Slicing](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_LDP-Slicing_Local_Differential_Privacy_for_Images_via_Randomized_Bit-Plane_Slicing_CVPR_2026_paper.html) | 差分隐私 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Cao_LDP-Slicing_Local_Differential_Privacy_for_Images_via_Randomized_Bit-Plane_Slicing_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [A Unified Perspective on Adversarial Membership Manipulation in Vision Models](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_A_Unified_Perspective_on_Adversarial_Membership_Manipulation_in_Vision_Models_CVPR_2026_paper.html) | 成员推断 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Gao_A_Unified_Perspective_on_Adversarial_Membership_Manipulation_in_Vision_Models_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Bridging Privacy and Provenance: Traceable Virtual Identity Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_Bridging_Privacy_and_Provenance_Traceable_Virtual_Identity_Generation_CVPR_2026_paper.html) | 身份保护、生成隐私 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Zeng_Bridging_Privacy_and_Provenance_Traceable_Virtual_Identity_Generation_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Taming Noise-Induced Prototype Degradation for Privacy-Preserving Personalized Federated Fine-Tuning](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Taming_Noise-Induced_Prototype_Degradation_for_Privacy-Preserving_Personalized_Federated_Fine-Tuning_CVPR_2026_paper.html) | 联邦学习、防止滥用 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_Taming_Noise-Induced_Prototype_Degradation_for_Privacy-Preserving_Personalized_Federated_Fine-Tuning_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [UniDef: Universal Defense Against Unauthorized Image Manipulation](https://openaccess.thecvf.com/content/CVPR2026/html/Shao_UniDef_Universal_Defense_Against_Unauthorized_Image_Manipulation_CVPR_2026_paper.html) | 防止滥用 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Shao_UniDef_Universal_Defense_Against_Unauthorized_Image_Manipulation_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Differentially Private 2D Human Pose Estimation](https://openaccess.thecvf.com/content/CVPR2026/html/Sivangi_Differentially_Private_2D_Human_Pose_Estimation_CVPR_2026_paper.html) | 差分隐私 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Sivangi_Differentially_Private_2D_Human_Pose_Estimation_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Frequency-domain Manipulation for Face Obfuscation](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Frequency-domain_Manipulation_for_Face_Obfuscation_CVPR_2026_paper.html) | 匿名化、身份保护、频域分析 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_Frequency-domain_Manipulation_for_Face_Obfuscation_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
+| [FedMOP: Achieving Enhanced Privacy and Performance in Federated Learning via Momentum Orthogonal Projection](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FedMOP_Achieving_Enhanced_Privacy_and_Performance_in_Federated_Learning_via_CVPR_2026_paper.html) | 联邦学习 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_FedMOP_Achieving_Enhanced_Privacy_and_Performance_in_Federated_Learning_via_CVPR_2026_paper.pdf) · [代码](https://github.com/zyl123456aB/FedMOP) |
+| [DP-FedAdamW: An Efficient Optimizer for Differentially Private Federated Large Models](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_DP-FedAdamW_An_Efficient_Optimizer_for_Differentially_Private_Federated_Large_Models_CVPR_2026_paper.html) | 差分隐私、联邦学习、多模态 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Liu_DP-FedAdamW_An_Efficient_Optimizer_for_Differentially_Private_Federated_Large_Models_CVPR_2026_paper.pdf) · [代码](https://github.com/junkangLiu0/DP-FedAdamW) |
+| [Personalized Federated Training of Diffusion Models with Privacy Guarantees](https://openaccess.thecvf.com/content/CVPR2026/html/Patel_Personalized_Federated_Training_of_Diffusion_Models_with_Privacy_Guarantees_CVPR_2026_paper.html) | 联邦学习、防止滥用、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Patel_Personalized_Federated_Training_of_Diffusion_Models_with_Privacy_Guarantees_CVPR_2026_paper.pdf) |
+| [Black-box Membership Inference Attacks on the Pre-training Data of Image-generation Models](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_Black-box_Membership_Inference_Attacks_on_the_Pre-training_Data_of_Image-generation_CVPR_2026_paper.html) | 成员推断 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Qi_Black-box_Membership_Inference_Attacks_on_the_Pre-training_Data_of_Image-generation_CVPR_2026_paper.pdf) |
+| [Reinforcement-Guided Synthetic Data Generation for Privacy-Sensitive Identity Recognition](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Reinforcement-Guided_Synthetic_Data_Generation_for_Privacy-Sensitive_Identity_Recognition_CVPR_2026_paper.html) | 身份保护、生成隐私 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Jia_Reinforcement-Guided_Synthetic_Data_Generation_for_Privacy-Sensitive_Identity_Recognition_CVPR_2026_paper.pdf) |
+| [Adapter Shield: A Unified Framework with Built-in Authentication for Preventing Unauthorized Zero-Shot Image-to-Image Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Adapter_Shield_A_Unified_Framework_with_Built-in_Authentication_for_Preventing_CVPR_2026_paper.html) | 防止滥用、零样本 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Jia_Adapter_Shield_A_Unified_Framework_with_Built-in_Authentication_for_Preventing_CVPR_2026_paper.pdf) |
+| [Unsafe2Safe: Controllable Image Anonymization for Downstream Utility](https://openaccess.thecvf.com/content/CVPR2026/html/Dinh_Unsafe2Safe_Controllable_Image_Anonymization_for_Downstream_Utility_CVPR_2026_paper.html) | 匿名化 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Dinh_Unsafe2Safe_Controllable_Image_Anonymization_for_Downstream_Utility_CVPR_2026_paper.pdf) |
+| [No Way To Steal My Face: Proactive Defense Against Identity-Preserving Personalized Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_No_Way_To_Steal_My_Face_Proactive_Defense_Against_Identity-Preserving_CVPR_2026_paper.html) | 身份保护、个性化生成 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Xiong_No_Way_To_Steal_My_Face_Proactive_Defense_Against_Identity-Preserving_CVPR_2026_paper.pdf) |
+| [Towards Cross-Modal Preservation, Consistency and Alignment for Privacy-Preserving Visible-Infrared Person Re-Identification](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_Towards_Cross-Modal_Preservation_Consistency_and_Alignment_for_Privacy-Preserving_Visible-Infrared_Person_CVPR_2026_paper.html) | 身份保护 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Xie_Towards_Cross-Modal_Preservation_Consistency_and_Alignment_for_Privacy-Preserving_Visible-Infrared_Person_CVPR_2026_paper.pdf) |
+| [From Measurement to Mitigation: Quantifying and Reducing Identity Leakage in Image Representation Encoders with Linear Subspace Removal](https://openaccess.thecvf.com/content/CVPR2026/html/George_From_Measurement_to_Mitigation_Quantifying_and_Reducing_Identity_Leakage_in_CVPR_2026_paper.html) | 身份保护、隐私泄露 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/George_From_Measurement_to_Mitigation_Quantifying_and_Reducing_Identity_Leakage_in_CVPR_2026_paper.pdf) |
+| [Do Vision-Language Models Leak What They Learn? Adaptive Token-Weighted Model Inversion Attacks](https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_Do_Vision-Language_Models_Leak_What_They_Learn_Adaptive_Token-Weighted_Model_CVPR_2026_paper.html) | 反演攻击、多模态、隐私泄露 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Nguyen_Do_Vision-Language_Models_Leak_What_They_Learn_Adaptive_Token-Weighted_Model_CVPR_2026_paper.pdf) |
+| [Revisiting Geometric Obfuscation with Dual Convergent Lines for Privacy-Preserving Image Queries in Visual Localization](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Revisiting_Geometric_Obfuscation_with_Dual_Convergent_Lines_for_Privacy-Preserving_Image_CVPR_2026_paper.html) | 匿名化、位置隐私、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_Revisiting_Geometric_Obfuscation_with_Dual_Convergent_Lines_for_Privacy-Preserving_Image_CVPR_2026_paper.pdf) |
+| [PrivateEyes: Gaze-Preserving Anonymization for Data Sharing](https://openaccess.thecvf.com/content/CVPR2026/html/Gupta_PrivateEyes_Gaze-Preserving_Anonymization_for_Data_Sharing_CVPR_2026_paper.html) | 匿名化、数据共享 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Gupta_PrivateEyes_Gaze-Preserving_Anonymization_for_Data_Sharing_CVPR_2026_paper.pdf) |
+| [PrivSynth: Alternating and Control-Based Optimization for Privacy and Utility in Synthetic Data](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_PrivSynth_Alternating_and_Control-Based_Optimization_for_Privacy_and_Utility_in_CVPR_2026_paper.html) | 视觉隐私 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_PrivSynth_Alternating_and_Control-Based_Optimization_for_Privacy_and_Utility_in_CVPR_2026_paper.pdf) |
+| [DeepProtect: Proactive Face-Swapping Defense using Identity Blending and Attribute Distortion](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_DeepProtect_Proactive_Face-Swapping_Defense_using_Identity_Blending_and_Attribute_Distortion_CVPR_2026_paper.html) | 身份保护、换脸防护 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Lee_DeepProtect_Proactive_Face-Swapping_Defense_using_Identity_Blending_and_Attribute_Distortion_CVPR_2026_paper.pdf) |
+| [Protego: User-Centric Pose-Invariant Privacy Protection Against Face Recognition-Induced Digital Footprint Exposure](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Protego_User-Centric_Pose-Invariant_Privacy_Protection_Against_Face_Recognition-Induced_Digital_Footprint_CVPR_2026_paper.html) | 身份保护、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_Protego_User-Centric_Pose-Invariant_Privacy_Protection_Against_Face_Recognition-Induced_Digital_Footprint_CVPR_2026_paper.pdf) |
+| [What Your Features Reveal: Data-Efficient Black-Box Feature Inversion Attack for Split DNNs](https://openaccess.thecvf.com/content/CVPR2026/html/Ren_What_Your_Features_Reveal_Data-Efficient_Black-Box_Feature_Inversion_Attack_for_CVPR_2026_paper.html) | 反演攻击 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Ren_What_Your_Features_Reveal_Data-Efficient_Black-Box_Feature_Inversion_Attack_for_CVPR_2026_paper.pdf) |
+| [FedAlign: Differentially Private Distribution Alignment for Non-IID Federated Learning](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_FedAlign_Differentially_Private_Distribution_Alignment_for_Non-IID_Federated_Learning_CVPR_2026_paper.html) | 差分隐私、联邦学习 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_FedAlign_Differentially_Private_Distribution_Alignment_for_Non-IID_Federated_Learning_CVPR_2026_paper.pdf) |
+| [SAGE: Style-Adaptive Generalization for Privacy-Constrained Semantic Segmentation Across Domains](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SAGE_Style-Adaptive_Generalization_for_Privacy-Constrained_Semantic_Segmentation_Across_Domains_CVPR_2026_paper.html) | 视觉隐私、语义分割、域泛化 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Li_SAGE_Style-Adaptive_Generalization_for_Privacy-Constrained_Semantic_Segmentation_Across_Domains_CVPR_2026_paper.pdf) |
+| [LDP-Slicing: Local Differential Privacy for Images via Randomized Bit-Plane Slicing](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_LDP-Slicing_Local_Differential_Privacy_for_Images_via_Randomized_Bit-Plane_Slicing_CVPR_2026_paper.html) | 差分隐私 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Cao_LDP-Slicing_Local_Differential_Privacy_for_Images_via_Randomized_Bit-Plane_Slicing_CVPR_2026_paper.pdf) |
+| [A Unified Perspective on Adversarial Membership Manipulation in Vision Models](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_A_Unified_Perspective_on_Adversarial_Membership_Manipulation_in_Vision_Models_CVPR_2026_paper.html) | 成员推断 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Gao_A_Unified_Perspective_on_Adversarial_Membership_Manipulation_in_Vision_Models_CVPR_2026_paper.pdf) |
+| [Bridging Privacy and Provenance: Traceable Virtual Identity Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_Bridging_Privacy_and_Provenance_Traceable_Virtual_Identity_Generation_CVPR_2026_paper.html) | 身份保护、生成隐私 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Zeng_Bridging_Privacy_and_Provenance_Traceable_Virtual_Identity_Generation_CVPR_2026_paper.pdf) |
+| [Taming Noise-Induced Prototype Degradation for Privacy-Preserving Personalized Federated Fine-Tuning](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Taming_Noise-Induced_Prototype_Degradation_for_Privacy-Preserving_Personalized_Federated_Fine-Tuning_CVPR_2026_paper.html) | 联邦学习、防止滥用 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_Taming_Noise-Induced_Prototype_Degradation_for_Privacy-Preserving_Personalized_Federated_Fine-Tuning_CVPR_2026_paper.pdf) |
+| [UniDef: Universal Defense Against Unauthorized Image Manipulation](https://openaccess.thecvf.com/content/CVPR2026/html/Shao_UniDef_Universal_Defense_Against_Unauthorized_Image_Manipulation_CVPR_2026_paper.html) | 防止滥用 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Shao_UniDef_Universal_Defense_Against_Unauthorized_Image_Manipulation_CVPR_2026_paper.pdf) |
+| [Differentially Private 2D Human Pose Estimation](https://openaccess.thecvf.com/content/CVPR2026/html/Sivangi_Differentially_Private_2D_Human_Pose_Estimation_CVPR_2026_paper.html) | 差分隐私 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Sivangi_Differentially_Private_2D_Human_Pose_Estimation_CVPR_2026_paper.pdf) |
+| [Frequency-domain Manipulation for Face Obfuscation](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Frequency-domain_Manipulation_for_Face_Obfuscation_CVPR_2026_paper.html) | 匿名化、身份保护、频域分析 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_Frequency-domain_Manipulation_for_Face_Obfuscation_CVPR_2026_paper.pdf) |
+
+</details>
 
 <a name="cvpr2026-w"></a>
 
-### 图像水印 · 13 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　13 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [All in One: Unifying Deepfake Detection, Tampering Localization, and Source Tracing with a Robust Landmark-Identity Watermark](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_All_in_One_Unifying_Deepfake_Detection_Tampering_Localization_and_Source_CVPR_2026_paper.html) | 篡改定位、版权溯源、鲁棒水印 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_All_in_One_Unifying_Deepfake_Detection_Tampering_Localization_and_Source_CVPR_2026_paper.pdf) · [代码](https://github.com/vpsg-research/LIDMark) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Meta-FC: Meta-Learning with Feature Consistency for Robust and Generalizable Watermarking](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Meta-FC_Meta-Learning_with_Feature_Consistency_for_Robust_and_Generalizable_Watermarking_CVPR_2026_paper.html) | 鲁棒水印、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Meta-FC_Meta-Learning_with_Feature_Consistency_for_Robust_and_Generalizable_Watermarking_CVPR_2026_paper.pdf) · [代码](https://github.com/007-li/Meta-FC) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [TokenTrace: Multi-Concept Attribution through Watermarked Token Recovery](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_TokenTrace_Multi-Concept_Attribution_through_Watermarked_Token_Recovery_CVPR_2026_paper.html) | 篡改定位、版权溯源 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_TokenTrace_Multi-Concept_Attribution_through_Watermarked_Token_Recovery_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [RAVEN: Erasing Invisible Watermarks via Novel View Synthesis](https://openaccess.thecvf.com/content/CVPR2026/html/Shamshad_RAVEN_Erasing_Invisible_Watermarks_via_Novel_View_Synthesis_CVPR_2026_paper.html) | 水印安全、不可见水印 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Shamshad_RAVEN_Erasing_Invisible_Watermarks_via_Novel_View_Synthesis_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [GROW: Watermark Generation with Progressive Guidance for Diffusion Models](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_GROW_Watermark_Generation_with_Progressive_Guidance_for_Diffusion_Models_CVPR_2026_paper.html) | 生成式水印、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Luo_GROW_Watermark_Generation_with_Progressive_Guidance_for_Diffusion_Models_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Rel-Zero: Harnessing Patch-Pair Invariance for Robust Zero-Watermarking Against AI Editing](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Rel-Zero_Harnessing_Patch-Pair_Invariance_for_Robust_Zero-Watermarking_Against_AI_Editing_CVPR_2026_paper.html) | 零水印、鲁棒水印 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_Rel-Zero_Harnessing_Patch-Pair_Invariance_for_Robust_Zero-Watermarking_Against_AI_Editing_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [NOWA: Null-space Optical Watermark for Invisible Capture Fingerprinting and Tamper Localization](https://openaccess.thecvf.com/content/CVPR2026/html/Vargas_NOWA_Null-space_Optical_Watermark_for_Invisible_Capture_Fingerprinting_and_Tamper_CVPR_2026_paper.html) | 篡改定位、不可见水印、版权溯源 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Vargas_NOWA_Null-space_Optical_Watermark_for_Invisible_Capture_Fingerprinting_and_Tamper_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [MaxMark: High-Capacity Diffusion-Native Watermarking via Robust and Invertible Latent Embedding](https://openaccess.thecvf.com/content/CVPR2026/html/Chang_MaxMark_High-Capacity_Diffusion-Native_Watermarking_via_Robust_and_Invertible_Latent_Embedding_CVPR_2026_paper.html) | 生成式水印、鲁棒水印、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Chang_MaxMark_High-Capacity_Diffusion-Native_Watermarking_via_Robust_and_Invertible_Latent_Embedding_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [Decoupling Defense Strategies for Robust Image Watermarking](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Decoupling_Defense_Strategies_for_Robust_Image_Watermarking_CVPR_2026_paper.html) | 鲁棒水印 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_Decoupling_Defense_Strategies_for_Robust_Image_Watermarking_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [ClusterMark: Towards Robust Watermarking for Autoregressive Image Generators with Visual Token Clustering](https://openaccess.thecvf.com/content/CVPR2026/html/Lukovnikov_ClusterMark_Towards_Robust_Watermarking_for_Autoregressive_Image_Generators_with_Visual_CVPR_2026_paper.html) | 生成式水印、鲁棒水印、自回归模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Lukovnikov_ClusterMark_Towards_Robust_Watermarking_for_Autoregressive_Image_Generators_with_Visual_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [TIACam: Text-Anchored Invariant Feature Learning with Auto-Augmentation for Camera-Robust Zero-Watermarking](https://openaccess.thecvf.com/content/CVPR2026/html/Tanvir_TIACam_Text-Anchored_Invariant_Feature_Learning_with_Auto-Augmentation_for_Camera-Robust_Zero-Watermarking_CVPR_2026_paper.html) | 零水印、鲁棒水印 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Tanvir_TIACam_Text-Anchored_Invariant_Feature_Learning_with_Auto-Augmentation_for_Camera-Robust_Zero-Watermarking_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [RecoverMark: Robust Watermarking for Localization and Recovery of Manipulated Faces](https://openaccess.thecvf.com/content/CVPR2026/html/An_RecoverMark_Robust_Watermarking_for_Localization_and_Recovery_of_Manipulated_Faces_CVPR_2026_paper.html) | 篡改定位、鲁棒水印、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/An_RecoverMark_Robust_Watermarking_for_Localization_and_Recovery_of_Manipulated_Faces_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
-| [PECCVAI: Overcoming the Brittleness of AI Image Watermarking Under Visual Paraphrasing Attacks](https://openaccess.thecvf.com/content/CVPR2026/html/Dixit_PECCVAI_Overcoming_the_Brittleness_of_AI_Image_Watermarking_Under_Visual_CVPR_2026_paper.html) | 水印安全、鲁棒性评测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Dixit_PECCVAI_Overcoming_the_Brittleness_of_AI_Image_Watermarking_Under_Visual_CVPR_2026_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2026?day=all) |
+| [All in One: Unifying Deepfake Detection, Tampering Localization, and Source Tracing with a Robust Landmark-Identity Watermark](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_All_in_One_Unifying_Deepfake_Detection_Tampering_Localization_and_Source_CVPR_2026_paper.html) | 篡改定位、版权溯源、鲁棒水印 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_All_in_One_Unifying_Deepfake_Detection_Tampering_Localization_and_Source_CVPR_2026_paper.pdf) · [代码](https://github.com/vpsg-research/LIDMark) |
+| [Meta-FC: Meta-Learning with Feature Consistency for Robust and Generalizable Watermarking](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Meta-FC_Meta-Learning_with_Feature_Consistency_for_Robust_and_Generalizable_Watermarking_CVPR_2026_paper.html) | 鲁棒水印、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Meta-FC_Meta-Learning_with_Feature_Consistency_for_Robust_and_Generalizable_Watermarking_CVPR_2026_paper.pdf) · [代码](https://github.com/007-li/Meta-FC) |
+| [TokenTrace: Multi-Concept Attribution through Watermarked Token Recovery](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_TokenTrace_Multi-Concept_Attribution_through_Watermarked_Token_Recovery_CVPR_2026_paper.html) | 篡改定位、版权溯源 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_TokenTrace_Multi-Concept_Attribution_through_Watermarked_Token_Recovery_CVPR_2026_paper.pdf) |
+| [RAVEN: Erasing Invisible Watermarks via Novel View Synthesis](https://openaccess.thecvf.com/content/CVPR2026/html/Shamshad_RAVEN_Erasing_Invisible_Watermarks_via_Novel_View_Synthesis_CVPR_2026_paper.html) | 水印安全、不可见水印 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Shamshad_RAVEN_Erasing_Invisible_Watermarks_via_Novel_View_Synthesis_CVPR_2026_paper.pdf) |
+| [GROW: Watermark Generation with Progressive Guidance for Diffusion Models](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_GROW_Watermark_Generation_with_Progressive_Guidance_for_Diffusion_Models_CVPR_2026_paper.html) | 生成式水印、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Luo_GROW_Watermark_Generation_with_Progressive_Guidance_for_Diffusion_Models_CVPR_2026_paper.pdf) |
+| [Rel-Zero: Harnessing Patch-Pair Invariance for Robust Zero-Watermarking Against AI Editing](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Rel-Zero_Harnessing_Patch-Pair_Invariance_for_Robust_Zero-Watermarking_Against_AI_Editing_CVPR_2026_paper.html) | 零水印、鲁棒水印 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_Rel-Zero_Harnessing_Patch-Pair_Invariance_for_Robust_Zero-Watermarking_Against_AI_Editing_CVPR_2026_paper.pdf) |
+| [NOWA: Null-space Optical Watermark for Invisible Capture Fingerprinting and Tamper Localization](https://openaccess.thecvf.com/content/CVPR2026/html/Vargas_NOWA_Null-space_Optical_Watermark_for_Invisible_Capture_Fingerprinting_and_Tamper_CVPR_2026_paper.html) | 篡改定位、不可见水印、版权溯源 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Vargas_NOWA_Null-space_Optical_Watermark_for_Invisible_Capture_Fingerprinting_and_Tamper_CVPR_2026_paper.pdf) |
+| [MaxMark: High-Capacity Diffusion-Native Watermarking via Robust and Invertible Latent Embedding](https://openaccess.thecvf.com/content/CVPR2026/html/Chang_MaxMark_High-Capacity_Diffusion-Native_Watermarking_via_Robust_and_Invertible_Latent_Embedding_CVPR_2026_paper.html) | 生成式水印、鲁棒水印、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Chang_MaxMark_High-Capacity_Diffusion-Native_Watermarking_via_Robust_and_Invertible_Latent_Embedding_CVPR_2026_paper.pdf) |
+| [Decoupling Defense Strategies for Robust Image Watermarking](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Decoupling_Defense_Strategies_for_Robust_Image_Watermarking_CVPR_2026_paper.html) | 鲁棒水印 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_Decoupling_Defense_Strategies_for_Robust_Image_Watermarking_CVPR_2026_paper.pdf) |
+| [ClusterMark: Towards Robust Watermarking for Autoregressive Image Generators with Visual Token Clustering](https://openaccess.thecvf.com/content/CVPR2026/html/Lukovnikov_ClusterMark_Towards_Robust_Watermarking_for_Autoregressive_Image_Generators_with_Visual_CVPR_2026_paper.html) | 生成式水印、鲁棒水印、自回归模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Lukovnikov_ClusterMark_Towards_Robust_Watermarking_for_Autoregressive_Image_Generators_with_Visual_CVPR_2026_paper.pdf) |
+| [TIACam: Text-Anchored Invariant Feature Learning with Auto-Augmentation for Camera-Robust Zero-Watermarking](https://openaccess.thecvf.com/content/CVPR2026/html/Tanvir_TIACam_Text-Anchored_Invariant_Feature_Learning_with_Auto-Augmentation_for_Camera-Robust_Zero-Watermarking_CVPR_2026_paper.html) | 零水印、鲁棒水印 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Tanvir_TIACam_Text-Anchored_Invariant_Feature_Learning_with_Auto-Augmentation_for_Camera-Robust_Zero-Watermarking_CVPR_2026_paper.pdf) |
+| [RecoverMark: Robust Watermarking for Localization and Recovery of Manipulated Faces](https://openaccess.thecvf.com/content/CVPR2026/html/An_RecoverMark_Robust_Watermarking_for_Localization_and_Recovery_of_Manipulated_Faces_CVPR_2026_paper.html) | 篡改定位、鲁棒水印、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/An_RecoverMark_Robust_Watermarking_for_Localization_and_Recovery_of_Manipulated_Faces_CVPR_2026_paper.pdf) |
+| [PECCVAI: Overcoming the Brittleness of AI Image Watermarking Under Visual Paraphrasing Attacks](https://openaccess.thecvf.com/content/CVPR2026/html/Dixit_PECCVAI_Overcoming_the_Brittleness_of_AI_Image_Watermarking_Under_Visual_CVPR_2026_paper.html) | 水印安全、鲁棒性评测 | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Dixit_PECCVAI_Overcoming_the_Brittleness_of_AI_Image_Watermarking_Under_Visual_CVPR_2026_paper.pdf) |
 
----
+</details>
+
+</details>
 
 <a name="eccv2026"></a>
 
-## ECCV 2026
-
-[AI 生成检测 9 篇](#eccv2026-d)　·　[隐私保护 3 篇](#eccv2026-p)　·　[图像水印 2 篇](#eccv2026-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>ECCV 2026</strong>　·　14 篇</summary>
 
 <a name="eccv2026-d"></a>
 
-### AI 生成检测 · 9 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　9 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Few-Shot Synthetic Image Attribution: Identifying Unseen Generators with Limited Samples](https://arxiv.org/abs/2509.25682) | 模型溯源、生成图像 | [PDF](https://arxiv.org/pdf/2509.25682) · [代码](https://github.com/teheperinko541/OmniDFA) |
 | [SPLIT: Training-Free AI-Generated and Partially Edited Video Detection via Spatial Patch-Level Incoherence and Temporal Roughness](https://arxiv.org/abs/2607.02886) | 视频、免训练 | [PDF](https://arxiv.org/pdf/2607.02886) · [代码](https://github.com/mldljyh/SPLIT) |
-| [Preserving Knowledge across Space and Time for Continual Video Deepfake Detection](https://arxiv.org/abs/2609.03446) | 深度伪造、视频 | [PDF](https://arxiv.org/pdf/2609.03446) · [代码](https://github.com/rama0126/MSFD) · [出处](https://github.com/ant-research/Awesome-AIGC-Image-Video-Detection#research-papers) |
+| [Preserving Knowledge across Space and Time for Continual Video Deepfake Detection](https://arxiv.org/abs/2609.03446) | 深度伪造、视频 | [PDF](https://arxiv.org/pdf/2609.03446) · [代码](https://github.com/rama0126/MSFD) |
 | [R²M: Real-Aware Residual Model Merging for Robust and Generalizable Deepfake Detection](https://arxiv.org/abs/2509.24367) | 深度伪造、鲁棒性 | [PDF](https://arxiv.org/pdf/2509.24367) |
 | [μFlow: Leveraging Average Images for Improving Generalisation of Deepfake Faces Detectors](https://arxiv.org/abs/2606.30528) | 深度伪造、人脸 | [PDF](https://arxiv.org/pdf/2606.30528) |
 | [FAIR: Feature-Augmented Implicit Regularization for AI-generated Fake Image Detection](https://arxiv.org/abs/2607.22087) | 生成图像、图像 | [PDF](https://arxiv.org/pdf/2607.22087) |
 | [Prior-Conditioned Gaussian Discriminants for Generalizable AI-generated Image Detection](https://arxiv.org/abs/2608.18523) | 生成图像、图像 | [PDF](https://arxiv.org/pdf/2608.18523) |
 | [LoRC: Detecting AI-Generated Images via Low-Rank Collapse in Semantic Residuals](https://arxiv.org/abs/2608.20882) | 生成图像、图像 | [PDF](https://arxiv.org/pdf/2608.20882) |
-| [APT: Anchor-aligned Perturbations for Tamper Localization in Fully Regenerated Images](https://arxiv.org/abs/2608.30656) | 定位、生成图像 | [PDF](https://arxiv.org/pdf/2608.30656) · [出处](https://github.com/ant-research/Awesome-AIGC-Image-Video-Detection#research-papers) |
+| [APT: Anchor-aligned Perturbations for Tamper Localization in Fully Regenerated Images](https://arxiv.org/abs/2608.30656) | 定位、生成图像 | [PDF](https://arxiv.org/pdf/2608.30656) |
+
+</details>
 
 <a name="eccv2026-p"></a>
 
-### 隐私保护 · 3 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　3 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -277,99 +284,112 @@
 | [Anti-Prompt: Image Protection against Text-Guided Image-to-Video Generation](https://arxiv.org/abs/2607.01499) | 视频、图像 | [PDF](https://arxiv.org/pdf/2607.01499) |
 | [3D FaceShell: Attribute Transfer in 3D Face Avatars as a VLM Defense Mechanism](https://arxiv.org/abs/2607.16280) | 人脸、三维视觉 | [PDF](https://arxiv.org/pdf/2607.16280) |
 
+</details>
+
 <a name="eccv2026-w"></a>
 
-### 图像水印 · 2 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　2 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [LoT-Pass: Long-term-robust Image Watermarking for Image to Video Generation](https://arxiv.org/abs/2509.17773) | 视频、鲁棒性 | [PDF](https://arxiv.org/pdf/2509.17773) · [代码](https://github.com/MrCrims/I2VWM-Robust-Watermarking-for-Image-to-Video-Generation) |
 | [BiSLW: Bi-Spectral Latent Watermarking for Generative Diffusion Models](https://arxiv.org/abs/2607.02643) | 扩散模型 | [PDF](https://arxiv.org/pdf/2607.02643) |
 
----
+</details>
+
+</details>
 
 <a name="neurips2026"></a>
 
-## NeurIPS 2026
-
-[AI 生成检测 19 篇](#neurips2026-d)　·　[隐私保护 7 篇](#neurips2026-p)　·　[图像水印 11 篇](#neurips2026-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>NeurIPS 2026</strong>　·　37 篇</summary>
 
 <a name="neurips2026-d"></a>
 
-### AI 生成检测 · 19 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　19 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [FakeParts: a New Family of AI-Generated Video Forgeries](https://neurips.cc/virtual/2026/poster/138979) | 视频检测 | [出处](https://jalammar.github.io/neurips_2026/p/138979/) |
-| [SynthForensics: Benchmarking and Evaluating People-Centric Synthetic Video Deepfakes](https://neurips.cc/virtual/2026/poster/139072) | 深度伪造、视频检测、基准评测 | [出处](https://jalammar.github.io/neurips_2026/p/139072/) |
-| [DeepfakeGenome: Toward Next-Generation Deepfake Attribution](https://neurips.cc/virtual/2026/poster/139410) | 深度伪造、生成溯源 | [出处](https://jalammar.github.io/neurips_2026/p/139410/) |
-| [BIAS-ID: A Framework for Analyzing Transformation Biases in AI-Generated Image Detectors](https://neurips.cc/virtual/2026/poster/139597) | 图像检测 | [出处](https://jalammar.github.io/neurips_2026/p/139597/) |
-| [Multimodal AI Detection In Two Words](https://neurips.cc/virtual/2026/poster/148150) | 多模态 | [出处](https://jalammar.github.io/neurips_2026/p/148150/) |
-| [ManipShield: A Unified Framework for Image Manipulation Detection, Localization and Explanation](https://neurips.cc/virtual/2026/poster/148836) | 可解释性、图像检测 | [出处](https://jalammar.github.io/neurips_2026/p/148836/) |
-| [SAGE: Semantic-Agnostic Image Embedding for Generalized AI-Generated Image Detection](https://neurips.cc/virtual/2026/poster/149194) | 跨域泛化、图像检测 | [出处](https://jalammar.github.io/neurips_2026/p/149194/) |
-| [MIRROR: Manifold Ideal Reference ReconstructOR for AI-Generated Image Detection](https://neurips.cc/virtual/2026/poster/149292) | 图像检测 | [出处](https://jalammar.github.io/neurips_2026/p/149292/) |
-| [Video Forensic Self-Descriptions: Leveraging Temporally Distributed Forensic Microstructures for Zero-Shot Detection of AI-Generated Videos](https://neurips.cc/virtual/2026/poster/149484) | 视频检测、零样本 | [出处](https://jalammar.github.io/neurips_2026/p/149484/) |
-| [Less is More: Fewer Tokens and Blocks Make AIGI Detection Faster and More Generalizable](https://neurips.cc/virtual/2026/poster/150053) | 跨域泛化 | [出处](https://jalammar.github.io/neurips_2026/p/150053/) |
-| [Too Aligned to be Real: Detecting AI-Generated Images via Cross-modal Alignment Shift](https://neurips.cc/virtual/2026/poster/150179) | 图像检测 | [出处](https://jalammar.github.io/neurips_2026/p/150179/) |
-| [BusterX: MLLM-Powered AI-Generated Video Forgery Detection and Explanation](https://neurips.cc/virtual/2026/poster/151123) | 视频检测、可解释性 | [出处](https://jalammar.github.io/neurips_2026/p/151123/) |
-| [FARE: Forensic Acceptance Region Estimation for Catching Bait-and-Switch Image Generators](https://neurips.cc/virtual/2026/poster/151260) | 图像检测 | [出处](https://jalammar.github.io/neurips_2026/p/151260/) |
-| [The road reaches every place, the short cut only one: Self-Adversarial Shortcut Mitigation for AI-Generated Image Detection](https://neurips.cc/virtual/2026/poster/151317) | 图像检测 | [出处](https://jalammar.github.io/neurips_2026/p/151317/) |
-| [DEDCA: Test-Time Adaptation for Generalized AI-Generated Image Detection](https://neurips.cc/virtual/2026/poster/151979) | 跨域泛化、图像检测 | [出处](https://jalammar.github.io/neurips_2026/p/151979/) |
-| [Exposing and Mitigating Temporal Attack in Deepfake Video Detection](https://neurips.cc/virtual/2026/poster/152775) | 深度伪造、视频检测、鲁棒性 | [出处](https://jalammar.github.io/neurips_2026/p/152775/) |
-| [MixForensics: Blend Before You Encode for Generalizable AI-Generated Video Detection](https://neurips.cc/virtual/2026/poster/154656) | 视频检测、跨域泛化 | [出处](https://jalammar.github.io/neurips_2026/p/154656/) |
-| [Less Supervision, Better Generalization: Weakly Supervised Fake Region Localization in Diffusion-Edited Images](https://arxiv.org/abs/2609.36882) | 扩散模型、定位 | [PDF](https://arxiv.org/pdf/2609.36882) · [出处](https://github.com/ant-research/Awesome-AIGC-Image-Video-Detection#research-papers) |
-| [Temporal Slice Learning for AI-Generated Video Detection with 400× Fewer FLOPs](https://arxiv.org/abs/2610.35148) | 视频 | [PDF](https://arxiv.org/pdf/2610.35148) · [出处](https://github.com/ant-research/Awesome-AIGC-Image-Video-Detection#research-papers) |
+| [FakeParts: a New Family of AI-Generated Video Forgeries](https://neurips.cc/virtual/2026/poster/138979) | 视频检测 | — |
+| [SynthForensics: Benchmarking and Evaluating People-Centric Synthetic Video Deepfakes](https://neurips.cc/virtual/2026/poster/139072) | 深度伪造、视频检测、基准评测 | — |
+| [DeepfakeGenome: Toward Next-Generation Deepfake Attribution](https://neurips.cc/virtual/2026/poster/139410) | 深度伪造、生成溯源 | — |
+| [BIAS-ID: A Framework for Analyzing Transformation Biases in AI-Generated Image Detectors](https://neurips.cc/virtual/2026/poster/139597) | 图像检测 | — |
+| [Multimodal AI Detection In Two Words](https://neurips.cc/virtual/2026/poster/148150) | 多模态 | — |
+| [ManipShield: A Unified Framework for Image Manipulation Detection, Localization and Explanation](https://neurips.cc/virtual/2026/poster/148836) | 可解释性、图像检测 | — |
+| [SAGE: Semantic-Agnostic Image Embedding for Generalized AI-Generated Image Detection](https://neurips.cc/virtual/2026/poster/149194) | 跨域泛化、图像检测 | — |
+| [MIRROR: Manifold Ideal Reference ReconstructOR for AI-Generated Image Detection](https://neurips.cc/virtual/2026/poster/149292) | 图像检测 | — |
+| [Video Forensic Self-Descriptions: Leveraging Temporally Distributed Forensic Microstructures for Zero-Shot Detection of AI-Generated Videos](https://neurips.cc/virtual/2026/poster/149484) | 视频检测、零样本 | — |
+| [Less is More: Fewer Tokens and Blocks Make AIGI Detection Faster and More Generalizable](https://neurips.cc/virtual/2026/poster/150053) | 跨域泛化 | — |
+| [Too Aligned to be Real: Detecting AI-Generated Images via Cross-modal Alignment Shift](https://neurips.cc/virtual/2026/poster/150179) | 图像检测 | — |
+| [BusterX: MLLM-Powered AI-Generated Video Forgery Detection and Explanation](https://neurips.cc/virtual/2026/poster/151123) | 视频检测、可解释性 | — |
+| [FARE: Forensic Acceptance Region Estimation for Catching Bait-and-Switch Image Generators](https://neurips.cc/virtual/2026/poster/151260) | 图像检测 | — |
+| [The road reaches every place, the short cut only one: Self-Adversarial Shortcut Mitigation for AI-Generated Image Detection](https://neurips.cc/virtual/2026/poster/151317) | 图像检测 | — |
+| [DEDCA: Test-Time Adaptation for Generalized AI-Generated Image Detection](https://neurips.cc/virtual/2026/poster/151979) | 跨域泛化、图像检测 | — |
+| [Exposing and Mitigating Temporal Attack in Deepfake Video Detection](https://neurips.cc/virtual/2026/poster/152775) | 深度伪造、视频检测、鲁棒性 | — |
+| [MixForensics: Blend Before You Encode for Generalizable AI-Generated Video Detection](https://neurips.cc/virtual/2026/poster/154656) | 视频检测、跨域泛化 | — |
+| [Less Supervision, Better Generalization: Weakly Supervised Fake Region Localization in Diffusion-Edited Images](https://arxiv.org/abs/2609.36882) | 扩散模型、定位 | [PDF](https://arxiv.org/pdf/2609.36882) |
+| [Temporal Slice Learning for AI-Generated Video Detection with 400× Fewer FLOPs](https://arxiv.org/abs/2610.35148) | 视频 | [PDF](https://arxiv.org/pdf/2610.35148) |
+
+</details>
 
 <a name="neurips2026-p"></a>
 
-### 隐私保护 · 7 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　7 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [How Private is Private? A Comparative Study for Face De-Identification](https://neurips.cc/virtual/2026/poster/139260) | 人脸隐私 | [出处](https://jalammar.github.io/neurips_2026/p/139260/) |
-| [ReGenHuman: Re-Generating Human Appearances for Realistic Full-Body Video Anonymization](https://neurips.cc/virtual/2026/poster/148181) | 视频隐私、匿名化 | [出处](https://jalammar.github.io/neurips_2026/p/148181/) |
-| [On the Feasibility of Identity Manipulation for Diffusion-Based Face Privacy Preservation](https://neurips.cc/virtual/2026/poster/150138) | 人脸隐私、防篡改、扩散模型 | [出处](https://jalammar.github.io/neurips_2026/p/150138/) |
-| [How Far Are VLMs from Privacy Awareness in the Physical World? An Empirical Study](https://neurips.cc/virtual/2026/poster/151382) | 数据保护 | [出处](https://jalammar.github.io/neurips_2026/p/151382/) |
-| [Asymmetric Invertible Threat: Learning Reversible Privacy Defense for Face Recognition](https://neurips.cc/virtual/2026/poster/152968) | 人脸隐私 | [出处](https://jalammar.github.io/neurips_2026/p/152968/) |
-| [My Video Stays Mine: Temporally Consistent Universal Adversarial Perturbations against Video Customization](https://neurips.cc/virtual/2026/poster/153298) | 视频隐私、防未授权使用 | [出处](https://jalammar.github.io/neurips_2026/p/153298/) |
-| [Seeing but Not Detecting: Privacy-Preserving Scene Text Attack via Hybrid Adversarial Policy Learning](https://neurips.cc/virtual/2026/poster/155570) | 隐私风险 | [出处](https://jalammar.github.io/neurips_2026/p/155570/) |
+| [How Private is Private? A Comparative Study for Face De-Identification](https://neurips.cc/virtual/2026/poster/139260) | 人脸隐私 | — |
+| [ReGenHuman: Re-Generating Human Appearances for Realistic Full-Body Video Anonymization](https://neurips.cc/virtual/2026/poster/148181) | 视频隐私、匿名化 | — |
+| [On the Feasibility of Identity Manipulation for Diffusion-Based Face Privacy Preservation](https://neurips.cc/virtual/2026/poster/150138) | 人脸隐私、防篡改、扩散模型 | — |
+| [How Far Are VLMs from Privacy Awareness in the Physical World? An Empirical Study](https://neurips.cc/virtual/2026/poster/151382) | 数据保护 | — |
+| [Asymmetric Invertible Threat: Learning Reversible Privacy Defense for Face Recognition](https://neurips.cc/virtual/2026/poster/152968) | 人脸隐私 | — |
+| [My Video Stays Mine: Temporally Consistent Universal Adversarial Perturbations against Video Customization](https://neurips.cc/virtual/2026/poster/153298) | 视频隐私、防未授权使用 | — |
+| [Seeing but Not Detecting: Privacy-Preserving Scene Text Attack via Hybrid Adversarial Policy Learning](https://neurips.cc/virtual/2026/poster/155570) | 隐私风险 | — |
+
+</details>
 
 <a name="neurips2026-w"></a>
 
-### 图像水印 · 11 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　11 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [PP-Mark: Provable and Publicly Verifiable Watermarking for Generative AI](https://neurips.cc/virtual/2026/poster/148365) | 数字水印 | [出处](https://jalammar.github.io/neurips_2026/p/148365/) |
-| [Watermarking as a Learned Intrinsic Property of Diffusion Models](https://neurips.cc/virtual/2026/poster/148799) | 生成式水印 | [出处](https://jalammar.github.io/neurips_2026/p/148799/) |
-| [RADIUM: RadioActive Decay of Image-Underlaid Marks](https://neurips.cc/virtual/2026/poster/149086) | 数字水印 | [出处](https://jalammar.github.io/neurips_2026/p/149086/) |
-| [On the Robustness of Watermarking for Autoregressive Image Generation](https://neurips.cc/virtual/2026/poster/149358) | 自回归生成、鲁棒性 | [出处](https://jalammar.github.io/neurips_2026/p/149358/) |
-| [CLaW: Codec-Guided Adaptive Latent Watermarking for Traceable Diffusion Image Generation](https://neurips.cc/virtual/2026/poster/149791) | 生成式水印、潜空间 | [出处](https://jalammar.github.io/neurips_2026/p/149791/) |
-| [Face Deepfake-aware Recovery via Semantic-driven Facial Representation-based Watermarking](https://neurips.cc/virtual/2026/poster/152471) | 人脸水印 | [出处](https://jalammar.github.io/neurips_2026/p/152471/) |
-| [Secure Seed-Based Multi-bit Watermarking for Diffusion Models from First Principles](https://neurips.cc/virtual/2026/poster/153457) | 生成式水印 | [出处](https://jalammar.github.io/neurips_2026/p/153457/) |
-| [PGID: Progressive Guided Inversion and Denoising for Robust Watermark Detection](https://neurips.cc/virtual/2026/poster/153527) | 鲁棒性 | [出处](https://jalammar.github.io/neurips_2026/p/153527/) |
-| [PrivateSeal: Low-Sensitivity Latent Directions for Diffusion-Resilient User-Specific Watermarking](https://neurips.cc/virtual/2026/poster/154676) | 生成式水印、鲁棒性、潜空间 | [出处](https://jalammar.github.io/neurips_2026/p/154676/) |
-| [TIDE: Trajectory-Aware Watermark Propagation for Text-to-Image Diffusion Models](https://neurips.cc/virtual/2026/poster/155911) | 生成式水印 | [出处](https://jalammar.github.io/neurips_2026/p/155911/) |
-| [FiLM-CAM: Keyed Feature Modulation for Conditional-Access Watermarking](https://neurips.cc/virtual/2026/poster/155950) | 数字水印 | [出处](https://jalammar.github.io/neurips_2026/p/155950/) |
+| [PP-Mark: Provable and Publicly Verifiable Watermarking for Generative AI](https://neurips.cc/virtual/2026/poster/148365) | 数字水印 | — |
+| [Watermarking as a Learned Intrinsic Property of Diffusion Models](https://neurips.cc/virtual/2026/poster/148799) | 生成式水印 | — |
+| [RADIUM: RadioActive Decay of Image-Underlaid Marks](https://neurips.cc/virtual/2026/poster/149086) | 数字水印 | — |
+| [On the Robustness of Watermarking for Autoregressive Image Generation](https://neurips.cc/virtual/2026/poster/149358) | 自回归生成、鲁棒性 | — |
+| [CLaW: Codec-Guided Adaptive Latent Watermarking for Traceable Diffusion Image Generation](https://neurips.cc/virtual/2026/poster/149791) | 生成式水印、潜空间 | — |
+| [Face Deepfake-aware Recovery via Semantic-driven Facial Representation-based Watermarking](https://neurips.cc/virtual/2026/poster/152471) | 人脸水印 | — |
+| [Secure Seed-Based Multi-bit Watermarking for Diffusion Models from First Principles](https://neurips.cc/virtual/2026/poster/153457) | 生成式水印 | — |
+| [PGID: Progressive Guided Inversion and Denoising for Robust Watermark Detection](https://neurips.cc/virtual/2026/poster/153527) | 鲁棒性 | — |
+| [PrivateSeal: Low-Sensitivity Latent Directions for Diffusion-Resilient User-Specific Watermarking](https://neurips.cc/virtual/2026/poster/154676) | 生成式水印、鲁棒性、潜空间 | — |
+| [TIDE: Trajectory-Aware Watermark Propagation for Text-to-Image Diffusion Models](https://neurips.cc/virtual/2026/poster/155911) | 生成式水印 | — |
+| [FiLM-CAM: Keyed Feature Modulation for Conditional-Access Watermarking](https://neurips.cc/virtual/2026/poster/155950) | 数字水印 | — |
 
----
+</details>
+
+</details>
 
 <a name="icml2026"></a>
 
-## ICML 2026
-
-[AI 生成检测 12 篇](#icml2026-d)　·　[隐私保护 7 篇](#icml2026-p)　·　[图像水印 5 篇](#icml2026-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>ICML 2026</strong>　·　24 篇</summary>
 
 <a name="icml2026-d"></a>
 
-### AI 生成检测 · 12 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　12 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Fleet: Few Shots Lead Effective AI-generated Image Detection](https://proceedings.mlr.press/v306/wang26eo.html) | 少样本、图像检测 | [代码](https://github.com/ICTMCG/Fleet) |
 | [PGC: Peak-Guided Calibration for Generalizable AI-Generated Image Detection](https://proceedings.mlr.press/v306/zhou26h.html) | 跨域泛化、图像检测 | [代码](https://github.com/xiaoyu6868/PGC) |
-| [TranX-Adapter: Bridging Artifacts and Semantics within MLLMs for Robust AI-generated Image Detection](https://proceedings.mlr.press/v306/wang26cj.html) | 鲁棒性、视觉语言模型 | [代码](https://github.com/DreamMr/TranX-Adapter) · [出处](https://github.com/ant-research/Awesome-AIGC-Image-Video-Detection#research-papers) |
-| [VideoVeritas: AI-Generated Video Detection via Perception Pretext Reinforcement Learning](https://proceedings.mlr.press/v306/tan26b.html) | 视频 | [代码](https://github.com/EricTan7/VideoVeritas) · [出处](https://github.com/ant-research/Awesome-AIGC-Image-Video-Detection#research-papers) |
+| [TranX-Adapter: Bridging Artifacts and Semantics within MLLMs for Robust AI-generated Image Detection](https://proceedings.mlr.press/v306/wang26cj.html) | 鲁棒性、视觉语言模型 | [代码](https://github.com/DreamMr/TranX-Adapter) |
+| [VideoVeritas: AI-Generated Video Detection via Perception Pretext Reinforcement Learning](https://proceedings.mlr.press/v306/tan26b.html) | 视频 | [代码](https://github.com/EricTan7/VideoVeritas) |
 | [Where Detectors Fail: Probing Generative Space for Generalizable AI-Generated Image Detection](https://proceedings.mlr.press/v306/cao26s.html) | 跨域泛化、图像检测 | — |
 | [OmniAID: Decoupling Semantics and Artifacts for Universal AI-Generated Image Detection in the Wild](https://proceedings.mlr.press/v306/guo26ag.html) | 跨域泛化、生成伪影、图像检测 | — |
 | [Dissect and Prune: Enhancing Robustness in AI-Generated Image Detection](https://proceedings.mlr.press/v306/kim26k.html) | 鲁棒性、图像检测 | — |
@@ -379,9 +399,12 @@
 | [FiSeR: Fine-Grained Source Representations for Cross-Domain AI Image Detection](https://proceedings.mlr.press/v306/zhang26bi.html) | 生成溯源、图像检测 | — |
 | [RA-Det: Towards Universal Detection of AI-Generated Images via Robustness Asymmetry](https://proceedings.mlr.press/v306/wang26ad.html) | 跨域泛化、鲁棒性、图像检测 | — |
 
+</details>
+
 <a name="icml2026-p"></a>
 
-### 隐私保护 · 7 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　7 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -393,9 +416,12 @@
 | [MultiPriv: Benchmarking Individual-Level Privacy Reasoning in Vision-Language Models](https://proceedings.mlr.press/v306/sun26t.html) | 多模态 | — |
 | [Localizing Memorized Regions in Diffusion Models via Coordinate-Wise Curvature Differences](https://proceedings.mlr.press/v306/kim26aq.html) | 记忆泄露、扩散模型 | — |
 
+</details>
+
 <a name="icml2026-w"></a>
 
-### 图像水印 · 5 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　5 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -405,17 +431,19 @@
 | [Towards Trustworthy and Identifiable Virtual Face Generation](https://proceedings.mlr.press/v306/li26gt.html) | 人脸水印 | — |
 | [Low-Compute Watermark Removal via Dual-Domain Natural Projection](https://proceedings.mlr.press/v306/meshram26a.html) | 水印安全 | — |
 
----
+</details>
+
+</details>
 
 <a name="iclr2026"></a>
 
-## ICLR 2026
-
-[AI 生成检测 12 篇](#iclr2026-d)　·　[隐私保护 2 篇](#iclr2026-p)　·　[图像水印 7 篇](#iclr2026-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>ICLR 2026</strong>　·　21 篇</summary>
 
 <a name="iclr2026-d"></a>
 
-### AI 生成检测 · 12 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　12 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -423,7 +451,7 @@
 | [Unveiling Perceptual Artifacts: A Fine-Grained Benchmark for Interpretable AI-Generated Image Detection](https://proceedings.iclr.cc/paper_files/paper/2026/hash/65b4e84b66ed049f8066919a803e3942-Abstract-Conference.html) | 基准评测、可解释性、生成伪影 | [代码](https://github.com/Coxy7/X-AIGD) |
 | [FakeXplain: AI-Generated Image Detection via Human-Aligned Grounded Reasoning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/701ec28790b29a5bc33832b7bdc4c3b6-Abstract-Conference.html) | 可解释性、图像检测 | [代码](https://github.com/Gennadiyev/FakeXplain) |
 | [Veritas: Generalizable Deepfake Detection via Pattern-Aware Reasoning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/6d13e085b79d454da5910e4ca82a3d9d-Abstract-Conference.html) | 深度伪造、可解释性、跨域泛化 | [代码](https://github.com/EricTan7/Veritas) |
-| [VidGuard-R1: AI-Generated Video Detection and Explanation via Reasoning MLLMs and RL](https://arxiv.org/abs/2510.02282) | 视频、视觉语言模型 | [PDF](https://arxiv.org/pdf/2510.02282) · [代码](https://github.com/kyoungjunpark/VidGuard-R1) · [出处](https://github.com/ant-research/Awesome-AIGC-Image-Video-Detection#research-papers) |
+| [VidGuard-R1: AI-Generated Video Detection and Explanation via Reasoning MLLMs and RL](https://arxiv.org/abs/2510.02282) | 视频、视觉语言模型 | [PDF](https://arxiv.org/pdf/2510.02282) · [代码](https://github.com/kyoungjunpark/VidGuard-R1) |
 | [No Pixel Left Behind: A Detail-Preserving Architecture for Robust High-Resolution AI-Generated Image Detection](https://proceedings.iclr.cc/paper_files/paper/2026/hash/820e42f39773c6cbbd875553db45658f-Abstract-Conference.html) | 鲁棒性、图像检测 | — |
 | [All Patches Matter, More Patches Better: Enhance AI-Generated Image Detection via Panoptic Patch Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/c5ee2a08fbe743b171b0b4b2bdfd6f86-Abstract-Conference.html) | 图像检测 | — |
 | [Exploring Specular Reflection Inconsistency for Generalizable Face Forgery Detection](https://proceedings.iclr.cc/paper_files/paper/2026/hash/1de15773f510ec4edd1b3a105d979667-Abstract-Conference.html) | 深度伪造、跨域泛化 | — |
@@ -432,18 +460,24 @@
 | [Enabling Your Forensic Detector Know How Well It Performs on Distorted Samples](https://proceedings.iclr.cc/paper_files/paper/2026/hash/482847908fd916b5b6b9e82525c773ad-Abstract-Conference.html) | 合成内容检测 | — |
 | [Data Provenance for Image Auto-Regressive Generation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5a1667459d0cdeb2fe6b2f0dffc5cb9d-Abstract-Conference.html) | 生成溯源、图像检测 | — |
 
+</details>
+
 <a name="iclr2026-p"></a>
 
-### 隐私保护 · 2 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　2 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Privacy Beyond Pixels: Latent Anonymization for Privacy-Preserving Video Understanding](https://proceedings.iclr.cc/paper_files/paper/2026/hash/aad2c35b1ec02d5ff3b2dae10942e20c-Abstract-Conference.html) | 视频隐私、匿名化 | — |
 | [Secure Inference for Diffusion Models via Unconditional Scores](https://proceedings.iclr.cc/paper_files/paper/2026/hash/9f6c0fb150fc9de81d78d85b082f26f1-Abstract-Conference.html) | 隐私风险、扩散模型 | — |
 
+</details>
+
 <a name="iclr2026-w"></a>
 
-### 图像水印 · 7 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　7 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -455,17 +489,19 @@
 | [NoisePrints: Distortion-Free Watermarks for Authorship in Private Diffusion Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a224ff18cc99a71751aa2b79118604da-Abstract-Conference.html) | 生成式水印 | — |
 | [FARI: Robust One-Step Inversion for Watermarking in Diffusion Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/dad66bb085bab14fbca07cfa4271f00b-Abstract-Conference.html) | 生成式水印、鲁棒性 | — |
 
----
+</details>
+
+</details>
 
 <a name="aaai2026"></a>
 
-## AAAI 2026
-
-[AI 生成检测 10 篇](#aaai2026-d)　·　[隐私保护 2 篇](#aaai2026-p)　·　[图像水印 1 篇](#aaai2026-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>AAAI 2026</strong>　·　13 篇</summary>
 
 <a name="aaai2026-d"></a>
 
-### AI 生成检测 · 10 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　10 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -480,77 +516,96 @@
 | [Aggregating Diverse Cue Experts for AI-Generated Image Detection](https://arxiv.org/abs/2601.08790) | 生成图像、图像 | [PDF](https://arxiv.org/pdf/2601.08790) |
 | [FIND: A Simple yet Effective Baseline for Diffusion-Generated Image Detection](https://arxiv.org/abs/2603.14220) | 扩散模型、生成图像 | [PDF](https://arxiv.org/pdf/2603.14220) |
 
+</details>
+
 <a name="aaai2026-p"></a>
 
-### 隐私保护 · 2 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　2 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Creating Blank Canvas Against AI-enabled Image Forgery](https://arxiv.org/abs/2511.22237) | 图像 | [PDF](https://arxiv.org/pdf/2511.22237) |
 | [StegaVAR: Privacy-Preserving Video Action Recognition via Steganographic Domain Analysis](https://arxiv.org/abs/2512.12586) | 视频 | [PDF](https://arxiv.org/pdf/2512.12586) |
 
+</details>
+
 <a name="aaai2026-w"></a>
 
-### 图像水印 · 1 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Sim-to-Real: An Unsupervised Noise Layer for Screen-Camera Watermarking Robustness](https://arxiv.org/abs/2504.18906) | 鲁棒性、屏摄 | [PDF](https://arxiv.org/pdf/2504.18906) |
 
----
+</details>
+
+</details>
 
 <a name="ijcai2026"></a>
 
-## IJCAI 2026
-
-[AI 生成检测 3 篇](#ijcai2026-d)　·　[隐私保护 1 篇](#ijcai2026-p)　·　[图像水印 2 篇](#ijcai2026-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>IJCAI 2026</strong>　·　6 篇</summary>
 
 <a name="ijcai2026-d"></a>
 
-### AI 生成检测 · 3 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　3 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [Breaking the Trade-off: Orthogonal Semantic Decoupling for Generalizable and Fair Deepfake Detection](https://ijcai.org/proceedings/2026/84) | 深度伪造、公平性、泛化能力 | [代码](https://github.com/sonder-lin/osd-deepfake-detection) · [出处](https://ijcai.org/proceedings/2026/) |
-| [PURE: Purging Unrelated Representations for Content-Agnostic Forgery Detection](https://ijcai.org/proceedings/2026/207) | 生成图像检测、去偏学习 | [代码](https://github.com/wuxinyu519/PURE) · [出处](https://ijcai.org/proceedings/2026/) |
-| [Fast and Generalizable AI-Generated Image Detection via Model-Agnostic Feature Reconstruction](https://ijcai.org/proceedings/2026/131) | 生成图像检测、特征重建 | [出处](https://ijcai.org/proceedings/2026/) |
+| [Breaking the Trade-off: Orthogonal Semantic Decoupling for Generalizable and Fair Deepfake Detection](https://ijcai.org/proceedings/2026/84) | 深度伪造、公平性、泛化能力 | [代码](https://github.com/sonder-lin/osd-deepfake-detection) |
+| [PURE: Purging Unrelated Representations for Content-Agnostic Forgery Detection](https://ijcai.org/proceedings/2026/207) | 生成图像检测、去偏学习 | [代码](https://github.com/wuxinyu519/PURE) |
+| [Fast and Generalizable AI-Generated Image Detection via Model-Agnostic Feature Reconstruction](https://ijcai.org/proceedings/2026/131) | 生成图像检测、特征重建 | — |
+
+</details>
 
 <a name="ijcai2026-p"></a>
 
-### 隐私保护 · 1 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [IdentityMask: A Robust Face-Centric Privacy Protection Against Unauthorized Personalization of Diffusion Models](https://ijcai.org/proceedings/2026/187) | 人脸隐私、扩散模型、防止滥用 | [出处](https://ijcai.org/proceedings/2026/) |
+| [IdentityMask: A Robust Face-Centric Privacy Protection Against Unauthorized Personalization of Diffusion Models](https://ijcai.org/proceedings/2026/187) | 人脸隐私、扩散模型、防止滥用 | — |
+
+</details>
 
 <a name="ijcai2026-w"></a>
 
-### 图像水印 · 2 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　2 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [Latents-Inv:Robust Semantic Watermark via Dual-Path Mutual Information Redundancy for Diffusion Models](https://ijcai.org/proceedings/2026/75) | 语义水印、扩散模型 | [出处](https://ijcai.org/proceedings/2026/) |
-| [Toward LoRA Copyright Protection with an Authorized Dual-Watermarking Framework](https://ijcai.org/proceedings/2026/96) | 可见水印、不可见水印、扩散模型 | [出处](https://ijcai.org/proceedings/2026/) |
+| [Latents-Inv:Robust Semantic Watermark via Dual-Path Mutual Information Redundancy for Diffusion Models](https://ijcai.org/proceedings/2026/75) | 语义水印、扩散模型 | — |
+| [Toward LoRA Copyright Protection with an Authorized Dual-Watermarking Framework](https://ijcai.org/proceedings/2026/96) | 可见水印、不可见水印、扩散模型 | — |
 
----
+</details>
+
+</details>
 
 <a name="usenixsecurity2026"></a>
 
-## USENIX Security 2026
-
-[AI 生成检测 1 篇](#usenixsecurity2026-d)　·　[隐私保护 3 篇](#usenixsecurity2026-p)　·　[图像水印 2 篇](#usenixsecurity2026-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>USENIX Security 2026</strong>　·　6 篇</summary>
 
 <a name="usenixsecurity2026-d"></a>
 
-### AI 生成检测 · 1 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [On Improving Robustness of Deepfake Image Detectors](https://www.usenix.org/conference/usenixsecurity26/presentation/shahjahan) | 深度伪造 | — |
 
+</details>
+
 <a name="usenixsecurity2026-p"></a>
 
-### 隐私保护 · 3 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　3 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -558,337 +613,419 @@
 | [Turn Your Face Into An Attack Surface: Screen Attack Using Facial Reflections in Video Conferencing](https://www.usenix.org/conference/usenixsecurity26/presentation/huang-yong) | 视频隐私 | — |
 | [MEPS: Privacy-preserving Edge-cloud Video Foundation Model Inference with Privacy Protectability](https://www.usenix.org/conference/usenixsecurity26/presentation/shi-siping) | 视频隐私 | — |
 
+</details>
+
 <a name="usenixsecurity2026-w"></a>
 
-### 图像水印 · 2 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　2 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Robust Watermarks Meet Backdoored Models: Evading Diffusion Semantic Watermarks via Stealthy Backdoor](https://www.usenix.org/conference/usenixsecurity26/presentation/liu-jinyuan) | 生成式水印、鲁棒性 | — |
 | [MarkNull: Model-Agnostic Watermark Removal in AI-Generated Images via On-Manifold Latent Manipulation](https://www.usenix.org/conference/usenixsecurity26/presentation/cao) | 鲁棒性 | — |
 
----
+</details>
+
+</details>
 
 <a name="acmccs2026"></a>
 
-## ACM CCS 2026
-
-[AI 生成检测 1 篇](#acmccs2026-d)　·　[隐私保护 2 篇](#acmccs2026-p)　·　[图像水印 1 篇](#acmccs2026-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>ACM CCS 2026</strong>　·　4 篇</summary>
 
 <a name="acmccs2026-d"></a>
 
-### AI 生成检测 · 1 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [Stop My Dancing! Understanding, Detecting and Attributing Motion-Aware Deepfake Videos](https://arxiv.org/abs/2610.11496) | 深度伪造、视频检测 | [PDF](https://arxiv.org/pdf/2610.11496) · [出处](https://sigsac.org/ccs/CCS2026/program/accepted-papers.html) |
+| [Stop My Dancing! Understanding, Detecting and Attributing Motion-Aware Deepfake Videos](https://arxiv.org/abs/2610.11496) | 深度伪造、视频检测 | [PDF](https://arxiv.org/pdf/2610.11496) |
+
+</details>
 
 <a name="acmccs2026-p"></a>
 
-### 隐私保护 · 2 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　2 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [Adaptive Diffusion Freezing: Privacy-preserving Diffusion Models Against Membership Inference Attacks](https://doi.org/10.1145/3830454.3846565) | 成员推断、扩散模型 | [出处](https://sigsac.org/ccs/CCS2026/program/accepted-papers.html) |
-| [Your Synthetic Image Is a Confession: Trojaning Image-to-Image Generative Models for Private Input Reconstruction](https://doi.org/10.1145/3830454.3846606) | 图像隐私 | [出处](https://sigsac.org/ccs/CCS2026/program/accepted-papers.html) |
+| [Adaptive Diffusion Freezing: Privacy-preserving Diffusion Models Against Membership Inference Attacks](https://doi.org/10.1145/3830454.3846565) | 成员推断、扩散模型 | — |
+| [Your Synthetic Image Is a Confession: Trojaning Image-to-Image Generative Models for Private Input Reconstruction](https://doi.org/10.1145/3830454.3846606) | 图像隐私 | — |
+
+</details>
 
 <a name="acmccs2026-w"></a>
 
-### 图像水印 · 1 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [NotaryMark: Multi-Bit Watermarking for Black-Box Dataset Usage Auditing in Text-to-Image Diffusion Models](https://doi.org/10.1145/3830454.3846603) | 生成式水印 | [出处](https://sigsac.org/ccs/CCS2026/program/accepted-papers.html) |
+| [NotaryMark: Multi-Bit Watermarking for Black-Box Dataset Usage Auditing in Text-to-Image Diffusion Models](https://doi.org/10.1145/3830454.3846603) | 生成式水印 | — |
 
----
+</details>
+
+</details>
 
 <a name="ieeesp2026"></a>
 
-## IEEE S&P 2026
+<details>
+<summary><strong>IEEE S&amp;P 2026</strong>　·　1 篇</summary>
 
-[图像水印 1 篇](#ieeesp2026-w)　·　[回到会议目录](#venues)
+<a name="ieeesp2026-d"></a>
+
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
+
+<a name="ieeesp2026-p"></a>
+
+<details>
+<summary>　<strong>隐私保护</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
 
 <a name="ieeesp2026-w"></a>
 
-### 图像水印 · 1 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [WRATH: Turning Watermark Robustness Against Itself via a Watermark-Agnostic Black-Box Invalidation Attack](https://doi.org/10.1109/SP63933.2026.00197) | 鲁棒性 | [出处](https://www.ieee-security.org/TC/SP2026/accepted-papers.html) |
+| [WRATH: Turning Watermark Robustness Against Itself via a Watermark-Agnostic Black-Box Invalidation Attack](https://doi.org/10.1109/SP63933.2026.00197) | 鲁棒性 | — |
 
----
+</details>
+
+</details>
 
 <a name="ndss2026"></a>
 
-## NDSS 2026
-
-[AI 生成检测 2 篇](#ndss2026-d)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>NDSS 2026</strong>　·　2 篇</summary>
 
 <a name="ndss2026-d"></a>
 
-### AI 生成检测 · 2 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　2 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Light2Lie: Detecting Deepfake Images Using Physical Reflectance Laws](https://www.ndss-symposium.org/ndss-paper/light2lie-detecting-deepfake-images-using-physical-reflectance-laws/) | 深度伪造 | — |
 | [ViGText: Deepfake Image Detection with Vision-Language Model Explanations and Graph Neural Networks](https://www.ndss-symposium.org/ndss-paper/vigtext-deepfake-image-detection-with-vision-language-model-explanations-and-graph-neural-networks/) | 深度伪造、多模态 | — |
 
----
+</details>
+
+<a name="ndss2026-p"></a>
+
+<details>
+<summary>　<strong>隐私保护</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
+
+<a name="ndss2026-w"></a>
+
+<details>
+<summary>　<strong>视觉水印</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
+
+</details>
+
+[回到会议目录](#venues)
+
+
+## 2025
 
 <a name="acmmm2025"></a>
 
-## ACM MM 2025
-
-[AI 生成检测 22 篇](#acmmm2025-d)　·　[隐私保护 12 篇](#acmmm2025-p)　·　[图像水印 10 篇](#acmmm2025-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>ACM MM 2025</strong>　·　44 篇</summary>
 
 <a name="acmmm2025-d"></a>
 
-### AI 生成检测 · 22 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　22 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [SpecXNet: A Dual-Domain Convolutional Network for Robust Deepfake Detection](https://doi.org/10.1145/3746027.3755707) | 深伪检测、双域特征 | [代码](https://github.com/inzamamulDU/SpecXNet) · [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Query-Based Audio-Visual Temporal Forgery Localization with Register-Enhanced Representation Learning](https://doi.org/10.1145/3746027.3755563) | 视听检测、时序定位 | [代码](https://github.com/zxd3099/RegQAV) · [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Rethinking Individual Fairness in Deepfake Detection](https://doi.org/10.1145/3746027.3755244) | 公平性、深伪检测 | [PDF](https://arxiv.org/pdf/2507.14326) · [代码](https://github.com/Purdue-M2/Individual-Fairness-Deepfake-Detection) · [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Mixture-of-Noises Enhanced Forgery-Aware Predictor for Multi-Face Manipulation Detection and Localization](https://doi.org/10.1145/3746027.3755231) | 多人脸伪造、篡改定位 | [代码](https://github.com/miaoct/MoNFAP) · [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [A Multimodal Deviation Perceiving Framework for Weakly-Supervised Temporal Forgery Localization](https://doi.org/10.1145/3746027.3755534) | 多模态、时序定位 | [代码](https://github.com/wenboxu98/MDP) · [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Towards Explainable Fake Image Detection with Multi-Modal Large Language Models](https://doi.org/10.1145/3746027.3755421) | 可解释检测、多模态 | [PDF](https://arxiv.org/pdf/2504.14245) · [代码](https://github.com/Gennadiyev/mllm-defake) · [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [HAMLET-FFD: Hierarchical Adaptive Multi-modal Learning Embeddings Transformation for Face Forgery Detection](https://doi.org/10.1145/3746027.3755137) | 人脸伪造、多模态 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Frequency-aware Correlation Discovering and Spatial Forgery Clue Distilling for Synthetic Image Detection](https://doi.org/10.1145/3746027.3755815) | 合成图像、频域 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [From Prediction to Explanation: Multimodal, Explainable, and Interactive Deepfake Detection Framework for Non-Expert Users](https://doi.org/10.1145/3746027.3755786) | 可解释检测、多模态 | [PDF](https://arxiv.org/pdf/2508.07596) · [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [RAIDX: A Retrieval-Augmented Generation and GRPO Reinforcement Learning Framework for Explainable Deepfake Detection](https://doi.org/10.1145/3746027.3754798) | 可解释检测、检索增强 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Towards Good Generalizations for Diffusion Generated Image Detection Using Multiple Reconstruction Contrastive Learning](https://doi.org/10.1145/3746027.3754567) | 扩散模型、重建 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Choose Your Expert: Uncertainty-Guided Expert Selection for Continual Deepfake Detection](https://doi.org/10.1145/3746027.3755398) | 持续学习、深伪检测 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Analytic Synaptic Dynamic Scaling Balancer for Multimodal Deepfake Continual Detection](https://doi.org/10.1145/3746027.3755680) | 多模态、持续学习 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [WMamba: Wavelet-based Mamba for Face Forgery Detection](https://doi.org/10.1145/3746027.3755592) | 人脸伪造、小波变换 | [PDF](https://arxiv.org/pdf/2501.09617) · [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Audio-Visual Asynchrony Mitigation: Cross-Modal Alignment and Feature Reconstruction for Deepfake Detection](https://doi.org/10.1145/3746027.3755455) | 视听检测、跨模态 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Knowledge Negative Distillation: Circumventing Overfitting to Unlock More Generalizable Deepfake Detection](https://doi.org/10.1145/3746027.3754984) | 泛化检测、知识蒸馏 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Detecting Synthetic Image by Cross-Modal Commonality Interaction](https://doi.org/10.1145/3746027.3755049) | 合成图像、跨模态 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [RealHD: A High-Quality Dataset for Robust Detection of State-of-the-Art AI-Generated Images](https://doi.org/10.1145/3746027.3755207) | 合成图像、数据集 | [PDF](https://arxiv.org/pdf/2602.10546) · [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [GM-DF: Generalized Multi-Scenario Deepfake Detection](https://doi.org/10.1145/3746027.3755386) | 深伪检测、跨场景 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [ExDA: Towards Universal Detection and Plug-and-Play Attribution of AI-Generated Ex-Regulatory Images](https://doi.org/10.1145/3746027.3755434) | 图像溯源、生成图像 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [MiraGe: Multimodal Discriminative Representation Learning for Generalizable AI-Generated Image Detection](https://doi.org/10.1145/3746027.3755142) | 多模态、泛化检测 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Towards Open-world Generalized Deepfake Detection: General Feature Extraction via Unsupervised Domain Adaptation](https://doi.org/10.1145/3746027.3755495) | 开放世界、域适应 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
+| [SpecXNet: A Dual-Domain Convolutional Network for Robust Deepfake Detection](https://doi.org/10.1145/3746027.3755707) | 深伪检测、双域特征 | [代码](https://github.com/inzamamulDU/SpecXNet) |
+| [Query-Based Audio-Visual Temporal Forgery Localization with Register-Enhanced Representation Learning](https://doi.org/10.1145/3746027.3755563) | 视听检测、时序定位 | [代码](https://github.com/zxd3099/RegQAV) |
+| [Rethinking Individual Fairness in Deepfake Detection](https://doi.org/10.1145/3746027.3755244) | 公平性、深伪检测 | [PDF](https://arxiv.org/pdf/2507.14326) · [代码](https://github.com/Purdue-M2/Individual-Fairness-Deepfake-Detection) |
+| [Mixture-of-Noises Enhanced Forgery-Aware Predictor for Multi-Face Manipulation Detection and Localization](https://doi.org/10.1145/3746027.3755231) | 多人脸伪造、篡改定位 | [代码](https://github.com/miaoct/MoNFAP) |
+| [A Multimodal Deviation Perceiving Framework for Weakly-Supervised Temporal Forgery Localization](https://doi.org/10.1145/3746027.3755534) | 多模态、时序定位 | [代码](https://github.com/wenboxu98/MDP) |
+| [Towards Explainable Fake Image Detection with Multi-Modal Large Language Models](https://doi.org/10.1145/3746027.3755421) | 可解释检测、多模态 | [PDF](https://arxiv.org/pdf/2504.14245) · [代码](https://github.com/Gennadiyev/mllm-defake) |
+| [HAMLET-FFD: Hierarchical Adaptive Multi-modal Learning Embeddings Transformation for Face Forgery Detection](https://doi.org/10.1145/3746027.3755137) | 人脸伪造、多模态 | — |
+| [Frequency-aware Correlation Discovering and Spatial Forgery Clue Distilling for Synthetic Image Detection](https://doi.org/10.1145/3746027.3755815) | 合成图像、频域 | — |
+| [From Prediction to Explanation: Multimodal, Explainable, and Interactive Deepfake Detection Framework for Non-Expert Users](https://doi.org/10.1145/3746027.3755786) | 可解释检测、多模态 | [PDF](https://arxiv.org/pdf/2508.07596) |
+| [RAIDX: A Retrieval-Augmented Generation and GRPO Reinforcement Learning Framework for Explainable Deepfake Detection](https://doi.org/10.1145/3746027.3754798) | 可解释检测、检索增强 | — |
+| [Towards Good Generalizations for Diffusion Generated Image Detection Using Multiple Reconstruction Contrastive Learning](https://doi.org/10.1145/3746027.3754567) | 扩散模型、重建 | — |
+| [Choose Your Expert: Uncertainty-Guided Expert Selection for Continual Deepfake Detection](https://doi.org/10.1145/3746027.3755398) | 持续学习、深伪检测 | — |
+| [Analytic Synaptic Dynamic Scaling Balancer for Multimodal Deepfake Continual Detection](https://doi.org/10.1145/3746027.3755680) | 多模态、持续学习 | — |
+| [WMamba: Wavelet-based Mamba for Face Forgery Detection](https://doi.org/10.1145/3746027.3755592) | 人脸伪造、小波变换 | [PDF](https://arxiv.org/pdf/2501.09617) |
+| [Audio-Visual Asynchrony Mitigation: Cross-Modal Alignment and Feature Reconstruction for Deepfake Detection](https://doi.org/10.1145/3746027.3755455) | 视听检测、跨模态 | — |
+| [Knowledge Negative Distillation: Circumventing Overfitting to Unlock More Generalizable Deepfake Detection](https://doi.org/10.1145/3746027.3754984) | 泛化检测、知识蒸馏 | — |
+| [Detecting Synthetic Image by Cross-Modal Commonality Interaction](https://doi.org/10.1145/3746027.3755049) | 合成图像、跨模态 | — |
+| [RealHD: A High-Quality Dataset for Robust Detection of State-of-the-Art AI-Generated Images](https://doi.org/10.1145/3746027.3755207) | 合成图像、数据集 | [PDF](https://arxiv.org/pdf/2602.10546) |
+| [GM-DF: Generalized Multi-Scenario Deepfake Detection](https://doi.org/10.1145/3746027.3755386) | 深伪检测、跨场景 | — |
+| [ExDA: Towards Universal Detection and Plug-and-Play Attribution of AI-Generated Ex-Regulatory Images](https://doi.org/10.1145/3746027.3755434) | 图像溯源、生成图像 | — |
+| [MiraGe: Multimodal Discriminative Representation Learning for Generalizable AI-Generated Image Detection](https://doi.org/10.1145/3746027.3755142) | 多模态、泛化检测 | — |
+| [Towards Open-world Generalized Deepfake Detection: General Feature Extraction via Unsupervised Domain Adaptation](https://doi.org/10.1145/3746027.3755495) | 开放世界、域适应 | — |
+
+</details>
 
 <a name="acmmm2025-p"></a>
 
-### 隐私保护 · 12 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　12 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [Diffusion-based Adversarial Identity Manipulation for Facial Privacy Protection](https://doi.org/10.1145/3746027.3755478) | 人脸隐私、扩散模型 | [PDF](https://arxiv.org/pdf/2504.21646) · [代码](https://github.com/Liqin-Wang/DiffAIM) · [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Differentially Private Visual Learning with Public Subspace Augmented by Synthetic Data](https://doi.org/10.1145/3746027.3755037) | 差分隐私、视觉学习 | [代码](https://github.com/NoNameSha/SAS-DPSGD) · [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [JPEG-RAE: Reversible Adversarial Example for Privacy and Copyright Protection of JPEG Images](https://doi.org/10.1145/3746027.3754830) | 图像保护、对抗样本 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [An h-space Based Adversarial Attack for Protection Against Few-shot Personalization](https://doi.org/10.1145/3746027.3755659) | 防个性化、图像保护 | [PDF](https://arxiv.org/pdf/2507.17554) · [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [ShieldIR: Privacy-Preserving Unsupervised Cross-Domain Image Retrieval via Dual Protection Transformation](https://doi.org/10.1145/3746027.3754804) | 图像检索、跨域 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Immunizing Images from Text to Image Editing via Adversarial Cross-Attention](https://doi.org/10.1145/3746027.3755755) | 图像保护、防编辑 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [The Eye of Sherlock Holmes: Uncovering User Private Attribute Profiling via Vision-Language Model Agentic Framework](https://doi.org/10.1145/3746027.3755643) | 属性隐私、视觉语言模型 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Reversible Privacy Preserving on Vision-Language Models via Adversarial Multimodal Key](https://doi.org/10.1145/3746027.3755068) | 可逆保护、视觉语言模型 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [DFPD: Dual-Forgery Proactive Defense against Both Deepfakes and Traditional Image Manipulations](https://doi.org/10.1145/3746027.3755768) | 主动防护、深度伪造 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [FORGET ME: Federated Unlearning for Face Generation Models](https://doi.org/10.1145/3746027.3754935) | 联邦遗忘、人脸生成 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Latent Diffusion Unlearning: Protecting against Unauthorized Personalization through Trajectory Shifted Perturbations](https://doi.org/10.1145/3746027.3755112) | 防个性化、扩散模型 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Learning Discrepant Transformations for Face Privacy Protection](https://doi.org/10.1145/3746027.3754881) | 人脸隐私、图像变换 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
+| [Diffusion-based Adversarial Identity Manipulation for Facial Privacy Protection](https://doi.org/10.1145/3746027.3755478) | 人脸隐私、扩散模型 | [PDF](https://arxiv.org/pdf/2504.21646) · [代码](https://github.com/Liqin-Wang/DiffAIM) |
+| [Differentially Private Visual Learning with Public Subspace Augmented by Synthetic Data](https://doi.org/10.1145/3746027.3755037) | 差分隐私、视觉学习 | [代码](https://github.com/NoNameSha/SAS-DPSGD) |
+| [JPEG-RAE: Reversible Adversarial Example for Privacy and Copyright Protection of JPEG Images](https://doi.org/10.1145/3746027.3754830) | 图像保护、对抗样本 | — |
+| [An h-space Based Adversarial Attack for Protection Against Few-shot Personalization](https://doi.org/10.1145/3746027.3755659) | 防个性化、图像保护 | [PDF](https://arxiv.org/pdf/2507.17554) |
+| [ShieldIR: Privacy-Preserving Unsupervised Cross-Domain Image Retrieval via Dual Protection Transformation](https://doi.org/10.1145/3746027.3754804) | 图像检索、跨域 | — |
+| [Immunizing Images from Text to Image Editing via Adversarial Cross-Attention](https://doi.org/10.1145/3746027.3755755) | 图像保护、防编辑 | — |
+| [The Eye of Sherlock Holmes: Uncovering User Private Attribute Profiling via Vision-Language Model Agentic Framework](https://doi.org/10.1145/3746027.3755643) | 属性隐私、视觉语言模型 | — |
+| [Reversible Privacy Preserving on Vision-Language Models via Adversarial Multimodal Key](https://doi.org/10.1145/3746027.3755068) | 可逆保护、视觉语言模型 | — |
+| [DFPD: Dual-Forgery Proactive Defense against Both Deepfakes and Traditional Image Manipulations](https://doi.org/10.1145/3746027.3755768) | 主动防护、深度伪造 | — |
+| [FORGET ME: Federated Unlearning for Face Generation Models](https://doi.org/10.1145/3746027.3754935) | 联邦遗忘、人脸生成 | — |
+| [Latent Diffusion Unlearning: Protecting against Unauthorized Personalization through Trajectory Shifted Perturbations](https://doi.org/10.1145/3746027.3755112) | 防个性化、扩散模型 | — |
+| [Learning Discrepant Transformations for Face Privacy Protection](https://doi.org/10.1145/3746027.3754881) | 人脸隐私、图像变换 | — |
+
+</details>
 
 <a name="acmmm2025-w"></a>
 
-### 图像水印 · 10 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　10 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [FractalForensics: Proactive Deepfake Detection and Localization via Fractal Watermarks](https://doi.org/10.1145/3746027.3754544) | 分形水印、伪造定位 | [PDF](https://arxiv.org/pdf/2504.09451) · [代码](https://github.com/wangty1/fractalforensics) · [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Safe-BVAR: Text-to-Image Generative Watermarking for Bitwise Visual AutoRegressive Model](https://doi.org/10.1145/3746027.3755138) | 生成式水印、文生图 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Proactive Deepfake Detection via Self-Verifiable Semantic Watermarking](https://doi.org/10.1145/3746027.3755587) | 主动检测、语义水印 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [DynMark: A Robust Watermarking Solution for Dynamic Screen Content with Small-size Screenshot Support](https://doi.org/10.1145/3746027.3754897) | 屏幕水印、截图 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [PatchWiper: Leveraging Dynamic Patch-Wise Parameters for Real-World Visible Watermark Removal](https://doi.org/10.1145/3746027.3755107) | 可见水印、水印移除 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Where Watermark Meets Beauty: Expert-Guided Aesthetic Visible Watermarking for Digital Artworks](https://doi.org/10.1145/3746027.3754738) | 可见水印、数字艺术 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [DVW: Diffusion Visible Watermark](https://doi.org/10.1145/3746027.3755687) | 可见水印、扩散模型 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [SepVAMark: Deep Separable Visual-Audio Fusion Watermarking for Source Tracing and Deepfake Detection](https://doi.org/10.1145/3746027.3755783) | 视听水印、深伪检测 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [Toward Robust Deepfake Detection: A Proactive Method Based on Watermarking and Knowledge Distillation](https://doi.org/10.1145/3746027.3755621) | 主动检测、知识蒸馏 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
-| [MaXsive: High-Capacity and Robust Training-Free Generative Image Watermarking in Diffusion Models](https://doi.org/10.1145/3746027.3755266) | 生成式水印、扩散模型 | [出处](https://acmmm2025.org/accepted-regular-papers/) |
+| [FractalForensics: Proactive Deepfake Detection and Localization via Fractal Watermarks](https://doi.org/10.1145/3746027.3754544) | 分形水印、伪造定位 | [PDF](https://arxiv.org/pdf/2504.09451) · [代码](https://github.com/wangty1/fractalforensics) |
+| [Safe-BVAR: Text-to-Image Generative Watermarking for Bitwise Visual AutoRegressive Model](https://doi.org/10.1145/3746027.3755138) | 生成式水印、文生图 | — |
+| [Proactive Deepfake Detection via Self-Verifiable Semantic Watermarking](https://doi.org/10.1145/3746027.3755587) | 主动检测、语义水印 | — |
+| [DynMark: A Robust Watermarking Solution for Dynamic Screen Content with Small-size Screenshot Support](https://doi.org/10.1145/3746027.3754897) | 屏幕水印、截图 | — |
+| [PatchWiper: Leveraging Dynamic Patch-Wise Parameters for Real-World Visible Watermark Removal](https://doi.org/10.1145/3746027.3755107) | 可见水印、水印移除 | — |
+| [Where Watermark Meets Beauty: Expert-Guided Aesthetic Visible Watermarking for Digital Artworks](https://doi.org/10.1145/3746027.3754738) | 可见水印、数字艺术 | — |
+| [DVW: Diffusion Visible Watermark](https://doi.org/10.1145/3746027.3755687) | 可见水印、扩散模型 | — |
+| [SepVAMark: Deep Separable Visual-Audio Fusion Watermarking for Source Tracing and Deepfake Detection](https://doi.org/10.1145/3746027.3755783) | 视听水印、深伪检测 | — |
+| [Toward Robust Deepfake Detection: A Proactive Method Based on Watermarking and Knowledge Distillation](https://doi.org/10.1145/3746027.3755621) | 主动检测、知识蒸馏 | — |
+| [MaXsive: High-Capacity and Robust Training-Free Generative Image Watermarking in Diffusion Models](https://doi.org/10.1145/3746027.3755266) | 生成式水印、扩散模型 | — |
 
----
+</details>
+
+</details>
 
 <a name="cvpr2025"></a>
 
-## CVPR 2025
-
-[AI 生成检测 26 篇](#cvpr2025-d)　·　[隐私保护 15 篇](#cvpr2025-p)　·　[图像水印 6 篇](#cvpr2025-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>CVPR 2025</strong>　·　47 篇</summary>
 
 <a name="cvpr2025-d"></a>
 
-### AI 生成检测 · 26 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　26 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [A Bias-Free Training Paradigm for More General AI-generated Image Detection](https://openaccess.thecvf.com/content/CVPR2025/html/Guillaro_A_Bias-Free_Training_Paradigm_for_More_General_AI-generated_Image_Detection_CVPR_2025_paper.html) | 生成图像检测、偏差校正 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Guillaro_A_Bias-Free_Training_Paradigm_for_More_General_AI-generated_Image_Detection_CVPR_2025_paper.pdf) · [代码](https://github.com/grip-unina/B-Free) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Any-Resolution AI-Generated Image Detection by Spectral Learning](https://openaccess.thecvf.com/content/CVPR2025/html/Karageorgiou_Any-Resolution_AI-Generated_Image_Detection_by_Spectral_Learning_CVPR_2025_paper.html) | 生成图像检测、频域分析 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Karageorgiou_Any-Resolution_AI-Generated_Image_Detection_by_Spectral_Learning_CVPR_2025_paper.pdf) · [代码](https://github.com/kartyg23/spai) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [CO-SPY: Combining Semantic and Pixel Features to Detect Synthetic Images by AI](https://openaccess.thecvf.com/content/CVPR2025/html/Cheng_CO-SPY_Combining_Semantic_and_Pixel_Features_to_Detect_Synthetic_Images_CVPR_2025_paper.html) | 生成图像检测、语义分析 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Cheng_CO-SPY_Combining_Semantic_and_Pixel_Features_to_Detect_Synthetic_Images_CVPR_2025_paper.pdf) · [代码](https://github.com/Megum1/Co-Spy) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [D^3: Scaling Up Deepfake Detection by Learning from Discrepancy](https://openaccess.thecvf.com/content/CVPR2025/html/Yang_D3_Scaling_Up_Deepfake_Detection_by_Learning_from_Discrepancy_CVPR_2025_paper.html) | 深度伪造、生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Yang_D3_Scaling_Up_Deepfake_Detection_by_Learning_from_Discrepancy_CVPR_2025_paper.pdf) · [代码](https://github.com/BigAandSmallq/D3) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Stacking Brick by Brick: Aligned Feature Isolation for Incremental Face Forgery Detection](https://openaccess.thecvf.com/content/CVPR2025/html/Cheng_Stacking_Brick_by_Brick_Aligned_Feature_Isolation_for_Incremental_Face_CVPR_2025_paper.html) | 深度伪造、篡改检测、持续学习 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Cheng_Stacking_Brick_by_Brick_Aligned_Feature_Isolation_for_Incremental_Face_CVPR_2025_paper.pdf) · [代码](https://github.com/beautyremain/SUR-LID) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Towards General Visual-Linguistic Face Forgery Detection](https://openaccess.thecvf.com/content/CVPR2025/html/Sun_Towards_General_Visual-Linguistic_Face_Forgery_Detection_CVPR_2025_paper.html) | 深度伪造、篡改检测、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Sun_Towards_General_Visual-Linguistic_Face_Forgery_Detection_CVPR_2025_paper.pdf) · [代码](https://github.com/skJack/VLFFD) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Towards More General Video-based Deepfake Detection through Facial Component Guided Adaptation for Foundation Model](https://openaccess.thecvf.com/content/CVPR2025/html/Han_Towards_More_General_Video-based_Deepfake_Detection_through_Facial_Component_Guided_CVPR_2025_paper.html) | 视频检测、深度伪造、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Han_Towards_More_General_Video-based_Deepfake_Detection_through_Facial_Component_Guided_CVPR_2025_paper.pdf) · [代码](https://github.com/aiiu-lab/DFD-FCG) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Towards Universal AI-Generated Image Detection by Variational Information Bottleneck Network](https://openaccess.thecvf.com/content/CVPR2025/html/Zhang_Towards_Universal_AI-Generated_Image_Detection_by_Variational_Information_Bottleneck_Network_CVPR_2025_paper.html) | 生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Zhang_Towards_Universal_AI-Generated_Image_Detection_by_Variational_Information_Bottleneck_Network_CVPR_2025_paper.pdf) · [代码](https://github.com/oceanzhf/VIBAIGCDetect) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Unleashing the Potential of Consistency Learning for Detecting and Grounding Multi-Modal Media Manipulation](https://openaccess.thecvf.com/content/CVPR2025/html/Li_Unleashing_the_Potential_of_Consistency_Learning_for_Detecting_and_Grounding_CVPR_2025_paper.html) | 篡改检测、多模态 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Li_Unleashing_the_Potential_of_Consistency_Learning_for_Detecting_and_Grounding_CVPR_2025_paper.pdf) · [代码](https://github.com/liyih/CSCL) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [ASAP: Advancing Semantic Alignment Promotes Multi-Modal Manipulation Detecting and Grounding](https://openaccess.thecvf.com/content/CVPR2025/html/Zhang_ASAP_Advancing_Semantic_Alignment_Promotes_Multi-Modal_Manipulation_Detecting_and_Grounding_CVPR_2025_paper.html) | 篡改检测、多模态、语义分析 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Zhang_ASAP_Advancing_Semantic_Alignment_Promotes_Multi-Modal_Manipulation_Detecting_and_Grounding_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Beyond Generation: A Diffusion-based Low-level Feature Extractor for Detecting AI-generated Images](https://openaccess.thecvf.com/content/CVPR2025/html/Zhong_Beyond_Generation_A_Diffusion-based_Low-level_Feature_Extractor_for_Detecting_AI-generated_CVPR_2025_paper.html) | 生成图像检测、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Zhong_Beyond_Generation_A_Diffusion-based_Low-level_Feature_Extractor_for_Detecting_AI-generated_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Circumventing Shortcuts in Audio-visual Deepfake Detection Datasets with Unsupervised Learning](https://openaccess.thecvf.com/content/CVPR2025/html/Smeu_Circumventing_Shortcuts_in_Audio-visual_Deepfake_Detection_Datasets_with_Unsupervised_Learning_CVPR_2025_paper.html) | 音视频检测、深度伪造、评测基准 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Smeu_Circumventing_Shortcuts_in_Audio-visual_Deepfake_Detection_Datasets_with_Unsupervised_Learning_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Community Forensics: Using Thousands of Generators to Train Fake Image Detectors](https://openaccess.thecvf.com/content/CVPR2025/html/Park_Community_Forensics_Using_Thousands_of_Generators_to_Train_Fake_Image_CVPR_2025_paper.html) | 生成图像检测、图像取证 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Park_Community_Forensics_Using_Thousands_of_Generators_to_Train_Fake_Image_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [FIRE: Robust Detection of Diffusion-Generated Images via Frequency-Guided Reconstruction Error](https://openaccess.thecvf.com/content/CVPR2025/html/Chu_FIRE_Robust_Detection_of_Diffusion-Generated_Images_via_Frequency-Guided_Reconstruction_Error_CVPR_2025_paper.html) | 生成图像检测、扩散模型、频域分析 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Chu_FIRE_Robust_Detection_of_Diffusion-Generated_Images_via_Frequency-Guided_Reconstruction_Error_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Face Forgery Video Detection via Temporal Forgery Cue Unraveling](https://openaccess.thecvf.com/content/CVPR2025/html/Guo_Face_Forgery_Video_Detection_via_Temporal_Forgery_Cue_Unraveling_CVPR_2025_paper.html) | 视频检测、深度伪造、篡改检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Guo_Face_Forgery_Video_Detection_via_Temporal_Forgery_Cue_Unraveling_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Forensic Self-Descriptions Are All You Need for Zero-Shot Detection, Open-Set Source Attribution, and Clustering of AI-generated Images](https://openaccess.thecvf.com/content/CVPR2025/html/Nguyen_Forensic_Self-Descriptions_Are_All_You_Need_for_Zero-Shot_Detection_Open-Set_CVPR_2025_paper.html) | 生成溯源、生成图像检测、零样本 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Nguyen_Forensic_Self-Descriptions_Are_All_You_Need_for_Zero-Shot_Detection_Open-Set_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Forensics Adapter: Adapting CLIP for Generalizable Face Forgery Detection](https://openaccess.thecvf.com/content/CVPR2025/html/Cui_Forensics_Adapter_Adapting_CLIP_for_Generalizable_Face_Forgery_Detection_CVPR_2025_paper.html) | 深度伪造、篡改检测、多模态 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Cui_Forensics_Adapter_Adapting_CLIP_for_Generalizable_Face_Forgery_Detection_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Forensics-Bench: A Comprehensive Forgery Detection Benchmark Suite for Large Vision Language Models](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Forensics-Bench_A_Comprehensive_Forgery_Detection_Benchmark_Suite_for_Large_Vision_CVPR_2025_paper.html) | 篡改检测、评测基准、多模态 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Forensics-Bench_A_Comprehensive_Forgery_Detection_Benchmark_Suite_for_Large_Vision_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [FreqDebias: Towards Generalizable Deepfake Detection via Consistency-Driven Frequency Debiasing](https://openaccess.thecvf.com/content/CVPR2025/html/Kashiani_FreqDebias_Towards_Generalizable_Deepfake_Detection_via_Consistency-Driven_Frequency_Debiasing_CVPR_2025_paper.html) | 深度伪造、频域分析、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Kashiani_FreqDebias_Towards_Generalizable_Deepfake_Detection_via_Consistency-Driven_Frequency_Debiasing_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Generalizing Deepfake Video Detection with Plug-and-Play: Video-Level Blending and Spatiotemporal Adapter Tuning](https://openaccess.thecvf.com/content/CVPR2025/html/Yan_Generalizing_Deepfake_Video_Detection_with_Plug-and-Play_Video-Level_Blending_and_Spatiotemporal_CVPR_2025_paper.html) | 视频检测、深度伪造、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Yan_Generalizing_Deepfake_Video_Detection_with_Plug-and-Play_Video-Level_Blending_and_Spatiotemporal_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Rethinking Vision-Language Model in Face Forensics: Multi-Modal Interpretable Forged Face Detector](https://openaccess.thecvf.com/content/CVPR2025/html/Guo_Rethinking_Vision-Language_Model_in_Face_Forensics_Multi-Modal_Interpretable_Forged_Face_CVPR_2025_paper.html) | 深度伪造、篡改检测、多模态 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Guo_Rethinking_Vision-Language_Model_in_Face_Forensics_Multi-Modal_Interpretable_Forged_Face_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [SIDA: Social Media Image Deepfake Detection, Localization and Explanation with Large Multimodal Model](https://openaccess.thecvf.com/content/CVPR2025/html/Huang_SIDA_Social_Media_Image_Deepfake_Detection_Localization_and_Explanation_with_CVPR_2025_paper.html) | 深度伪造、多模态、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Huang_SIDA_Social_Media_Image_Deepfake_Detection_Localization_and_Explanation_with_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Secret Lies in Color: Enhancing AI-Generated Images Detection with Color Distribution Analysis](https://openaccess.thecvf.com/content/CVPR2025/html/Jia_Secret_Lies_in_Color_Enhancing_AI-Generated_Images_Detection_with_Color_CVPR_2025_paper.html) | 生成图像检测、颜色分析 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Jia_Secret_Lies_in_Color_Enhancing_AI-Generated_Images_Detection_with_Color_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Towards a Universal Synthetic Video Detector: From Face or Background Manipulations to Fully AI-Generated Content](https://openaccess.thecvf.com/content/CVPR2025/html/Kundu_Towards_a_Universal_Synthetic_Video_Detector_From_Face_or_Background_CVPR_2025_paper.html) | 视频检测、篡改检测、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Kundu_Towards_a_Universal_Synthetic_Video_Detector_From_Face_or_Background_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Where the Devil Hides: Deepfake Detectors Can No Longer Be Trusted](https://openaccess.thecvf.com/content/CVPR2025/html/Yuan_Where_the_Devil_Hides_Deepfake_Detectors_Can_No_Longer_Be_CVPR_2025_paper.html) | 深度伪造 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Yuan_Where_the_Devil_Hides_Deepfake_Detectors_Can_No_Longer_Be_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Where's the Liability in the Generative Era? Recovery-based Black-Box Detection of AI-Generated Content](https://openaccess.thecvf.com/content/CVPR2025/html/Bai_Wheres_the_Liability_in_the_Generative_Era_Recovery-based_Black-Box_Detection_CVPR_2025_paper.html) | 生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Bai_Wheres_the_Liability_in_the_Generative_Era_Recovery-based_Black-Box_Detection_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
+| [A Bias-Free Training Paradigm for More General AI-generated Image Detection](https://openaccess.thecvf.com/content/CVPR2025/html/Guillaro_A_Bias-Free_Training_Paradigm_for_More_General_AI-generated_Image_Detection_CVPR_2025_paper.html) | 生成图像检测、偏差校正 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Guillaro_A_Bias-Free_Training_Paradigm_for_More_General_AI-generated_Image_Detection_CVPR_2025_paper.pdf) · [代码](https://github.com/grip-unina/B-Free) |
+| [Any-Resolution AI-Generated Image Detection by Spectral Learning](https://openaccess.thecvf.com/content/CVPR2025/html/Karageorgiou_Any-Resolution_AI-Generated_Image_Detection_by_Spectral_Learning_CVPR_2025_paper.html) | 生成图像检测、频域分析 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Karageorgiou_Any-Resolution_AI-Generated_Image_Detection_by_Spectral_Learning_CVPR_2025_paper.pdf) · [代码](https://github.com/kartyg23/spai) |
+| [CO-SPY: Combining Semantic and Pixel Features to Detect Synthetic Images by AI](https://openaccess.thecvf.com/content/CVPR2025/html/Cheng_CO-SPY_Combining_Semantic_and_Pixel_Features_to_Detect_Synthetic_Images_CVPR_2025_paper.html) | 生成图像检测、语义分析 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Cheng_CO-SPY_Combining_Semantic_and_Pixel_Features_to_Detect_Synthetic_Images_CVPR_2025_paper.pdf) · [代码](https://github.com/Megum1/Co-Spy) |
+| [D^3: Scaling Up Deepfake Detection by Learning from Discrepancy](https://openaccess.thecvf.com/content/CVPR2025/html/Yang_D3_Scaling_Up_Deepfake_Detection_by_Learning_from_Discrepancy_CVPR_2025_paper.html) | 深度伪造、生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Yang_D3_Scaling_Up_Deepfake_Detection_by_Learning_from_Discrepancy_CVPR_2025_paper.pdf) · [代码](https://github.com/BigAandSmallq/D3) |
+| [Stacking Brick by Brick: Aligned Feature Isolation for Incremental Face Forgery Detection](https://openaccess.thecvf.com/content/CVPR2025/html/Cheng_Stacking_Brick_by_Brick_Aligned_Feature_Isolation_for_Incremental_Face_CVPR_2025_paper.html) | 深度伪造、篡改检测、持续学习 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Cheng_Stacking_Brick_by_Brick_Aligned_Feature_Isolation_for_Incremental_Face_CVPR_2025_paper.pdf) · [代码](https://github.com/beautyremain/SUR-LID) |
+| [Towards General Visual-Linguistic Face Forgery Detection](https://openaccess.thecvf.com/content/CVPR2025/html/Sun_Towards_General_Visual-Linguistic_Face_Forgery_Detection_CVPR_2025_paper.html) | 深度伪造、篡改检测、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Sun_Towards_General_Visual-Linguistic_Face_Forgery_Detection_CVPR_2025_paper.pdf) · [代码](https://github.com/skJack/VLFFD) |
+| [Towards More General Video-based Deepfake Detection through Facial Component Guided Adaptation for Foundation Model](https://openaccess.thecvf.com/content/CVPR2025/html/Han_Towards_More_General_Video-based_Deepfake_Detection_through_Facial_Component_Guided_CVPR_2025_paper.html) | 视频检测、深度伪造、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Han_Towards_More_General_Video-based_Deepfake_Detection_through_Facial_Component_Guided_CVPR_2025_paper.pdf) · [代码](https://github.com/aiiu-lab/DFD-FCG) |
+| [Towards Universal AI-Generated Image Detection by Variational Information Bottleneck Network](https://openaccess.thecvf.com/content/CVPR2025/html/Zhang_Towards_Universal_AI-Generated_Image_Detection_by_Variational_Information_Bottleneck_Network_CVPR_2025_paper.html) | 生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Zhang_Towards_Universal_AI-Generated_Image_Detection_by_Variational_Information_Bottleneck_Network_CVPR_2025_paper.pdf) · [代码](https://github.com/oceanzhf/VIBAIGCDetect) |
+| [Unleashing the Potential of Consistency Learning for Detecting and Grounding Multi-Modal Media Manipulation](https://openaccess.thecvf.com/content/CVPR2025/html/Li_Unleashing_the_Potential_of_Consistency_Learning_for_Detecting_and_Grounding_CVPR_2025_paper.html) | 篡改检测、多模态 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Li_Unleashing_the_Potential_of_Consistency_Learning_for_Detecting_and_Grounding_CVPR_2025_paper.pdf) · [代码](https://github.com/liyih/CSCL) |
+| [ASAP: Advancing Semantic Alignment Promotes Multi-Modal Manipulation Detecting and Grounding](https://openaccess.thecvf.com/content/CVPR2025/html/Zhang_ASAP_Advancing_Semantic_Alignment_Promotes_Multi-Modal_Manipulation_Detecting_and_Grounding_CVPR_2025_paper.html) | 篡改检测、多模态、语义分析 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Zhang_ASAP_Advancing_Semantic_Alignment_Promotes_Multi-Modal_Manipulation_Detecting_and_Grounding_CVPR_2025_paper.pdf) |
+| [Beyond Generation: A Diffusion-based Low-level Feature Extractor for Detecting AI-generated Images](https://openaccess.thecvf.com/content/CVPR2025/html/Zhong_Beyond_Generation_A_Diffusion-based_Low-level_Feature_Extractor_for_Detecting_AI-generated_CVPR_2025_paper.html) | 生成图像检测、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Zhong_Beyond_Generation_A_Diffusion-based_Low-level_Feature_Extractor_for_Detecting_AI-generated_CVPR_2025_paper.pdf) |
+| [Circumventing Shortcuts in Audio-visual Deepfake Detection Datasets with Unsupervised Learning](https://openaccess.thecvf.com/content/CVPR2025/html/Smeu_Circumventing_Shortcuts_in_Audio-visual_Deepfake_Detection_Datasets_with_Unsupervised_Learning_CVPR_2025_paper.html) | 音视频检测、深度伪造、评测基准 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Smeu_Circumventing_Shortcuts_in_Audio-visual_Deepfake_Detection_Datasets_with_Unsupervised_Learning_CVPR_2025_paper.pdf) |
+| [Community Forensics: Using Thousands of Generators to Train Fake Image Detectors](https://openaccess.thecvf.com/content/CVPR2025/html/Park_Community_Forensics_Using_Thousands_of_Generators_to_Train_Fake_Image_CVPR_2025_paper.html) | 生成图像检测、图像取证 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Park_Community_Forensics_Using_Thousands_of_Generators_to_Train_Fake_Image_CVPR_2025_paper.pdf) |
+| [FIRE: Robust Detection of Diffusion-Generated Images via Frequency-Guided Reconstruction Error](https://openaccess.thecvf.com/content/CVPR2025/html/Chu_FIRE_Robust_Detection_of_Diffusion-Generated_Images_via_Frequency-Guided_Reconstruction_Error_CVPR_2025_paper.html) | 生成图像检测、扩散模型、频域分析 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Chu_FIRE_Robust_Detection_of_Diffusion-Generated_Images_via_Frequency-Guided_Reconstruction_Error_CVPR_2025_paper.pdf) |
+| [Face Forgery Video Detection via Temporal Forgery Cue Unraveling](https://openaccess.thecvf.com/content/CVPR2025/html/Guo_Face_Forgery_Video_Detection_via_Temporal_Forgery_Cue_Unraveling_CVPR_2025_paper.html) | 视频检测、深度伪造、篡改检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Guo_Face_Forgery_Video_Detection_via_Temporal_Forgery_Cue_Unraveling_CVPR_2025_paper.pdf) |
+| [Forensic Self-Descriptions Are All You Need for Zero-Shot Detection, Open-Set Source Attribution, and Clustering of AI-generated Images](https://openaccess.thecvf.com/content/CVPR2025/html/Nguyen_Forensic_Self-Descriptions_Are_All_You_Need_for_Zero-Shot_Detection_Open-Set_CVPR_2025_paper.html) | 生成溯源、生成图像检测、零样本 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Nguyen_Forensic_Self-Descriptions_Are_All_You_Need_for_Zero-Shot_Detection_Open-Set_CVPR_2025_paper.pdf) |
+| [Forensics Adapter: Adapting CLIP for Generalizable Face Forgery Detection](https://openaccess.thecvf.com/content/CVPR2025/html/Cui_Forensics_Adapter_Adapting_CLIP_for_Generalizable_Face_Forgery_Detection_CVPR_2025_paper.html) | 深度伪造、篡改检测、多模态 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Cui_Forensics_Adapter_Adapting_CLIP_for_Generalizable_Face_Forgery_Detection_CVPR_2025_paper.pdf) |
+| [Forensics-Bench: A Comprehensive Forgery Detection Benchmark Suite for Large Vision Language Models](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Forensics-Bench_A_Comprehensive_Forgery_Detection_Benchmark_Suite_for_Large_Vision_CVPR_2025_paper.html) | 篡改检测、评测基准、多模态 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Forensics-Bench_A_Comprehensive_Forgery_Detection_Benchmark_Suite_for_Large_Vision_CVPR_2025_paper.pdf) |
+| [FreqDebias: Towards Generalizable Deepfake Detection via Consistency-Driven Frequency Debiasing](https://openaccess.thecvf.com/content/CVPR2025/html/Kashiani_FreqDebias_Towards_Generalizable_Deepfake_Detection_via_Consistency-Driven_Frequency_Debiasing_CVPR_2025_paper.html) | 深度伪造、频域分析、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Kashiani_FreqDebias_Towards_Generalizable_Deepfake_Detection_via_Consistency-Driven_Frequency_Debiasing_CVPR_2025_paper.pdf) |
+| [Generalizing Deepfake Video Detection with Plug-and-Play: Video-Level Blending and Spatiotemporal Adapter Tuning](https://openaccess.thecvf.com/content/CVPR2025/html/Yan_Generalizing_Deepfake_Video_Detection_with_Plug-and-Play_Video-Level_Blending_and_Spatiotemporal_CVPR_2025_paper.html) | 视频检测、深度伪造、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Yan_Generalizing_Deepfake_Video_Detection_with_Plug-and-Play_Video-Level_Blending_and_Spatiotemporal_CVPR_2025_paper.pdf) |
+| [Rethinking Vision-Language Model in Face Forensics: Multi-Modal Interpretable Forged Face Detector](https://openaccess.thecvf.com/content/CVPR2025/html/Guo_Rethinking_Vision-Language_Model_in_Face_Forensics_Multi-Modal_Interpretable_Forged_Face_CVPR_2025_paper.html) | 深度伪造、篡改检测、多模态 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Guo_Rethinking_Vision-Language_Model_in_Face_Forensics_Multi-Modal_Interpretable_Forged_Face_CVPR_2025_paper.pdf) |
+| [SIDA: Social Media Image Deepfake Detection, Localization and Explanation with Large Multimodal Model](https://openaccess.thecvf.com/content/CVPR2025/html/Huang_SIDA_Social_Media_Image_Deepfake_Detection_Localization_and_Explanation_with_CVPR_2025_paper.html) | 深度伪造、多模态、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Huang_SIDA_Social_Media_Image_Deepfake_Detection_Localization_and_Explanation_with_CVPR_2025_paper.pdf) |
+| [Secret Lies in Color: Enhancing AI-Generated Images Detection with Color Distribution Analysis](https://openaccess.thecvf.com/content/CVPR2025/html/Jia_Secret_Lies_in_Color_Enhancing_AI-Generated_Images_Detection_with_Color_CVPR_2025_paper.html) | 生成图像检测、颜色分析 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Jia_Secret_Lies_in_Color_Enhancing_AI-Generated_Images_Detection_with_Color_CVPR_2025_paper.pdf) |
+| [Towards a Universal Synthetic Video Detector: From Face or Background Manipulations to Fully AI-Generated Content](https://openaccess.thecvf.com/content/CVPR2025/html/Kundu_Towards_a_Universal_Synthetic_Video_Detector_From_Face_or_Background_CVPR_2025_paper.html) | 视频检测、篡改检测、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Kundu_Towards_a_Universal_Synthetic_Video_Detector_From_Face_or_Background_CVPR_2025_paper.pdf) |
+| [Where the Devil Hides: Deepfake Detectors Can No Longer Be Trusted](https://openaccess.thecvf.com/content/CVPR2025/html/Yuan_Where_the_Devil_Hides_Deepfake_Detectors_Can_No_Longer_Be_CVPR_2025_paper.html) | 深度伪造 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Yuan_Where_the_Devil_Hides_Deepfake_Detectors_Can_No_Longer_Be_CVPR_2025_paper.pdf) |
+| [Where's the Liability in the Generative Era? Recovery-based Black-Box Detection of AI-Generated Content](https://openaccess.thecvf.com/content/CVPR2025/html/Bai_Wheres_the_Liability_in_the_Generative_Era_Recovery-based_Black-Box_Detection_CVPR_2025_paper.html) | 生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Bai_Wheres_the_Liability_in_the_Generative_Era_Recovery-based_Black-Box_Detection_CVPR_2025_paper.pdf) |
+
+</details>
 
 <a name="cvpr2025-p"></a>
 
-### 隐私保护 · 15 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　15 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [Enhancing Facial Privacy Protection via Weakening Diffusion Purification](https://openaccess.thecvf.com/content/CVPR2025/html/Salar_Enhancing_Facial_Privacy_Protection_via_Weakening_Diffusion_Purification_CVPR_2025_paper.html) | 身份保护、扩散模型、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Salar_Enhancing_Facial_Privacy_Protection_via_Weakening_Diffusion_Purification_CVPR_2025_paper.pdf) · [代码](https://github.com/parham1998/Facial-Privacy-Protection) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [FedMIA: An Effective Membership Inference Attack Exploiting "All for One" Principle in Federated Learning](https://openaccess.thecvf.com/content/CVPR2025/html/Zhu_FedMIA_An_Effective_Membership_Inference_Attack_Exploiting_All_for_One_CVPR_2025_paper.html) | 成员推断、联邦学习 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Zhu_FedMIA_An_Effective_Membership_Inference_Attack_Exploiting_All_for_One_CVPR_2025_paper.pdf) · [代码](https://github.com/Liar-Mask/FedMIA) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [From Laboratory to Real World: A New Benchmark Towards Privacy-Preserved Visible-Infrared Person Re-Identification](https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_From_Laboratory_to_Real_World_A_New_Benchmark_Towards_Privacy-Preserved_CVPR_2025_paper.html) | 身份保护、评测基准、真实场景 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Jiang_From_Laboratory_to_Real_World_A_New_Benchmark_Towards_Privacy-Preserved_CVPR_2025_paper.pdf) · [代码](https://github.com/Joey623/L2RW) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Gradient Inversion Attacks on Parameter-Efficient Fine-Tuning](https://openaccess.thecvf.com/content/CVPR2025/html/Sami_Gradient_Inversion_Attacks_on_Parameter-Efficient_Fine-Tuning_CVPR_2025_paper.html) | 反演攻击 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Sami_Gradient_Inversion_Attacks_on_Parameter-Efficient_Fine-Tuning_CVPR_2025_paper.pdf) · [代码](https://github.com/info-ucr/PEFTLeak) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Harnessing Global-Local Collaborative Adversarial Perturbation for Anti-Customization](https://openaccess.thecvf.com/content/CVPR2025/html/Xu_Harnessing_Global-Local_Collaborative_Adversarial_Perturbation_for_Anti-Customization_CVPR_2025_paper.html) | 防止滥用 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Xu_Harnessing_Global-Local_Collaborative_Adversarial_Perturbation_for_Anti-Customization_CVPR_2025_paper.pdf) · [代码](https://github.com/xl-yaoyi/GoodAC) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [IDProtector: An Adversarial Noise Encoder to Protect Against ID-Preserving Image Generation](https://openaccess.thecvf.com/content/CVPR2025/html/Song_IDProtector_An_Adversarial_Noise_Encoder_to_Protect_Against_ID-Preserving_Image_CVPR_2025_paper.html) | 身份保护、个性化生成 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Song_IDProtector_An_Adversarial_Noise_Encoder_to_Protect_Against_ID-Preserving_Image_CVPR_2025_paper.pdf) · [代码](https://github.com/showlab/IDProtector) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [T2ISafety: Benchmark for Assessing Fairness, Toxicity, and Privacy in Image Generation](https://openaccess.thecvf.com/content/CVPR2025/html/Li_T2ISafety_Benchmark_for_Assessing_Fairness_Toxicity_and_Privacy_in_Image_CVPR_2025_paper.html) | 评测基准、生成隐私、公平性 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Li_T2ISafety_Benchmark_for_Assessing_Fairness_Toxicity_and_Privacy_in_Image_CVPR_2025_paper.pdf) · [代码](https://github.com/adwardlee/t2i_safety) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Theoretical Insights in Model Inversion Robustness and Conditional Entropy Maximization for Collaborative Inference Systems](https://openaccess.thecvf.com/content/CVPR2025/html/Xia_Theoretical_Insights_in_Model_Inversion_Robustness_and_Conditional_Entropy_Maximization_CVPR_2025_paper.html) | 反演攻击、隐私推理 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Xia_Theoretical_Insights_in_Model_Inversion_Robustness_and_Conditional_Entropy_Maximization_CVPR_2025_paper.pdf) · [代码](https://github.com/xiasong0501/CEM) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Enhancing Privacy-Utility Trade-offs to Mitigate Memorization in Diffusion Models](https://openaccess.thecvf.com/content/CVPR2025/html/Chen_Enhancing_Privacy-Utility_Trade-offs_to_Mitigate_Memorization_in_Diffusion_Models_CVPR_2025_paper.html) | 训练数据记忆、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_Enhancing_Privacy-Utility_Trade-offs_to_Mitigate_Memorization_in_Diffusion_Models_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [From Head to Tail: Efficient Black-box Model Inversion Attack via Long-tailed Learning](https://openaccess.thecvf.com/content/CVPR2025/html/Li_From_Head_to_Tail_Efficient_Black-box_Model_Inversion_Attack_via_CVPR_2025_paper.html) | 反演攻击 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Li_From_Head_to_Tail_Efficient_Black-box_Model_Inversion_Attack_via_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Gaussian Splatting Feature Fields for (Privacy-Preserving) Visual Localization](https://openaccess.thecvf.com/content/CVPR2025/html/Pietrantoni_Gaussian_Splatting_Feature_Fields_for_Privacy-Preserving_Visual_Localization_CVPR_2025_paper.html) | 位置隐私、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Pietrantoni_Gaussian_Splatting_Feature_Fields_for_Privacy-Preserving_Visual_Localization_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Nearly Zero-Cost Protection Against Mimicry by Personalized Diffusion Models](https://openaccess.thecvf.com/content/CVPR2025/html/Ahn_Nearly_Zero-Cost_Protection_Against_Mimicry_by_Personalized_Diffusion_Models_CVPR_2025_paper.html) | 防止滥用、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Ahn_Nearly_Zero-Cost_Protection_Against_Mimicry_by_Personalized_Diffusion_Models_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Variance-Based Membership Inference Attacks Against Large-Scale Image Captioning Models](https://openaccess.thecvf.com/content/CVPR2025/html/Samira_Variance-Based_Membership_Inference_Attacks_Against_Large-Scale_Image_Captioning_Models_CVPR_2025_paper.html) | 成员推断、多模态 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Samira_Variance-Based_Membership_Inference_Attacks_Against_Large-Scale_Image_Captioning_Models_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Edit Away and My Face Will not Stay: Personal Biometric Defense against Malicious Generative Editing](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Edit_Away_and_My_Face_Will_not_Stay_Personal_Biometric_CVPR_2025_paper.html) | 身份保护、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Edit_Away_and_My_Face_Will_not_Stay_Personal_Biometric_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [A3: Few-shot Prompt Learning of Unlearnable Examples with Cross-Modal Adversarial Feature Alignment](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_A3_Few-shot_Prompt_Learning_of_Unlearnable_Examples_with_Cross-Modal_Adversarial_CVPR_2025_paper.html) | 不可学习样本、防止滥用、提示学习 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_A3_Few-shot_Prompt_Learning_of_Unlearnable_Examples_with_Cross-Modal_Adversarial_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
+| [Enhancing Facial Privacy Protection via Weakening Diffusion Purification](https://openaccess.thecvf.com/content/CVPR2025/html/Salar_Enhancing_Facial_Privacy_Protection_via_Weakening_Diffusion_Purification_CVPR_2025_paper.html) | 身份保护、扩散模型、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Salar_Enhancing_Facial_Privacy_Protection_via_Weakening_Diffusion_Purification_CVPR_2025_paper.pdf) · [代码](https://github.com/parham1998/Facial-Privacy-Protection) |
+| [FedMIA: An Effective Membership Inference Attack Exploiting "All for One" Principle in Federated Learning](https://openaccess.thecvf.com/content/CVPR2025/html/Zhu_FedMIA_An_Effective_Membership_Inference_Attack_Exploiting_All_for_One_CVPR_2025_paper.html) | 成员推断、联邦学习 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Zhu_FedMIA_An_Effective_Membership_Inference_Attack_Exploiting_All_for_One_CVPR_2025_paper.pdf) · [代码](https://github.com/Liar-Mask/FedMIA) |
+| [From Laboratory to Real World: A New Benchmark Towards Privacy-Preserved Visible-Infrared Person Re-Identification](https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_From_Laboratory_to_Real_World_A_New_Benchmark_Towards_Privacy-Preserved_CVPR_2025_paper.html) | 身份保护、评测基准、真实场景 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Jiang_From_Laboratory_to_Real_World_A_New_Benchmark_Towards_Privacy-Preserved_CVPR_2025_paper.pdf) · [代码](https://github.com/Joey623/L2RW) |
+| [Gradient Inversion Attacks on Parameter-Efficient Fine-Tuning](https://openaccess.thecvf.com/content/CVPR2025/html/Sami_Gradient_Inversion_Attacks_on_Parameter-Efficient_Fine-Tuning_CVPR_2025_paper.html) | 反演攻击 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Sami_Gradient_Inversion_Attacks_on_Parameter-Efficient_Fine-Tuning_CVPR_2025_paper.pdf) · [代码](https://github.com/info-ucr/PEFTLeak) |
+| [Harnessing Global-Local Collaborative Adversarial Perturbation for Anti-Customization](https://openaccess.thecvf.com/content/CVPR2025/html/Xu_Harnessing_Global-Local_Collaborative_Adversarial_Perturbation_for_Anti-Customization_CVPR_2025_paper.html) | 防止滥用 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Xu_Harnessing_Global-Local_Collaborative_Adversarial_Perturbation_for_Anti-Customization_CVPR_2025_paper.pdf) · [代码](https://github.com/xl-yaoyi/GoodAC) |
+| [IDProtector: An Adversarial Noise Encoder to Protect Against ID-Preserving Image Generation](https://openaccess.thecvf.com/content/CVPR2025/html/Song_IDProtector_An_Adversarial_Noise_Encoder_to_Protect_Against_ID-Preserving_Image_CVPR_2025_paper.html) | 身份保护、个性化生成 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Song_IDProtector_An_Adversarial_Noise_Encoder_to_Protect_Against_ID-Preserving_Image_CVPR_2025_paper.pdf) · [代码](https://github.com/showlab/IDProtector) |
+| [T2ISafety: Benchmark for Assessing Fairness, Toxicity, and Privacy in Image Generation](https://openaccess.thecvf.com/content/CVPR2025/html/Li_T2ISafety_Benchmark_for_Assessing_Fairness_Toxicity_and_Privacy_in_Image_CVPR_2025_paper.html) | 评测基准、生成隐私、公平性 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Li_T2ISafety_Benchmark_for_Assessing_Fairness_Toxicity_and_Privacy_in_Image_CVPR_2025_paper.pdf) · [代码](https://github.com/adwardlee/t2i_safety) |
+| [Theoretical Insights in Model Inversion Robustness and Conditional Entropy Maximization for Collaborative Inference Systems](https://openaccess.thecvf.com/content/CVPR2025/html/Xia_Theoretical_Insights_in_Model_Inversion_Robustness_and_Conditional_Entropy_Maximization_CVPR_2025_paper.html) | 反演攻击、隐私推理 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Xia_Theoretical_Insights_in_Model_Inversion_Robustness_and_Conditional_Entropy_Maximization_CVPR_2025_paper.pdf) · [代码](https://github.com/xiasong0501/CEM) |
+| [Enhancing Privacy-Utility Trade-offs to Mitigate Memorization in Diffusion Models](https://openaccess.thecvf.com/content/CVPR2025/html/Chen_Enhancing_Privacy-Utility_Trade-offs_to_Mitigate_Memorization_in_Diffusion_Models_CVPR_2025_paper.html) | 训练数据记忆、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_Enhancing_Privacy-Utility_Trade-offs_to_Mitigate_Memorization_in_Diffusion_Models_CVPR_2025_paper.pdf) |
+| [From Head to Tail: Efficient Black-box Model Inversion Attack via Long-tailed Learning](https://openaccess.thecvf.com/content/CVPR2025/html/Li_From_Head_to_Tail_Efficient_Black-box_Model_Inversion_Attack_via_CVPR_2025_paper.html) | 反演攻击 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Li_From_Head_to_Tail_Efficient_Black-box_Model_Inversion_Attack_via_CVPR_2025_paper.pdf) |
+| [Gaussian Splatting Feature Fields for (Privacy-Preserving) Visual Localization](https://openaccess.thecvf.com/content/CVPR2025/html/Pietrantoni_Gaussian_Splatting_Feature_Fields_for_Privacy-Preserving_Visual_Localization_CVPR_2025_paper.html) | 位置隐私、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Pietrantoni_Gaussian_Splatting_Feature_Fields_for_Privacy-Preserving_Visual_Localization_CVPR_2025_paper.pdf) |
+| [Nearly Zero-Cost Protection Against Mimicry by Personalized Diffusion Models](https://openaccess.thecvf.com/content/CVPR2025/html/Ahn_Nearly_Zero-Cost_Protection_Against_Mimicry_by_Personalized_Diffusion_Models_CVPR_2025_paper.html) | 防止滥用、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Ahn_Nearly_Zero-Cost_Protection_Against_Mimicry_by_Personalized_Diffusion_Models_CVPR_2025_paper.pdf) |
+| [Variance-Based Membership Inference Attacks Against Large-Scale Image Captioning Models](https://openaccess.thecvf.com/content/CVPR2025/html/Samira_Variance-Based_Membership_Inference_Attacks_Against_Large-Scale_Image_Captioning_Models_CVPR_2025_paper.html) | 成员推断、多模态 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Samira_Variance-Based_Membership_Inference_Attacks_Against_Large-Scale_Image_Captioning_Models_CVPR_2025_paper.pdf) |
+| [Edit Away and My Face Will not Stay: Personal Biometric Defense against Malicious Generative Editing](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Edit_Away_and_My_Face_Will_not_Stay_Personal_Biometric_CVPR_2025_paper.html) | 身份保护、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Edit_Away_and_My_Face_Will_not_Stay_Personal_Biometric_CVPR_2025_paper.pdf) |
+| [A3: Few-shot Prompt Learning of Unlearnable Examples with Cross-Modal Adversarial Feature Alignment](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_A3_Few-shot_Prompt_Learning_of_Unlearnable_Examples_with_Cross-Modal_Adversarial_CVPR_2025_paper.html) | 不可学习样本、防止滥用、提示学习 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_A3_Few-shot_Prompt_Learning_of_Unlearnable_Examples_with_Cross-Modal_Adversarial_CVPR_2025_paper.pdf) |
+
+</details>
 
 <a name="cvpr2025-w"></a>
 
-### 图像水印 · 6 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　6 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [Black-Box Forgery Attacks on Semantic Watermarks for Diffusion Models](https://openaccess.thecvf.com/content/CVPR2025/html/Muller_Black-Box_Forgery_Attacks_on_Semantic_Watermarks_for_Diffusion_Models_CVPR_2025_paper.html) | 水印安全、生成式水印、语义水印 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Muller_Black-Box_Forgery_Attacks_on_Semantic_Watermarks_for_Diffusion_Models_CVPR_2025_paper.pdf) · [代码](https://github.com/and-mill/semantic-forgery) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Decoder Gradient Shield: Provable and High-Fidelity Prevention of Gradient-Based Box-Free Watermark Removal](https://openaccess.thecvf.com/content/CVPR2025/html/An_Decoder_Gradient_Shield_Provable_and_High-Fidelity_Prevention_of_Gradient-Based_Box-Free_CVPR_2025_paper.html) | 水印安全、高保真 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/An_Decoder_Gradient_Shield_Provable_and_High-Fidelity_Prevention_of_Gradient-Based_Box-Free_CVPR_2025_paper.pdf) · [代码](https://github.com/haonanAN309/CVPR-2025-Official-Implementation-Decoder-Gradient-Shield) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [SleeperMark: Towards Robust Watermark against Fine-Tuning Text-to-image Diffusion Models](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_SleeperMark_Towards_Robust_Watermark_against_Fine-Tuning_Text-to-image_Diffusion_Models_CVPR_2025_paper.html) | 生成式水印、鲁棒水印、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_SleeperMark_Towards_Robust_Watermark_against_Fine-Tuning_Text-to-image_Diffusion_Models_CVPR_2025_paper.pdf) · [代码](https://github.com/taco-group/SleeperMark) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [EntropyMark: Towards More Harmless Backdoor Watermark via Entropy-based Constraint for Open-source Dataset Copyright Protection](https://openaccess.thecvf.com/content/CVPR2025/html/Sun_EntropyMark_Towards_More_Harmless_Backdoor_Watermark_via_Entropy-based_Constraint_for_CVPR_2025_paper.html) | 数据集水印、版权保护 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Sun_EntropyMark_Towards_More_Harmless_Backdoor_Watermark_via_Entropy-based_Constraint_for_CVPR_2025_paper.pdf) · [代码](https://github.com/AaronSun2000/EntropyMark) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [OmniGuard: Hybrid Manipulation Localization via Augmented Versatile Deep Image Watermarking](https://openaccess.thecvf.com/content/CVPR2025/html/Zhang_OmniGuard_Hybrid_Manipulation_Localization_via_Augmented_Versatile_Deep_Image_Watermarking_CVPR_2025_paper.html) | 篡改定位、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Zhang_OmniGuard_Hybrid_Manipulation_Localization_via_Augmented_Versatile_Deep_Image_Watermarking_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
-| [Watermarking One for All: A Robust Watermarking Scheme Against Partial Image Theft](https://openaccess.thecvf.com/content/CVPR2025/html/Liu_Watermarking_One_for_All_A_Robust_Watermarking_Scheme_Against_Partial_CVPR_2025_paper.html) | 鲁棒水印、局部盗用 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_Watermarking_One_for_All_A_Robust_Watermarking_Scheme_Against_Partial_CVPR_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2025?day=all) |
+| [Black-Box Forgery Attacks on Semantic Watermarks for Diffusion Models](https://openaccess.thecvf.com/content/CVPR2025/html/Muller_Black-Box_Forgery_Attacks_on_Semantic_Watermarks_for_Diffusion_Models_CVPR_2025_paper.html) | 水印安全、生成式水印、语义水印 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Muller_Black-Box_Forgery_Attacks_on_Semantic_Watermarks_for_Diffusion_Models_CVPR_2025_paper.pdf) · [代码](https://github.com/and-mill/semantic-forgery) |
+| [Decoder Gradient Shield: Provable and High-Fidelity Prevention of Gradient-Based Box-Free Watermark Removal](https://openaccess.thecvf.com/content/CVPR2025/html/An_Decoder_Gradient_Shield_Provable_and_High-Fidelity_Prevention_of_Gradient-Based_Box-Free_CVPR_2025_paper.html) | 水印安全、高保真 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/An_Decoder_Gradient_Shield_Provable_and_High-Fidelity_Prevention_of_Gradient-Based_Box-Free_CVPR_2025_paper.pdf) · [代码](https://github.com/haonanAN309/CVPR-2025-Official-Implementation-Decoder-Gradient-Shield) |
+| [SleeperMark: Towards Robust Watermark against Fine-Tuning Text-to-image Diffusion Models](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_SleeperMark_Towards_Robust_Watermark_against_Fine-Tuning_Text-to-image_Diffusion_Models_CVPR_2025_paper.html) | 生成式水印、鲁棒水印、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_SleeperMark_Towards_Robust_Watermark_against_Fine-Tuning_Text-to-image_Diffusion_Models_CVPR_2025_paper.pdf) · [代码](https://github.com/taco-group/SleeperMark) |
+| [EntropyMark: Towards More Harmless Backdoor Watermark via Entropy-based Constraint for Open-source Dataset Copyright Protection](https://openaccess.thecvf.com/content/CVPR2025/html/Sun_EntropyMark_Towards_More_Harmless_Backdoor_Watermark_via_Entropy-based_Constraint_for_CVPR_2025_paper.html) | 数据集水印、版权保护 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Sun_EntropyMark_Towards_More_Harmless_Backdoor_Watermark_via_Entropy-based_Constraint_for_CVPR_2025_paper.pdf) · [代码](https://github.com/AaronSun2000/EntropyMark) |
+| [OmniGuard: Hybrid Manipulation Localization via Augmented Versatile Deep Image Watermarking](https://openaccess.thecvf.com/content/CVPR2025/html/Zhang_OmniGuard_Hybrid_Manipulation_Localization_via_Augmented_Versatile_Deep_Image_Watermarking_CVPR_2025_paper.html) | 篡改定位、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Zhang_OmniGuard_Hybrid_Manipulation_Localization_via_Augmented_Versatile_Deep_Image_Watermarking_CVPR_2025_paper.pdf) |
+| [Watermarking One for All: A Robust Watermarking Scheme Against Partial Image Theft](https://openaccess.thecvf.com/content/CVPR2025/html/Liu_Watermarking_One_for_All_A_Robust_Watermarking_Scheme_Against_Partial_CVPR_2025_paper.html) | 鲁棒水印、局部盗用 | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_Watermarking_One_for_All_A_Robust_Watermarking_Scheme_Against_Partial_CVPR_2025_paper.pdf) |
 
----
+</details>
+
+</details>
 
 <a name="iccv2025"></a>
 
-## ICCV 2025
-
-[AI 生成检测 23 篇](#iccv2025-d)　·　[隐私保护 26 篇](#iccv2025-p)　·　[图像水印 10 篇](#iccv2025-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>ICCV 2025</strong>　·　59 篇</summary>
 
 <a name="iccv2025-d"></a>
 
-### AI 生成检测 · 23 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　23 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [D3QE: Learning Discrete Distribution Discrepancy-aware Quantization Error for Autoregressive-Generated Image Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_D3QE_Learning_Discrete_Distribution_Discrepancy-aware_Quantization_Error_for_Autoregressive-Generated_Image_ICCV_2025_paper.html) | 生成图像检测、自回归模型、差异分析 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_D3QE_Learning_Discrete_Distribution_Discrepancy-aware_Quantization_Error_for_Autoregressive-Generated_Image_ICCV_2025_paper.pdf) · [代码](https://github.com/Zhangyr2022/D3QE) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [LEGION: Learning to Ground and Explain for Synthetic Image Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Kang_LEGION_Learning_to_Ground_and_Explain_for_Synthetic_Image_Detection_ICCV_2025_paper.html) | 生成图像检测、可解释性 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Kang_LEGION_Learning_to_Ground_and_Explain_for_Synthetic_Image_Detection_ICCV_2025_paper.pdf) · [代码](https://github.com/opendatalab/LEGION) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [AIGI-Holmes: Towards Explainable and Generalizable AI-Generated Image Detection via Multimodal Large Language Models](https://openaccess.thecvf.com/content/ICCV2025/html/Zhou_AIGI-Holmes_Towards_Explainable_and_Generalizable_AI-Generated_Image_Detection_via_Multimodal_ICCV_2025_paper.html) | 生成图像检测、多模态、泛化能力 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Zhou_AIGI-Holmes_Towards_Explainable_and_Generalizable_AI-Generated_Image_Detection_via_Multimodal_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Beyond Spatial Frequency: Pixel-wise Temporal Frequency-based Deepfake Video Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Kim_Beyond_Spatial_Frequency_Pixel-wise_Temporal_Frequency-based_Deepfake_Video_Detection_ICCV_2025_paper.html) | 视频检测、深度伪造、频域分析 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Kim_Beyond_Spatial_Frequency_Pixel-wise_Temporal_Frequency-based_Deepfake_Video_Detection_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Bi-Level Optimization for Self-Supervised AI-Generated Face Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Zou_Bi-Level_Optimization_for_Self-Supervised_AI-Generated_Face_Detection_ICCV_2025_paper.html) | 生成图像检测、人脸 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Zou_Bi-Level_Optimization_for_Self-Supervised_AI-Generated_Face_Detection_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Bridging the Gap Between Ideal and Real-world Evaluation: Benchmarking AI-Generated Image Detection in Challenging Scenarios](https://openaccess.thecvf.com/content/ICCV2025/html/Li_Bridging_the_Gap_Between_Ideal_and_Real-world_Evaluation_Benchmarking_AI-Generated_ICCV_2025_paper.html) | 生成图像检测、评测基准、真实场景 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Li_Bridging_the_Gap_Between_Ideal_and_Real-world_Evaluation_Benchmarking_AI-Generated_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [D3: Training-Free AI-Generated Video Detection Using Second-Order Features](https://openaccess.thecvf.com/content/ICCV2025/html/Zheng_D3_Training-Free_AI-Generated_Video_Detection_Using_Second-Order_Features_ICCV_2025_paper.html) | 视频检测、免训练 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Zheng_D3_Training-Free_AI-Generated_Video_Detection_Using_Second-Order_Features_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [DeepShield: Fortifying Deepfake Video Detection with Local and Global Forgery Analysis](https://openaccess.thecvf.com/content/ICCV2025/html/Cai_DeepShield_Fortifying_Deepfake_Video_Detection_with_Local_and_Global_Forgery_ICCV_2025_paper.html) | 视频检测、深度伪造、篡改检测 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Cai_DeepShield_Fortifying_Deepfake_Video_Detection_with_Local_and_Global_Forgery_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Diffusion Epistemic Uncertainty with Asymmetric Learning for Diffusion-Generated Image Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Huang_Diffusion_Epistemic_Uncertainty_with_Asymmetric_Learning_for_Diffusion-Generated_Image_Detection_ICCV_2025_paper.html) | 生成图像检测、扩散模型 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Huang_Diffusion_Epistemic_Uncertainty_with_Asymmetric_Learning_for_Diffusion-Generated_Image_Detection_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [FakeRadar: Probing Forgery Outliers to Detect Unknown Deepfake Videos](https://openaccess.thecvf.com/content/ICCV2025/html/Li_FakeRadar_Probing_Forgery_Outliers_to_Detect_Unknown_Deepfake_Videos_ICCV_2025_paper.html) | 视频检测、深度伪造、篡改检测 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Li_FakeRadar_Probing_Forgery_Outliers_to_Detect_Unknown_Deepfake_Videos_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Forensic-MoE: Exploring Comprehensive Synthetic Image Detection Traces with Mixture of Experts](https://openaccess.thecvf.com/content/ICCV2025/html/Fang_Forensic-MoE_Exploring_Comprehensive_Synthetic_Image_Detection_Traces_with_Mixture_of_ICCV_2025_paper.html) | 生成图像检测、图像取证 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Fang_Forensic-MoE_Exploring_Comprehensive_Synthetic_Image_Detection_Traces_with_Mixture_of_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [ForgeLens: Data-Efficient Forgery Focus for Generalizable Forgery Image Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Chen_ForgeLens_Data-Efficient_Forgery_Focus_for_Generalizable_Forgery_Image_Detection_ICCV_2025_paper.html) | 篡改检测、泛化能力 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Chen_ForgeLens_Data-Efficient_Forgery_Focus_for_Generalizable_Forgery_Image_Detection_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Generalization-Preserved Learning: Closing the Backdoor to Catastrophic Forgetting in Continual Deepfake Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Generalization-Preserved_Learning_Closing_the_Backdoor_to_Catastrophic_Forgetting_in_Continual_ICCV_2025_paper.html) | 深度伪造、泛化能力、持续学习 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_Generalization-Preserved_Learning_Closing_the_Backdoor_to_Catastrophic_Forgetting_in_Continual_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [HumanSAM: Classifying Human-centric Forgery Videos in Human Spatial, Appearance, and Motion Anomaly](https://openaccess.thecvf.com/content/ICCV2025/html/Liu_HumanSAM_Classifying_Human-centric_Forgery_Videos_in_Human_Spatial_Appearance_and_ICCV_2025_paper.html) | 视频检测、篡改检测 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Liu_HumanSAM_Classifying_Human-centric_Forgery_Videos_in_Human_Spatial_Appearance_and_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Intra-modal and Cross-modal Synchronization for Audio-visual Deepfake Detection and Temporal Localization](https://openaccess.thecvf.com/content/ICCV2025/html/Anshul_Intra-modal_and_Cross-modal_Synchronization_for_Audio-visual_Deepfake_Detection_and_Temporal_ICCV_2025_paper.html) | 音视频检测、视频检测、深度伪造 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Anshul_Intra-modal_and_Cross-modal_Synchronization_for_Audio-visual_Deepfake_Detection_and_Temporal_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [LOTA: Bit-Planes Guided AI-Generated Image Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Wang_LOTA_Bit-Planes_Guided_AI-Generated_Image_Detection_ICCV_2025_paper.html) | 生成图像检测 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_LOTA_Bit-Planes_Guided_AI-Generated_Image_Detection_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Open-Unfairness Adversarial Mitigation for Generalized Deepfake Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Li_Open-Unfairness_Adversarial_Mitigation_for_Generalized_Deepfake_Detection_ICCV_2025_paper.html) | 深度伪造、泛化能力、公平性 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Li_Open-Unfairness_Adversarial_Mitigation_for_Generalized_Deepfake_Detection_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Riemannian-Geometric Fingerprints of Generative Models](https://openaccess.thecvf.com/content/ICCV2025/html/Song_Riemannian-Geometric_Fingerprints_of_Generative_Models_ICCV_2025_paper.html) | 生成溯源、生成图像检测 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Song_Riemannian-Geometric_Fingerprints_of_Generative_Models_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Scalable Dual Fingerprinting for Hierarchical Attribution of Text-to-Image Models](https://openaccess.thecvf.com/content/ICCV2025/html/Fei_Scalable_Dual_Fingerprinting_for_Hierarchical_Attribution_of_Text-to-Image_Models_ICCV_2025_paper.html) | 生成溯源、生成图像检测 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Fei_Scalable_Dual_Fingerprinting_for_Hierarchical_Attribution_of_Text-to-Image_Models_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Seeing Through Deepfakes: A Human-Inspired Framework for Multi-Face Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Hu_Seeing_Through_Deepfakes_A_Human-Inspired_Framework_for_Multi-Face_Detection_ICCV_2025_paper.html) | 深度伪造、人脸 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Hu_Seeing_Through_Deepfakes_A_Human-Inspired_Framework_for_Multi-Face_Detection_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Semantic Discrepancy-aware Detector for Image Forgery Identification](https://openaccess.thecvf.com/content/ICCV2025/html/Wang_Semantic_Discrepancy-aware_Detector_for_Image_Forgery_Identification_ICCV_2025_paper.html) | 篡改检测、语义分析、差异分析 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_Semantic_Discrepancy-aware_Detector_for_Image_Forgery_Identification_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Spatial-Temporal Forgery Trace based Forgery Image Identification](https://openaccess.thecvf.com/content/ICCV2025/html/Wang_Spatial-Temporal_Forgery_Trace_based_Forgery_Image_Identification_ICCV_2025_paper.html) | 篡改检测、图像取证 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_Spatial-Temporal_Forgery_Trace_based_Forgery_Image_Identification_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Vulnerability-Aware Spatio-Temporal Learning for Generalizable Deepfake Video Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Nguyen_Vulnerability-Aware_Spatio-Temporal_Learning_for_Generalizable_Deepfake_Video_Detection_ICCV_2025_paper.html) | 视频检测、深度伪造、泛化能力 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Nguyen_Vulnerability-Aware_Spatio-Temporal_Learning_for_Generalizable_Deepfake_Video_Detection_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
+| [D3QE: Learning Discrete Distribution Discrepancy-aware Quantization Error for Autoregressive-Generated Image Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_D3QE_Learning_Discrete_Distribution_Discrepancy-aware_Quantization_Error_for_Autoregressive-Generated_Image_ICCV_2025_paper.html) | 生成图像检测、自回归模型、差异分析 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_D3QE_Learning_Discrete_Distribution_Discrepancy-aware_Quantization_Error_for_Autoregressive-Generated_Image_ICCV_2025_paper.pdf) · [代码](https://github.com/Zhangyr2022/D3QE) |
+| [LEGION: Learning to Ground and Explain for Synthetic Image Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Kang_LEGION_Learning_to_Ground_and_Explain_for_Synthetic_Image_Detection_ICCV_2025_paper.html) | 生成图像检测、可解释性 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Kang_LEGION_Learning_to_Ground_and_Explain_for_Synthetic_Image_Detection_ICCV_2025_paper.pdf) · [代码](https://github.com/opendatalab/LEGION) |
+| [AIGI-Holmes: Towards Explainable and Generalizable AI-Generated Image Detection via Multimodal Large Language Models](https://openaccess.thecvf.com/content/ICCV2025/html/Zhou_AIGI-Holmes_Towards_Explainable_and_Generalizable_AI-Generated_Image_Detection_via_Multimodal_ICCV_2025_paper.html) | 生成图像检测、多模态、泛化能力 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Zhou_AIGI-Holmes_Towards_Explainable_and_Generalizable_AI-Generated_Image_Detection_via_Multimodal_ICCV_2025_paper.pdf) |
+| [Beyond Spatial Frequency: Pixel-wise Temporal Frequency-based Deepfake Video Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Kim_Beyond_Spatial_Frequency_Pixel-wise_Temporal_Frequency-based_Deepfake_Video_Detection_ICCV_2025_paper.html) | 视频检测、深度伪造、频域分析 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Kim_Beyond_Spatial_Frequency_Pixel-wise_Temporal_Frequency-based_Deepfake_Video_Detection_ICCV_2025_paper.pdf) |
+| [Bi-Level Optimization for Self-Supervised AI-Generated Face Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Zou_Bi-Level_Optimization_for_Self-Supervised_AI-Generated_Face_Detection_ICCV_2025_paper.html) | 生成图像检测、人脸 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Zou_Bi-Level_Optimization_for_Self-Supervised_AI-Generated_Face_Detection_ICCV_2025_paper.pdf) |
+| [Bridging the Gap Between Ideal and Real-world Evaluation: Benchmarking AI-Generated Image Detection in Challenging Scenarios](https://openaccess.thecvf.com/content/ICCV2025/html/Li_Bridging_the_Gap_Between_Ideal_and_Real-world_Evaluation_Benchmarking_AI-Generated_ICCV_2025_paper.html) | 生成图像检测、评测基准、真实场景 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Li_Bridging_the_Gap_Between_Ideal_and_Real-world_Evaluation_Benchmarking_AI-Generated_ICCV_2025_paper.pdf) |
+| [D3: Training-Free AI-Generated Video Detection Using Second-Order Features](https://openaccess.thecvf.com/content/ICCV2025/html/Zheng_D3_Training-Free_AI-Generated_Video_Detection_Using_Second-Order_Features_ICCV_2025_paper.html) | 视频检测、免训练 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Zheng_D3_Training-Free_AI-Generated_Video_Detection_Using_Second-Order_Features_ICCV_2025_paper.pdf) |
+| [DeepShield: Fortifying Deepfake Video Detection with Local and Global Forgery Analysis](https://openaccess.thecvf.com/content/ICCV2025/html/Cai_DeepShield_Fortifying_Deepfake_Video_Detection_with_Local_and_Global_Forgery_ICCV_2025_paper.html) | 视频检测、深度伪造、篡改检测 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Cai_DeepShield_Fortifying_Deepfake_Video_Detection_with_Local_and_Global_Forgery_ICCV_2025_paper.pdf) |
+| [Diffusion Epistemic Uncertainty with Asymmetric Learning for Diffusion-Generated Image Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Huang_Diffusion_Epistemic_Uncertainty_with_Asymmetric_Learning_for_Diffusion-Generated_Image_Detection_ICCV_2025_paper.html) | 生成图像检测、扩散模型 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Huang_Diffusion_Epistemic_Uncertainty_with_Asymmetric_Learning_for_Diffusion-Generated_Image_Detection_ICCV_2025_paper.pdf) |
+| [FakeRadar: Probing Forgery Outliers to Detect Unknown Deepfake Videos](https://openaccess.thecvf.com/content/ICCV2025/html/Li_FakeRadar_Probing_Forgery_Outliers_to_Detect_Unknown_Deepfake_Videos_ICCV_2025_paper.html) | 视频检测、深度伪造、篡改检测 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Li_FakeRadar_Probing_Forgery_Outliers_to_Detect_Unknown_Deepfake_Videos_ICCV_2025_paper.pdf) |
+| [Forensic-MoE: Exploring Comprehensive Synthetic Image Detection Traces with Mixture of Experts](https://openaccess.thecvf.com/content/ICCV2025/html/Fang_Forensic-MoE_Exploring_Comprehensive_Synthetic_Image_Detection_Traces_with_Mixture_of_ICCV_2025_paper.html) | 生成图像检测、图像取证 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Fang_Forensic-MoE_Exploring_Comprehensive_Synthetic_Image_Detection_Traces_with_Mixture_of_ICCV_2025_paper.pdf) |
+| [ForgeLens: Data-Efficient Forgery Focus for Generalizable Forgery Image Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Chen_ForgeLens_Data-Efficient_Forgery_Focus_for_Generalizable_Forgery_Image_Detection_ICCV_2025_paper.html) | 篡改检测、泛化能力 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Chen_ForgeLens_Data-Efficient_Forgery_Focus_for_Generalizable_Forgery_Image_Detection_ICCV_2025_paper.pdf) |
+| [Generalization-Preserved Learning: Closing the Backdoor to Catastrophic Forgetting in Continual Deepfake Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Generalization-Preserved_Learning_Closing_the_Backdoor_to_Catastrophic_Forgetting_in_Continual_ICCV_2025_paper.html) | 深度伪造、泛化能力、持续学习 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_Generalization-Preserved_Learning_Closing_the_Backdoor_to_Catastrophic_Forgetting_in_Continual_ICCV_2025_paper.pdf) |
+| [HumanSAM: Classifying Human-centric Forgery Videos in Human Spatial, Appearance, and Motion Anomaly](https://openaccess.thecvf.com/content/ICCV2025/html/Liu_HumanSAM_Classifying_Human-centric_Forgery_Videos_in_Human_Spatial_Appearance_and_ICCV_2025_paper.html) | 视频检测、篡改检测 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Liu_HumanSAM_Classifying_Human-centric_Forgery_Videos_in_Human_Spatial_Appearance_and_ICCV_2025_paper.pdf) |
+| [Intra-modal and Cross-modal Synchronization for Audio-visual Deepfake Detection and Temporal Localization](https://openaccess.thecvf.com/content/ICCV2025/html/Anshul_Intra-modal_and_Cross-modal_Synchronization_for_Audio-visual_Deepfake_Detection_and_Temporal_ICCV_2025_paper.html) | 音视频检测、视频检测、深度伪造 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Anshul_Intra-modal_and_Cross-modal_Synchronization_for_Audio-visual_Deepfake_Detection_and_Temporal_ICCV_2025_paper.pdf) |
+| [LOTA: Bit-Planes Guided AI-Generated Image Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Wang_LOTA_Bit-Planes_Guided_AI-Generated_Image_Detection_ICCV_2025_paper.html) | 生成图像检测 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_LOTA_Bit-Planes_Guided_AI-Generated_Image_Detection_ICCV_2025_paper.pdf) |
+| [Open-Unfairness Adversarial Mitigation for Generalized Deepfake Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Li_Open-Unfairness_Adversarial_Mitigation_for_Generalized_Deepfake_Detection_ICCV_2025_paper.html) | 深度伪造、泛化能力、公平性 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Li_Open-Unfairness_Adversarial_Mitigation_for_Generalized_Deepfake_Detection_ICCV_2025_paper.pdf) |
+| [Riemannian-Geometric Fingerprints of Generative Models](https://openaccess.thecvf.com/content/ICCV2025/html/Song_Riemannian-Geometric_Fingerprints_of_Generative_Models_ICCV_2025_paper.html) | 生成溯源、生成图像检测 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Song_Riemannian-Geometric_Fingerprints_of_Generative_Models_ICCV_2025_paper.pdf) |
+| [Scalable Dual Fingerprinting for Hierarchical Attribution of Text-to-Image Models](https://openaccess.thecvf.com/content/ICCV2025/html/Fei_Scalable_Dual_Fingerprinting_for_Hierarchical_Attribution_of_Text-to-Image_Models_ICCV_2025_paper.html) | 生成溯源、生成图像检测 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Fei_Scalable_Dual_Fingerprinting_for_Hierarchical_Attribution_of_Text-to-Image_Models_ICCV_2025_paper.pdf) |
+| [Seeing Through Deepfakes: A Human-Inspired Framework for Multi-Face Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Hu_Seeing_Through_Deepfakes_A_Human-Inspired_Framework_for_Multi-Face_Detection_ICCV_2025_paper.html) | 深度伪造、人脸 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Hu_Seeing_Through_Deepfakes_A_Human-Inspired_Framework_for_Multi-Face_Detection_ICCV_2025_paper.pdf) |
+| [Semantic Discrepancy-aware Detector for Image Forgery Identification](https://openaccess.thecvf.com/content/ICCV2025/html/Wang_Semantic_Discrepancy-aware_Detector_for_Image_Forgery_Identification_ICCV_2025_paper.html) | 篡改检测、语义分析、差异分析 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_Semantic_Discrepancy-aware_Detector_for_Image_Forgery_Identification_ICCV_2025_paper.pdf) |
+| [Spatial-Temporal Forgery Trace based Forgery Image Identification](https://openaccess.thecvf.com/content/ICCV2025/html/Wang_Spatial-Temporal_Forgery_Trace_based_Forgery_Image_Identification_ICCV_2025_paper.html) | 篡改检测、图像取证 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_Spatial-Temporal_Forgery_Trace_based_Forgery_Image_Identification_ICCV_2025_paper.pdf) |
+| [Vulnerability-Aware Spatio-Temporal Learning for Generalizable Deepfake Video Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Nguyen_Vulnerability-Aware_Spatio-Temporal_Learning_for_Generalizable_Deepfake_Video_Detection_ICCV_2025_paper.html) | 视频检测、深度伪造、泛化能力 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Nguyen_Vulnerability-Aware_Spatio-Temporal_Learning_for_Generalizable_Deepfake_Video_Detection_ICCV_2025_paper.pdf) |
+
+</details>
 
 <a name="iccv2025-p"></a>
 
-### 隐私保护 · 26 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　26 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [Active Membership Inference Test (aMINT): Enhancing Model Auditability with Multi-Task Learning.](https://openaccess.thecvf.com/content/ICCV2025/html/DeAlcala_Active_Membership_Inference_Test_aMINT_Enhancing_Model_Auditability_with_Multi-Task_ICCV_2025_paper.html) | 成员推断、多任务学习 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/DeAlcala_Active_Membership_Inference_Test_aMINT_Enhancing_Model_Auditability_with_Multi-Task_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Anti-Tamper Protection for Unauthorized Individual Image Generation](https://openaccess.thecvf.com/content/ICCV2025/html/Li_Anti-Tamper_Protection_for_Unauthorized_Individual_Image_Generation_ICCV_2025_paper.html) | 防止滥用 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Li_Anti-Tamper_Protection_for_Unauthorized_Individual_Image_Generation_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Boundary Probing for Input Privacy Protection When Using LMM Services](https://openaccess.thecvf.com/content/ICCV2025/html/Hui_Boundary_Probing_for_Input_Privacy_Protection_When_Using_LMM_Services_ICCV_2025_paper.html) | 视觉隐私 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Hui_Boundary_Probing_for_Input_Privacy_Protection_When_Using_LMM_Services_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Differentially Private Fine-Tuning of Diffusion Models](https://openaccess.thecvf.com/content/ICCV2025/html/Tsai_Differentially_Private_Fine-Tuning_of_Diffusion_Models_ICCV_2025_paper.html) | 差分隐私、扩散模型 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Tsai_Differentially_Private_Fine-Tuning_of_Diffusion_Models_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [FED-PsyAU: Privacy-Preserving Micro-Expression Recognition via Psychological AU Coordination and Dynamic Facial Motion Modeling](https://openaccess.thecvf.com/content/ICCV2025/html/Li_FED-PsyAU_Privacy-Preserving_Micro-Expression_Recognition_via_Psychological_AU_Coordination_and_Dynamic_ICCV_2025_paper.html) | 身份保护、视频隐私、人脸 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Li_FED-PsyAU_Privacy-Preserving_Micro-Expression_Recognition_via_Psychological_AU_Coordination_and_Dynamic_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [FLSeg: Enhancing Privacy and Robustness in Federated Learning under Heterogeneous Data via Model Segmentation](https://openaccess.thecvf.com/content/ICCV2025/html/Su_FLSeg_Enhancing_Privacy_and_Robustness_in_Federated_Learning_under_Heterogeneous_ICCV_2025_paper.html) | 联邦学习、语义分割 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Su_FLSeg_Enhancing_Privacy_and_Robustness_in_Federated_Learning_under_Heterogeneous_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [FaceShield: Defending Facial Image against Deepfake Threats](https://openaccess.thecvf.com/content/ICCV2025/html/Jeong_FaceShield_Defending_Facial_Image_against_Deepfake_Threats_ICCV_2025_paper.html) | 人脸隐私、深度伪造防护 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Jeong_FaceShield_Defending_Facial_Image_against_Deepfake_Threats_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [FedMeNF: Privacy-Preserving Federated Meta-Learning for Neural Fields](https://openaccess.thecvf.com/content/ICCV2025/html/Yun_FedMeNF_Privacy-Preserving_Federated_Meta-Learning_for_Neural_Fields_ICCV_2025_paper.html) | 联邦学习 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Yun_FedMeNF_Privacy-Preserving_Federated_Meta-Learning_for_Neural_Fields_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Find a Scapegoat: Poisoning Membership Inference Attack and Defense to Federated Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Mo_Find_a_Scapegoat_Poisoning_Membership_Inference_Attack_and_Defense_to_ICCV_2025_paper.html) | 成员推断、联邦学习 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Mo_Find_a_Scapegoat_Poisoning_Membership_Inference_Attack_and_Defense_to_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Geminio: Language-Guided Gradient Inversion Attacks in Federated Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Shan_Geminio_Language-Guided_Gradient_Inversion_Attacks_in_Federated_Learning_ICCV_2025_paper.html) | 反演攻击、联邦学习 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Shan_Geminio_Language-Guided_Gradient_Inversion_Attacks_in_Federated_Learning_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [IDFace: Face Template Protection for Efficient and Secure Identification](https://openaccess.thecvf.com/content/ICCV2025/html/Kim_IDFace_Face_Template_Protection_for_Efficient_and_Secure_Identification_ICCV_2025_paper.html) | 身份保护、人脸 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Kim_IDFace_Face_Template_Protection_for_Efficient_and_Secure_Identification_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Improving Noise Efficiency in Privacy-preserving Dataset Distillation](https://openaccess.thecvf.com/content/ICCV2025/html/Zheng_Improving_Noise_Efficiency_in_Privacy-preserving_Dataset_Distillation_ICCV_2025_paper.html) | 数据集蒸馏 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Zheng_Improving_Noise_Efficiency_in_Privacy-preserving_Dataset_Distillation_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Less Static, More Private: Towards Transferable Privacy-Preserving Action Recognition by Generative Decoupled Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Xia_Less_Static_More_Private_Towards_Transferable_Privacy-Preserving_Action_Recognition_by_ICCV_2025_paper.html) | 视频隐私 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Xia_Less_Static_More_Private_Towards_Transferable_Privacy-Preserving_Action_Recognition_by_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [MOSAIC: Generating Consistent, Privacy-Preserving Scenes from Multiple Depth Views in Multi-Room Environments](https://openaccess.thecvf.com/content/ICCV2025/html/Liu_MOSAIC_Generating_Consistent_Privacy-Preserving_Scenes_from_Multiple_Depth_Views_in_ICCV_2025_paper.html) | 生成隐私 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Liu_MOSAIC_Generating_Consistent_Privacy-Preserving_Scenes_from_Multiple_Depth_Views_in_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Membership Inference Attacks with False Discovery Rate Control](https://openaccess.thecvf.com/content/ICCV2025/html/Zhao_Membership_Inference_Attacks_with_False_Discovery_Rate_Control_ICCV_2025_paper.html) | 成员推断 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Zhao_Membership_Inference_Attacks_with_False_Discovery_Rate_Control_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [NullSwap: Proactive Identity Cloaking Against Deepfake Face Swapping](https://openaccess.thecvf.com/content/ICCV2025/html/Wang_NullSwap_Proactive_Identity_Cloaking_Against_Deepfake_Face_Swapping_ICCV_2025_paper.html) | 身份保护、防止滥用、人脸 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_NullSwap_Proactive_Identity_Cloaking_Against_Deepfake_Face_Swapping_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Privacy-centric Deep Motion Retargeting for Anonymization of Skeleton-Based Motion Visualization](https://openaccess.thecvf.com/content/ICCV2025/html/Carr_Privacy-centric_Deep_Motion_Retargeting_for_Anonymization_of_Skeleton-Based_Motion_Visualization_ICCV_2025_paper.html) | 匿名化、视频隐私 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Carr_Privacy-centric_Deep_Motion_Retargeting_for_Anonymization_of_Skeleton-Based_Motion_Visualization_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Reminiscence Attack on Residuals: Exploiting Approximate Machine Unlearning for Privacy](https://openaccess.thecvf.com/content/ICCV2025/html/Xiao_Reminiscence_Attack_on_Residuals_Exploiting_Approximate_Machine_Unlearning_for_Privacy_ICCV_2025_paper.html) | 机器遗忘 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Xiao_Reminiscence_Attack_on_Residuals_Exploiting_Approximate_Machine_Unlearning_for_Privacy_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Semantic versus Identity: A Divide-and-Conquer Approach towards Adjustable Medical Image De-Identification](https://openaccess.thecvf.com/content/ICCV2025/html/Tian_Semantic_versus_Identity_A_Divide-and-Conquer_Approach_towards_Adjustable_Medical_Image_ICCV_2025_paper.html) | 医学图像、匿名化 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Tian_Semantic_versus_Identity_A_Divide-and-Conquer_Approach_towards_Adjustable_Medical_Image_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Temporal Unlearnable Examples: Preventing Personal Video Data from Unauthorized Exploitation by Object Tracking](https://openaccess.thecvf.com/content/ICCV2025/html/Wu_Temporal_Unlearnable_Examples_Preventing_Personal_Video_Data_from_Unauthorized_Exploitation_ICCV_2025_paper.html) | 视频隐私、不可学习样本 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Wu_Temporal_Unlearnable_Examples_Preventing_Personal_Video_Data_from_Unauthorized_Exploitation_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Towards Privacy-preserved Pre-training of Remote Sensing Foundation Models with Federated Mutual-guidance Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Tan_Towards_Privacy-preserved_Pre-training_of_Remote_Sensing_Foundation_Models_with_Federated_ICCV_2025_paper.html) | 联邦学习 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Tan_Towards_Privacy-preserved_Pre-training_of_Remote_Sensing_Foundation_Models_with_Federated_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Towards Robust Defense against Customization via Protective Perturbation Resistant to Diffusion-based Purification](https://openaccess.thecvf.com/content/ICCV2025/html/Yang_Towards_Robust_Defense_against_Customization_via_Protective_Perturbation_Resistant_to_ICCV_2025_paper.html) | 防止滥用、扩散模型 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Yang_Towards_Robust_Defense_against_Customization_via_Protective_Perturbation_Resistant_to_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [VIGFace: Virtual Identity Generation for Privacy-Free Face Recognition Dataset](https://openaccess.thecvf.com/content/ICCV2025/html/Kim_VIGFace_Virtual_Identity_Generation_for_Privacy-Free_Face_Recognition_Dataset_ICCV_2025_paper.html) | 身份保护、评测基准、人脸 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Kim_VIGFace_Virtual_Identity_Generation_for_Privacy-Free_Face_Recognition_Dataset_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [VPR-Cloak: A First Look at Privacy Cloak Against Visual Place Recognition](https://openaccess.thecvf.com/content/ICCV2025/html/Dong_VPR-Cloak_A_First_Look_at_Privacy_Cloak_Against_Visual_Place_ICCV_2025_paper.html) | 防止滥用、位置隐私 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Dong_VPR-Cloak_A_First_Look_at_Privacy_Cloak_Against_Visual_Place_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [An Inversion-based Measure of Memorization for Diffusion Models](https://openaccess.thecvf.com/content/ICCV2025/html/Ma_An_Inversion-based_Measure_of_Memorization_for_Diffusion_Models_ICCV_2025_paper.html) | 反演攻击、训练数据记忆、扩散模型 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Ma_An_Inversion-based_Measure_of_Memorization_for_Diffusion_Models_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [DCT-Shield: A Robust Frequency Domain Defense against Malicious Image Editing](https://openaccess.thecvf.com/content/ICCV2025/html/Bala_DCT-Shield_A_Robust_Frequency_Domain_Defense_against_Malicious_Image_Editing_ICCV_2025_paper.html) | 恶意编辑防护、频域分析 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Bala_DCT-Shield_A_Robust_Frequency_Domain_Defense_against_Malicious_Image_Editing_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
+| [Active Membership Inference Test (aMINT): Enhancing Model Auditability with Multi-Task Learning.](https://openaccess.thecvf.com/content/ICCV2025/html/DeAlcala_Active_Membership_Inference_Test_aMINT_Enhancing_Model_Auditability_with_Multi-Task_ICCV_2025_paper.html) | 成员推断、多任务学习 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/DeAlcala_Active_Membership_Inference_Test_aMINT_Enhancing_Model_Auditability_with_Multi-Task_ICCV_2025_paper.pdf) |
+| [Anti-Tamper Protection for Unauthorized Individual Image Generation](https://openaccess.thecvf.com/content/ICCV2025/html/Li_Anti-Tamper_Protection_for_Unauthorized_Individual_Image_Generation_ICCV_2025_paper.html) | 防止滥用 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Li_Anti-Tamper_Protection_for_Unauthorized_Individual_Image_Generation_ICCV_2025_paper.pdf) |
+| [Boundary Probing for Input Privacy Protection When Using LMM Services](https://openaccess.thecvf.com/content/ICCV2025/html/Hui_Boundary_Probing_for_Input_Privacy_Protection_When_Using_LMM_Services_ICCV_2025_paper.html) | 视觉隐私 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Hui_Boundary_Probing_for_Input_Privacy_Protection_When_Using_LMM_Services_ICCV_2025_paper.pdf) |
+| [Differentially Private Fine-Tuning of Diffusion Models](https://openaccess.thecvf.com/content/ICCV2025/html/Tsai_Differentially_Private_Fine-Tuning_of_Diffusion_Models_ICCV_2025_paper.html) | 差分隐私、扩散模型 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Tsai_Differentially_Private_Fine-Tuning_of_Diffusion_Models_ICCV_2025_paper.pdf) |
+| [FED-PsyAU: Privacy-Preserving Micro-Expression Recognition via Psychological AU Coordination and Dynamic Facial Motion Modeling](https://openaccess.thecvf.com/content/ICCV2025/html/Li_FED-PsyAU_Privacy-Preserving_Micro-Expression_Recognition_via_Psychological_AU_Coordination_and_Dynamic_ICCV_2025_paper.html) | 身份保护、视频隐私、人脸 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Li_FED-PsyAU_Privacy-Preserving_Micro-Expression_Recognition_via_Psychological_AU_Coordination_and_Dynamic_ICCV_2025_paper.pdf) |
+| [FLSeg: Enhancing Privacy and Robustness in Federated Learning under Heterogeneous Data via Model Segmentation](https://openaccess.thecvf.com/content/ICCV2025/html/Su_FLSeg_Enhancing_Privacy_and_Robustness_in_Federated_Learning_under_Heterogeneous_ICCV_2025_paper.html) | 联邦学习、语义分割 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Su_FLSeg_Enhancing_Privacy_and_Robustness_in_Federated_Learning_under_Heterogeneous_ICCV_2025_paper.pdf) |
+| [FaceShield: Defending Facial Image against Deepfake Threats](https://openaccess.thecvf.com/content/ICCV2025/html/Jeong_FaceShield_Defending_Facial_Image_against_Deepfake_Threats_ICCV_2025_paper.html) | 人脸隐私、深度伪造防护 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Jeong_FaceShield_Defending_Facial_Image_against_Deepfake_Threats_ICCV_2025_paper.pdf) |
+| [FedMeNF: Privacy-Preserving Federated Meta-Learning for Neural Fields](https://openaccess.thecvf.com/content/ICCV2025/html/Yun_FedMeNF_Privacy-Preserving_Federated_Meta-Learning_for_Neural_Fields_ICCV_2025_paper.html) | 联邦学习 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Yun_FedMeNF_Privacy-Preserving_Federated_Meta-Learning_for_Neural_Fields_ICCV_2025_paper.pdf) |
+| [Find a Scapegoat: Poisoning Membership Inference Attack and Defense to Federated Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Mo_Find_a_Scapegoat_Poisoning_Membership_Inference_Attack_and_Defense_to_ICCV_2025_paper.html) | 成员推断、联邦学习 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Mo_Find_a_Scapegoat_Poisoning_Membership_Inference_Attack_and_Defense_to_ICCV_2025_paper.pdf) |
+| [Geminio: Language-Guided Gradient Inversion Attacks in Federated Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Shan_Geminio_Language-Guided_Gradient_Inversion_Attacks_in_Federated_Learning_ICCV_2025_paper.html) | 反演攻击、联邦学习 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Shan_Geminio_Language-Guided_Gradient_Inversion_Attacks_in_Federated_Learning_ICCV_2025_paper.pdf) |
+| [IDFace: Face Template Protection for Efficient and Secure Identification](https://openaccess.thecvf.com/content/ICCV2025/html/Kim_IDFace_Face_Template_Protection_for_Efficient_and_Secure_Identification_ICCV_2025_paper.html) | 身份保护、人脸 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Kim_IDFace_Face_Template_Protection_for_Efficient_and_Secure_Identification_ICCV_2025_paper.pdf) |
+| [Improving Noise Efficiency in Privacy-preserving Dataset Distillation](https://openaccess.thecvf.com/content/ICCV2025/html/Zheng_Improving_Noise_Efficiency_in_Privacy-preserving_Dataset_Distillation_ICCV_2025_paper.html) | 数据集蒸馏 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Zheng_Improving_Noise_Efficiency_in_Privacy-preserving_Dataset_Distillation_ICCV_2025_paper.pdf) |
+| [Less Static, More Private: Towards Transferable Privacy-Preserving Action Recognition by Generative Decoupled Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Xia_Less_Static_More_Private_Towards_Transferable_Privacy-Preserving_Action_Recognition_by_ICCV_2025_paper.html) | 视频隐私 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Xia_Less_Static_More_Private_Towards_Transferable_Privacy-Preserving_Action_Recognition_by_ICCV_2025_paper.pdf) |
+| [MOSAIC: Generating Consistent, Privacy-Preserving Scenes from Multiple Depth Views in Multi-Room Environments](https://openaccess.thecvf.com/content/ICCV2025/html/Liu_MOSAIC_Generating_Consistent_Privacy-Preserving_Scenes_from_Multiple_Depth_Views_in_ICCV_2025_paper.html) | 生成隐私 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Liu_MOSAIC_Generating_Consistent_Privacy-Preserving_Scenes_from_Multiple_Depth_Views_in_ICCV_2025_paper.pdf) |
+| [Membership Inference Attacks with False Discovery Rate Control](https://openaccess.thecvf.com/content/ICCV2025/html/Zhao_Membership_Inference_Attacks_with_False_Discovery_Rate_Control_ICCV_2025_paper.html) | 成员推断 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Zhao_Membership_Inference_Attacks_with_False_Discovery_Rate_Control_ICCV_2025_paper.pdf) |
+| [NullSwap: Proactive Identity Cloaking Against Deepfake Face Swapping](https://openaccess.thecvf.com/content/ICCV2025/html/Wang_NullSwap_Proactive_Identity_Cloaking_Against_Deepfake_Face_Swapping_ICCV_2025_paper.html) | 身份保护、防止滥用、人脸 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_NullSwap_Proactive_Identity_Cloaking_Against_Deepfake_Face_Swapping_ICCV_2025_paper.pdf) |
+| [Privacy-centric Deep Motion Retargeting for Anonymization of Skeleton-Based Motion Visualization](https://openaccess.thecvf.com/content/ICCV2025/html/Carr_Privacy-centric_Deep_Motion_Retargeting_for_Anonymization_of_Skeleton-Based_Motion_Visualization_ICCV_2025_paper.html) | 匿名化、视频隐私 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Carr_Privacy-centric_Deep_Motion_Retargeting_for_Anonymization_of_Skeleton-Based_Motion_Visualization_ICCV_2025_paper.pdf) |
+| [Reminiscence Attack on Residuals: Exploiting Approximate Machine Unlearning for Privacy](https://openaccess.thecvf.com/content/ICCV2025/html/Xiao_Reminiscence_Attack_on_Residuals_Exploiting_Approximate_Machine_Unlearning_for_Privacy_ICCV_2025_paper.html) | 机器遗忘 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Xiao_Reminiscence_Attack_on_Residuals_Exploiting_Approximate_Machine_Unlearning_for_Privacy_ICCV_2025_paper.pdf) |
+| [Semantic versus Identity: A Divide-and-Conquer Approach towards Adjustable Medical Image De-Identification](https://openaccess.thecvf.com/content/ICCV2025/html/Tian_Semantic_versus_Identity_A_Divide-and-Conquer_Approach_towards_Adjustable_Medical_Image_ICCV_2025_paper.html) | 医学图像、匿名化 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Tian_Semantic_versus_Identity_A_Divide-and-Conquer_Approach_towards_Adjustable_Medical_Image_ICCV_2025_paper.pdf) |
+| [Temporal Unlearnable Examples: Preventing Personal Video Data from Unauthorized Exploitation by Object Tracking](https://openaccess.thecvf.com/content/ICCV2025/html/Wu_Temporal_Unlearnable_Examples_Preventing_Personal_Video_Data_from_Unauthorized_Exploitation_ICCV_2025_paper.html) | 视频隐私、不可学习样本 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Wu_Temporal_Unlearnable_Examples_Preventing_Personal_Video_Data_from_Unauthorized_Exploitation_ICCV_2025_paper.pdf) |
+| [Towards Privacy-preserved Pre-training of Remote Sensing Foundation Models with Federated Mutual-guidance Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Tan_Towards_Privacy-preserved_Pre-training_of_Remote_Sensing_Foundation_Models_with_Federated_ICCV_2025_paper.html) | 联邦学习 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Tan_Towards_Privacy-preserved_Pre-training_of_Remote_Sensing_Foundation_Models_with_Federated_ICCV_2025_paper.pdf) |
+| [Towards Robust Defense against Customization via Protective Perturbation Resistant to Diffusion-based Purification](https://openaccess.thecvf.com/content/ICCV2025/html/Yang_Towards_Robust_Defense_against_Customization_via_Protective_Perturbation_Resistant_to_ICCV_2025_paper.html) | 防止滥用、扩散模型 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Yang_Towards_Robust_Defense_against_Customization_via_Protective_Perturbation_Resistant_to_ICCV_2025_paper.pdf) |
+| [VIGFace: Virtual Identity Generation for Privacy-Free Face Recognition Dataset](https://openaccess.thecvf.com/content/ICCV2025/html/Kim_VIGFace_Virtual_Identity_Generation_for_Privacy-Free_Face_Recognition_Dataset_ICCV_2025_paper.html) | 身份保护、评测基准、人脸 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Kim_VIGFace_Virtual_Identity_Generation_for_Privacy-Free_Face_Recognition_Dataset_ICCV_2025_paper.pdf) |
+| [VPR-Cloak: A First Look at Privacy Cloak Against Visual Place Recognition](https://openaccess.thecvf.com/content/ICCV2025/html/Dong_VPR-Cloak_A_First_Look_at_Privacy_Cloak_Against_Visual_Place_ICCV_2025_paper.html) | 防止滥用、位置隐私 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Dong_VPR-Cloak_A_First_Look_at_Privacy_Cloak_Against_Visual_Place_ICCV_2025_paper.pdf) |
+| [An Inversion-based Measure of Memorization for Diffusion Models](https://openaccess.thecvf.com/content/ICCV2025/html/Ma_An_Inversion-based_Measure_of_Memorization_for_Diffusion_Models_ICCV_2025_paper.html) | 反演攻击、训练数据记忆、扩散模型 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Ma_An_Inversion-based_Measure_of_Memorization_for_Diffusion_Models_ICCV_2025_paper.pdf) |
+| [DCT-Shield: A Robust Frequency Domain Defense against Malicious Image Editing](https://openaccess.thecvf.com/content/ICCV2025/html/Bala_DCT-Shield_A_Robust_Frequency_Domain_Defense_against_Malicious_Image_Editing_ICCV_2025_paper.html) | 恶意编辑防护、频域分析 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Bala_DCT-Shield_A_Robust_Frequency_Domain_Defense_against_Malicious_Image_Editing_ICCV_2025_paper.pdf) |
+
+</details>
 
 <a name="iccv2025-w"></a>
 
-### 图像水印 · 10 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　10 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [Learning Robust Image Watermarking with Lossless Cover Recovery](https://openaccess.thecvf.com/content/ICCV2025/html/Chen_Learning_Robust_Image_Watermarking_with_Lossless_Cover_Recovery_ICCV_2025_paper.html) | 篡改定位、鲁棒水印 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Chen_Learning_Robust_Image_Watermarking_with_Lossless_Cover_Recovery_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [PlugMark: A Plug-in Zero-Watermarking Framework for Diffusion Models](https://openaccess.thecvf.com/content/ICCV2025/html/Chen_PlugMark_A_Plug-in_Zero-Watermarking_Framework_for_Diffusion_Models_ICCV_2025_paper.html) | 零水印、生成式水印、扩散模型 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Chen_PlugMark_A_Plug-in_Zero-Watermarking_Framework_for_Diffusion_Models_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [ROAR: Reducing Inversion Error in Generative Image Watermarking](https://openaccess.thecvf.com/content/ICCV2025/html/Wang_ROAR_Reducing_Inversion_Error_in_Generative_Image_Watermarking_ICCV_2025_paper.html) | 生成式水印 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_ROAR_Reducing_Inversion_Error_in_Generative_Image_Watermarking_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [SEAL: Semantic Aware Image Watermarking](https://openaccess.thecvf.com/content/ICCV2025/html/Arabi_SEAL_Semantic_Aware_Image_Watermarking_ICCV_2025_paper.html) | 语义水印、语义分析 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Arabi_SEAL_Semantic_Aware_Image_Watermarking_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Semantic Watermarking Reinvented: Enhancing Robustness and Generation Quality with Fourier Integrity](https://openaccess.thecvf.com/content/ICCV2025/html/Lee_Semantic_Watermarking_Reinvented_Enhancing_Robustness_and_Generation_Quality_with_Fourier_ICCV_2025_paper.html) | 生成式水印、鲁棒水印、语义水印 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Lee_Semantic_Watermarking_Reinvented_Enhancing_Robustness_and_Generation_Quality_with_Fourier_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [SpecGuard: Spectral Projection-based Advanced Invisible Watermarking](https://openaccess.thecvf.com/content/ICCV2025/html/Alam_SpecGuard_Spectral_Projection-based_Advanced_Invisible_Watermarking_ICCV_2025_paper.html) | 不可见水印、频域分析 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Alam_SpecGuard_Spectral_Projection-based_Advanced_Invisible_Watermarking_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [SynTag: Enhancing the Geometric Robustness of Inversion-based Generative Image Watermarking](https://openaccess.thecvf.com/content/ICCV2025/html/Fang_SynTag_Enhancing_the_Geometric_Robustness_of_Inversion-based_Generative_Image_Watermarking_ICCV_2025_paper.html) | 生成式水印、鲁棒水印 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Fang_SynTag_Enhancing_the_Geometric_Robustness_of_Inversion-based_Generative_Image_Watermarking_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [TAG-WM: Tamper-Aware Generative Image Watermarking via Diffusion Inversion Sensitivity](https://openaccess.thecvf.com/content/ICCV2025/html/Chen_TAG-WM_Tamper-Aware_Generative_Image_Watermarking_via_Diffusion_Inversion_Sensitivity_ICCV_2025_paper.html) | 篡改定位、生成式水印、扩散模型 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Chen_TAG-WM_Tamper-Aware_Generative_Image_Watermarking_via_Diffusion_Inversion_Sensitivity_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [TrustMark: Robust Watermarking and Watermark Removal for Arbitrary Resolution Images](https://openaccess.thecvf.com/content/ICCV2025/html/Bui_TrustMark_Robust_Watermarking_and_Watermark_Removal_for_Arbitrary_Resolution_Images_ICCV_2025_paper.html) | 水印安全、鲁棒水印 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Bui_TrustMark_Robust_Watermarking_and_Watermark_Removal_for_Arbitrary_Resolution_Images_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
-| [Your Text Encoder Can Be An Object-Level Watermarking Controller](https://openaccess.thecvf.com/content/ICCV2025/html/Devulapally_Your_Text_Encoder_Can_Be_An_Object-Level_Watermarking_Controller_ICCV_2025_paper.html) | 对象级水印、文本编码器 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Devulapally_Your_Text_Encoder_Can_Be_An_Object-Level_Watermarking_Controller_ICCV_2025_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2025?day=all) |
+| [Learning Robust Image Watermarking with Lossless Cover Recovery](https://openaccess.thecvf.com/content/ICCV2025/html/Chen_Learning_Robust_Image_Watermarking_with_Lossless_Cover_Recovery_ICCV_2025_paper.html) | 篡改定位、鲁棒水印 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Chen_Learning_Robust_Image_Watermarking_with_Lossless_Cover_Recovery_ICCV_2025_paper.pdf) |
+| [PlugMark: A Plug-in Zero-Watermarking Framework for Diffusion Models](https://openaccess.thecvf.com/content/ICCV2025/html/Chen_PlugMark_A_Plug-in_Zero-Watermarking_Framework_for_Diffusion_Models_ICCV_2025_paper.html) | 零水印、生成式水印、扩散模型 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Chen_PlugMark_A_Plug-in_Zero-Watermarking_Framework_for_Diffusion_Models_ICCV_2025_paper.pdf) |
+| [ROAR: Reducing Inversion Error in Generative Image Watermarking](https://openaccess.thecvf.com/content/ICCV2025/html/Wang_ROAR_Reducing_Inversion_Error_in_Generative_Image_Watermarking_ICCV_2025_paper.html) | 生成式水印 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_ROAR_Reducing_Inversion_Error_in_Generative_Image_Watermarking_ICCV_2025_paper.pdf) |
+| [SEAL: Semantic Aware Image Watermarking](https://openaccess.thecvf.com/content/ICCV2025/html/Arabi_SEAL_Semantic_Aware_Image_Watermarking_ICCV_2025_paper.html) | 语义水印、语义分析 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Arabi_SEAL_Semantic_Aware_Image_Watermarking_ICCV_2025_paper.pdf) |
+| [Semantic Watermarking Reinvented: Enhancing Robustness and Generation Quality with Fourier Integrity](https://openaccess.thecvf.com/content/ICCV2025/html/Lee_Semantic_Watermarking_Reinvented_Enhancing_Robustness_and_Generation_Quality_with_Fourier_ICCV_2025_paper.html) | 生成式水印、鲁棒水印、语义水印 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Lee_Semantic_Watermarking_Reinvented_Enhancing_Robustness_and_Generation_Quality_with_Fourier_ICCV_2025_paper.pdf) |
+| [SpecGuard: Spectral Projection-based Advanced Invisible Watermarking](https://openaccess.thecvf.com/content/ICCV2025/html/Alam_SpecGuard_Spectral_Projection-based_Advanced_Invisible_Watermarking_ICCV_2025_paper.html) | 不可见水印、频域分析 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Alam_SpecGuard_Spectral_Projection-based_Advanced_Invisible_Watermarking_ICCV_2025_paper.pdf) |
+| [SynTag: Enhancing the Geometric Robustness of Inversion-based Generative Image Watermarking](https://openaccess.thecvf.com/content/ICCV2025/html/Fang_SynTag_Enhancing_the_Geometric_Robustness_of_Inversion-based_Generative_Image_Watermarking_ICCV_2025_paper.html) | 生成式水印、鲁棒水印 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Fang_SynTag_Enhancing_the_Geometric_Robustness_of_Inversion-based_Generative_Image_Watermarking_ICCV_2025_paper.pdf) |
+| [TAG-WM: Tamper-Aware Generative Image Watermarking via Diffusion Inversion Sensitivity](https://openaccess.thecvf.com/content/ICCV2025/html/Chen_TAG-WM_Tamper-Aware_Generative_Image_Watermarking_via_Diffusion_Inversion_Sensitivity_ICCV_2025_paper.html) | 篡改定位、生成式水印、扩散模型 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Chen_TAG-WM_Tamper-Aware_Generative_Image_Watermarking_via_Diffusion_Inversion_Sensitivity_ICCV_2025_paper.pdf) |
+| [TrustMark: Robust Watermarking and Watermark Removal for Arbitrary Resolution Images](https://openaccess.thecvf.com/content/ICCV2025/html/Bui_TrustMark_Robust_Watermarking_and_Watermark_Removal_for_Arbitrary_Resolution_Images_ICCV_2025_paper.html) | 水印安全、鲁棒水印 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Bui_TrustMark_Robust_Watermarking_and_Watermark_Removal_for_Arbitrary_Resolution_Images_ICCV_2025_paper.pdf) |
+| [Your Text Encoder Can Be An Object-Level Watermarking Controller](https://openaccess.thecvf.com/content/ICCV2025/html/Devulapally_Your_Text_Encoder_Can_Be_An_Object-Level_Watermarking_Controller_ICCV_2025_paper.html) | 对象级水印、文本编码器 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Devulapally_Your_Text_Encoder_Can_Be_An_Object-Level_Watermarking_Controller_ICCV_2025_paper.pdf) |
 
----
+</details>
+
+</details>
 
 <a name="neurips2025"></a>
 
-## NeurIPS 2025
-
-[AI 生成检测 16 篇](#neurips2025-d)　·　[隐私保护 5 篇](#neurips2025-p)　·　[图像水印 9 篇](#neurips2025-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>NeurIPS 2025</strong>　·　30 篇</summary>
 
 <a name="neurips2025-d"></a>
 
-### AI 生成检测 · 16 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　16 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Dual Data Alignment Makes AI-Generated Image Detector Easier Generalizable](https://proceedings.neurips.cc/paper_files/paper/2025/hash/991c9f1799cfeebb4217baaacc462d86-Abstract-Conference.html) | 跨域泛化、图像检测 | [代码](https://github.com/roy-ch/Dual-Data-Alignment) |
 | [Spot the Fake: Large Multimodal Model-Based Synthetic Image Detection with Artifact Explanation](https://proceedings.neurips.cc/paper_files/paper/2025/hash/551d275ae5cb1bb1ebe6e37fbe201db8-Abstract-Conference.html) | 多模态、可解释性、生成伪影 | [代码](https://github.com/opendatalab/FakeVLM) |
-| [Seeing What Matters: Generalizable AI-generated Video Detection with Forensic-Oriented Augmentation](https://arxiv.org/abs/2506.16802) | 视频 | [PDF](https://arxiv.org/pdf/2506.16802) · [代码](https://github.com/grip-unina/WaveRep-SyntheticVideoDetection) · [出处](https://github.com/ant-research/Awesome-AIGC-Image-Video-Detection#research-papers) |
-| [AI-Generated Video Detection via Perceptual Straightening](https://arxiv.org/abs/2507.00583) | 视频 | [PDF](https://arxiv.org/pdf/2507.00583) · [代码](https://github.com/ChristianInterno/ReStraV) · [出处](https://github.com/ant-research/Awesome-AIGC-Image-Video-Detection#research-papers) |
-| [Physics-Driven Spatiotemporal Modeling for AI-Generated Video Detection](https://arxiv.org/abs/2510.08073) | 视频 | [PDF](https://arxiv.org/pdf/2510.08073) · [代码](https://github.com/ZSHsh98/NSG-VD) · [出处](https://github.com/ant-research/Awesome-AIGC-Image-Video-Detection#research-papers) |
+| [Seeing What Matters: Generalizable AI-generated Video Detection with Forensic-Oriented Augmentation](https://arxiv.org/abs/2506.16802) | 视频 | [PDF](https://arxiv.org/pdf/2506.16802) · [代码](https://github.com/grip-unina/WaveRep-SyntheticVideoDetection) |
+| [AI-Generated Video Detection via Perceptual Straightening](https://arxiv.org/abs/2507.00583) | 视频 | [PDF](https://arxiv.org/pdf/2507.00583) · [代码](https://github.com/ChristianInterno/ReStraV) |
+| [Physics-Driven Spatiotemporal Modeling for AI-Generated Video Detection](https://arxiv.org/abs/2510.08073) | 视频 | [PDF](https://arxiv.org/pdf/2510.08073) · [代码](https://github.com/ZSHsh98/NSG-VD) |
 | [Is Artificial Intelligence Generated Image Detection a Solved Problem?](https://proceedings.neurips.cc/paper_files/paper/2025/hash/fb693c67f61e5321746ffce8b6fdd2d0-Abstract-Datasets_and_Benchmarks_Track.html) | 数据集与基准赛道、图像检测 | — |
 | [MLEP: Multi-granularity Local Entropy Patterns for Generalized AI-generated Image Detection](https://proceedings.neurips.cc/paper_files/paper/2025/hash/63db94e06ce85dde10871c99dd39ad98-Abstract-Conference.html) | 跨域泛化、图像检测 | — |
 | [ForensicHub: A Unified Benchmark & Codebase for All-Domain Fake Image Detection and Localization](https://proceedings.neurips.cc/paper_files/paper/2025/hash/5d8a47fc1cb0a143f149ee07321621c9-Abstract-Datasets_and_Benchmarks_Track.html) | 数据集与基准赛道、基准评测、图像检测 | — |
@@ -901,9 +1038,12 @@
 | [Towards Reliable Identification of Diffusion-based Image Manipulations](https://proceedings.neurips.cc/paper_files/paper/2025/hash/36721d1209a059dcb7a090dd543f34c4-Abstract-Conference.html) | 图像检测 | — |
 | [Epistemic Uncertainty for Generated Image Detection](https://proceedings.neurips.cc/paper_files/paper/2025/hash/927dfe0d77fb20d9822bacd6737375a8-Abstract-Conference.html) | 图像检测 | — |
 
+</details>
+
 <a name="neurips2025-p"></a>
 
-### 隐私保护 · 5 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　5 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -913,9 +1053,12 @@
 | [FracFace: Breaking the Visual Clues—Fractal-Based Privacy-Preserving Face Recognition](https://proceedings.neurips.cc/paper_files/paper/2025/hash/02272b67360899b10238109072571ca5-Abstract-Conference.html) | 人脸隐私、图像隐私 | — |
 | [Adjusting Initial Noise to Mitigate Memorization in Text-to-Image Diffusion Models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/012fb887ac427dea14cd2f413230f5f7-Abstract-Conference.html) | 记忆泄露、扩散模型、图像隐私 | — |
 
+</details>
+
 <a name="neurips2025-w"></a>
 
-### 图像水印 · 9 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　9 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -929,17 +1072,19 @@
 | [On the Coexistence and Ensembling of Watermarks](https://proceedings.neurips.cc/paper_files/paper/2025/hash/99fecf765ecf62c3e3175ef2278f3315-Abstract-Conference.html) | 数字水印 | — |
 | [The Future Unmarked: Watermark Removal in AI-Generated Images via Next-Frame Prediction](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b48405307576689bea14d221ccba73ae-Abstract-Conference.html) | 水印安全 | — |
 
----
+</details>
+
+</details>
 
 <a name="icml2025"></a>
 
-## ICML 2025
-
-[AI 生成检测 7 篇](#icml2025-d)　·　[隐私保护 8 篇](#icml2025-p)　·　[图像水印 4 篇](#icml2025-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>ICML 2025</strong>　·　19 篇</summary>
 
 <a name="icml2025-d"></a>
 
-### AI 生成检测 · 7 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　7 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -951,9 +1096,12 @@
 | [STD-FD: Spatio-Temporal Distribution Fitting Deviation for AIGC Forgery Identification](https://proceedings.mlr.press/v267/lou25a.html) | 视频检测 | — |
 | [Unlocking the Capabilities of Large Vision-Language Models for Generalizable and Explainable Deepfake Detection](https://proceedings.mlr.press/v267/yu25d.html) | 深度伪造、多模态、可解释性 | — |
 
+</details>
+
 <a name="icml2025-p"></a>
 
-### 隐私保护 · 8 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　8 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -966,9 +1114,12 @@
 | [PASS: Private Attributes Protection with Stochastic Data Substitution](https://proceedings.mlr.press/v267/chen25h.html) | 数据保护 | — |
 | [DRAG: Data Reconstruction Attack using Guided Diffusion](https://proceedings.mlr.press/v267/lei25a.html) | 隐私风险、扩散模型 | — |
 
+</details>
+
 <a name="icml2025-w"></a>
 
-### 图像水印 · 4 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　4 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -977,17 +1128,19 @@
 | [WMarkGPT: Watermarked Image Understanding via Multimodal Large Language Models](https://proceedings.mlr.press/v267/tan25f.html) | 生成式水印 | — |
 | [Lightweight-Mark: Rethinking Deep Learning-Based Watermarking](https://proceedings.mlr.press/v267/qiu25b.html) | 数字水印 | — |
 
----
+</details>
+
+</details>
 
 <a name="iclr2025"></a>
 
-## ICLR 2025
-
-[AI 生成检测 5 篇](#iclr2025-d)　·　[隐私保护 6 篇](#iclr2025-p)　·　[图像水印 6 篇](#iclr2025-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>ICLR 2025</strong>　·　17 篇</summary>
 
 <a name="iclr2025-d"></a>
 
-### AI 生成检测 · 5 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　5 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -997,9 +1150,12 @@
 | [ILLUSION: Unveiling Truth with a Comprehensive Multi-Modal, Multi-Lingual Deepfake Dataset](https://proceedings.iclr.cc/paper_files/paper/2025/hash/08f9de0232c0b485110237f6e6cf88f1-Abstract-Conference.html) | 深度伪造、基准评测、多模态 | — |
 | [LOKI: A Comprehensive Synthetic Data Detection Benchmark using Large Multimodal Models](https://proceedings.iclr.cc/paper_files/paper/2025/hash/afd6374c7f2839cba22f537f15f4f760-Abstract-Conference.html) | 基准评测、多模态 | — |
 
+</details>
+
 <a name="iclr2025-p"></a>
 
-### 隐私保护 · 6 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　6 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1010,9 +1166,12 @@
 | [Benchmarking Vision Language Model Unlearning via Fictitious Facial Identity Dataset](https://proceedings.iclr.cc/paper_files/paper/2025/hash/dafb7f4ced9ac559e077fc611d6e96e5-Abstract-Conference.html) | 人脸隐私、多模态 | — |
 | [AdvPaint: Protecting Images from Inpainting Manipulation via Adversarial Attention Disruption](https://proceedings.iclr.cc/paper_files/paper/2025/hash/bf67feee86c1711d63cb4e6dc9998702-Abstract-Conference.html) | 防篡改、图像隐私 | — |
 
+</details>
+
 <a name="iclr2025-w"></a>
 
-### 图像水印 · 6 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　6 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1023,17 +1182,19 @@
 | [Watermark Anything With Localized Messages](https://proceedings.iclr.cc/paper_files/paper/2025/hash/c5ee1911dffe4886367eee7fca314235-Abstract-Conference.html) | 篡改定位 | [代码](https://github.com/facebookresearch/watermark-anything) |
 | [A Transfer Attack to Image Watermarks](https://proceedings.iclr.cc/paper_files/paper/2025/hash/2df20ebc2bdaca5b8b48966cbe0ab3cf-Abstract-Conference.html) | 水印安全 | [代码](https://github.com/hifi-hyp/Watermark-Transfer-Attack) |
 
----
+</details>
+
+</details>
 
 <a name="aaai2025"></a>
 
-## AAAI 2025
-
-[AI 生成检测 7 篇](#aaai2025-d)　·　[隐私保护 6 篇](#aaai2025-p)　·　[图像水印 6 篇](#aaai2025-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>AAAI 2025</strong>　·　19 篇</summary>
 
 <a name="aaai2025-d"></a>
 
-### AI 生成检测 · 7 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　7 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1045,9 +1206,12 @@
 | [Transfer Learning of Real Image Features with Soft Contrastive Loss for Fake Image Detection](https://ojs.aaai.org/index.php/AAAI/article/view/34826) | 图像 | [PDF](https://ojs.aaai.org/index.php/AAAI/article/view/34826/36981) |
 | [WildFake: A Large-Scale and Hierarchical Dataset for AI-Generated Images Detection](https://ojs.aaai.org/index.php/AAAI/article/view/32363) | 数据集、生成图像 | [PDF](https://ojs.aaai.org/index.php/AAAI/article/view/32363/34518) |
 
+</details>
+
 <a name="aaai2025-p"></a>
 
-### 隐私保护 · 6 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　6 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1058,9 +1222,12 @@
 | [Do Not DeepFake Me: Privacy-Preserving Neural 3D Head Reconstruction Without Sensitive Images](https://ojs.aaai.org/index.php/AAAI/article/view/32461) | 深度伪造、图像 | [PDF](https://ojs.aaai.org/index.php/AAAI/article/view/32461/34616) |
 | [SlerpFace: Face Template Protection via Spherical Linear Interpolation](https://ojs.aaai.org/index.php/AAAI/article/view/33162) | 人脸 | [PDF](https://ojs.aaai.org/index.php/AAAI/article/view/33162/35317) |
 
+</details>
+
 <a name="aaai2025-w"></a>
 
-### 图像水印 · 6 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　6 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1071,130 +1238,191 @@
 | [RoPaSS: Robust Watermarking for Partial Screen-Shooting Scenarios](https://ojs.aaai.org/index.php/AAAI/article/view/34128) | 鲁棒性、屏摄 | [PDF](https://ojs.aaai.org/index.php/AAAI/article/view/34128/36283) |
 | [ScreenMark: Watermarking Arbitrary Visual Content on Screen](https://ojs.aaai.org/index.php/AAAI/article/view/34825) | 屏摄 | [PDF](https://ojs.aaai.org/index.php/AAAI/article/view/34825/36980) |
 
----
+</details>
+
+</details>
 
 <a name="ijcai2025"></a>
 
-## IJCAI 2025
-
-[AI 生成检测 6 篇](#ijcai2025-d)　·　[隐私保护 4 篇](#ijcai2025-p)　·　[图像水印 1 篇](#ijcai2025-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>IJCAI 2025</strong>　·　11 篇</summary>
 
 <a name="ijcai2025-d"></a>
 
-### AI 生成检测 · 6 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　6 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [Unlocking the Potential of Lightweight Quantized Models for Deepfake Detection](https://ijcai.org/proceedings/2025/59) | 深度伪造、模型量化 | [出处](https://ijcai.org/proceedings/2025/) |
-| [Learnable Frequency Decomposition for Image Forgery Detection and Localization](https://ijcai.org/proceedings/2025/152) | 篡改检测、频域分析、定位 | [出处](https://ijcai.org/proceedings/2025/) |
-| [Learning Real Facial Concepts for Independent Deepfake Detection](https://ijcai.org/proceedings/2025/177) | 深度伪造、人脸 | [出处](https://ijcai.org/proceedings/2025/) |
-| [ForgDiffuser: General Image Forgery Localization with Diffusion Models](https://ijcai.org/proceedings/2025/218) | 篡改检测、定位、扩散模型 | [出处](https://ijcai.org/proceedings/2025/) |
-| [CorrDetail: Visual Detail Enhanced Self-Correction for Face Forgery Detection](https://ijcai.org/proceedings/2025/277) | 深度伪造、人脸 | [出处](https://ijcai.org/proceedings/2025/) |
-| [Think Twice Before Adaptation: Improving Adaptability of DeepFake Detection via Online Test-Time Adaptation](https://ijcai.org/proceedings/2025/854) | 深度伪造、测试时自适应 | [出处](https://ijcai.org/proceedings/2025/) |
+| [Unlocking the Potential of Lightweight Quantized Models for Deepfake Detection](https://ijcai.org/proceedings/2025/59) | 深度伪造、模型量化 | — |
+| [Learnable Frequency Decomposition for Image Forgery Detection and Localization](https://ijcai.org/proceedings/2025/152) | 篡改检测、频域分析、定位 | — |
+| [Learning Real Facial Concepts for Independent Deepfake Detection](https://ijcai.org/proceedings/2025/177) | 深度伪造、人脸 | — |
+| [ForgDiffuser: General Image Forgery Localization with Diffusion Models](https://ijcai.org/proceedings/2025/218) | 篡改检测、定位、扩散模型 | — |
+| [CorrDetail: Visual Detail Enhanced Self-Correction for Face Forgery Detection](https://ijcai.org/proceedings/2025/277) | 深度伪造、人脸 | — |
+| [Think Twice Before Adaptation: Improving Adaptability of DeepFake Detection via Online Test-Time Adaptation](https://ijcai.org/proceedings/2025/854) | 深度伪造、测试时自适应 | — |
+
+</details>
 
 <a name="ijcai2025-p"></a>
 
-### 隐私保护 · 4 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　4 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [OMS: One More Step Noise Searching to Enhance Membership Inference Attacks for Diffusion Models](https://ijcai.org/proceedings/2025/43) | 成员推断、扩散模型 | [出处](https://ijcai.org/proceedings/2025/) |
-| [HIPP: Protecting Image Privacy via High-Quality Reversible Protected Version](https://ijcai.org/proceedings/2025/253) | 图像隐私、可逆保护 | [出处](https://ijcai.org/proceedings/2025/) |
-| [Recalling The Forgotten Class Memberships: Unlearned Models Can Be Noisy Labelers to Leak Privacy](https://ijcai.org/proceedings/2025/691) | 机器遗忘、隐私泄露 | [出处](https://ijcai.org/proceedings/2025/) |
-| [Dyn-D^2P: Dynamic Differentially Private Decentralized Learning with Provable Utility Guarantee](https://ijcai.org/proceedings/2025/809) | 差分隐私、去中心化学习 | [出处](https://ijcai.org/proceedings/2025/) |
+| [OMS: One More Step Noise Searching to Enhance Membership Inference Attacks for Diffusion Models](https://ijcai.org/proceedings/2025/43) | 成员推断、扩散模型 | — |
+| [HIPP: Protecting Image Privacy via High-Quality Reversible Protected Version](https://ijcai.org/proceedings/2025/253) | 图像隐私、可逆保护 | — |
+| [Recalling The Forgotten Class Memberships: Unlearned Models Can Be Noisy Labelers to Leak Privacy](https://ijcai.org/proceedings/2025/691) | 机器遗忘、隐私泄露 | — |
+| [Dyn-D^2P: Dynamic Differentially Private Decentralized Learning with Provable Utility Guarantee](https://ijcai.org/proceedings/2025/809) | 差分隐私、去中心化学习 | — |
+
+</details>
 
 <a name="ijcai2025-w"></a>
 
-### 图像水印 · 1 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [Secure and Efficient Watermarking for Latent Diffusion Models in Model Distribution Scenarios](https://ijcai.org/proceedings/2025/831) | 扩散模型、鲁棒水印 | [出处](https://ijcai.org/proceedings/2025/) |
+| [Secure and Efficient Watermarking for Latent Diffusion Models in Model Distribution Scenarios](https://ijcai.org/proceedings/2025/831) | 扩散模型、鲁棒水印 | — |
 
----
+</details>
+
+</details>
 
 <a name="usenixsecurity2025"></a>
 
-## USENIX Security 2025
-
-[AI 生成检测 1 篇](#usenixsecurity2025-d)　·　[隐私保护 1 篇](#usenixsecurity2025-p)　·　[图像水印 1 篇](#usenixsecurity2025-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>USENIX Security 2025</strong>　·　3 篇</summary>
 
 <a name="usenixsecurity2025-d"></a>
 
-### AI 生成检测 · 1 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Chimera: Creating Digitally Signed Fake Photos by Fooling Image Recapture and Deepfake Detectors](https://www.usenix.org/conference/usenixsecurity25/presentation/park) | 深度伪造 | — |
 
+</details>
+
 <a name="usenixsecurity2025-p"></a>
 
-### 隐私保护 · 1 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Pretender: Universal Active Defense against Diffusion Finetuning Attacks](https://www.usenix.org/conference/usenixsecurity25/presentation/sun-zekun) | 扩散模型、图像保护 | — |
 
+</details>
+
 <a name="usenixsecurity2025-w"></a>
 
-### 图像水印 · 1 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [A Crack in the Bark: Leveraging Public Knowledge to Remove Tree-Ring Watermarks](https://www.usenix.org/conference/usenixsecurity25/presentation/lin-junhua) | 生成式水印、鲁棒性 | — |
 
----
+</details>
+
+</details>
 
 <a name="acmccs2025"></a>
 
-## ACM CCS 2025
+<details>
+<summary><strong>ACM CCS 2025</strong>　·　1 篇</summary>
 
-[隐私保护 1 篇](#acmccs2025-p)　·　[回到会议目录](#venues)
+<a name="acmccs2025-d"></a>
+
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
 
 <a name="acmccs2025-p"></a>
 
-### 隐私保护 · 1 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [DivTrackee versus DynTracker: Promoting Diversity in Anti-Facial Recognition against Dynamic FR Strategy](https://doi.org/10.1145/3719027.3744867) | 人脸隐私 | [出处](https://dblp.org/db/conf/ccs/ccs2025.html) |
+| [DivTrackee versus DynTracker: Promoting Diversity in Anti-Facial Recognition against Dynamic FR Strategy](https://doi.org/10.1145/3719027.3744867) | 人脸隐私 | — |
 
----
+</details>
+
+<a name="acmccs2025-w"></a>
+
+<details>
+<summary>　<strong>视觉水印</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
+
+</details>
 
 <a name="ieeesp2025"></a>
 
-## IEEE S&P 2025
+<details>
+<summary><strong>IEEE S&amp;P 2025</strong>　·　3 篇</summary>
 
-[隐私保护 2 篇](#ieeesp2025-p)　·　[图像水印 1 篇](#ieeesp2025-w)　·　[回到会议目录](#venues)
+<a name="ieeesp2025-d"></a>
+
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
 
 <a name="ieeesp2025-p"></a>
 
-### 隐私保护 · 2 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　2 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [Towards Reliable Verification of Unauthorized Data Usage in Personalized Text-to-Image Diffusion Models](https://doi.org/10.1109/SP61157.2025.00073) | 图像保护、扩散模型 | [出处](https://www.ieee-security.org/TC/SP2025/accepted-papers.html) |
-| [From Easy to Hard: Building a Shortcut for Differentially Private Image Synthesis](https://doi.org/10.1109/SP61157.2025.00217) | 差分隐私、图像生成 | [出处](https://www.ieee-security.org/TC/SP2025/accepted-papers.html) |
+| [Towards Reliable Verification of Unauthorized Data Usage in Personalized Text-to-Image Diffusion Models](https://doi.org/10.1109/SP61157.2025.00073) | 图像保护、扩散模型 | — |
+| [From Easy to Hard: Building a Shortcut for Differentially Private Image Synthesis](https://doi.org/10.1109/SP61157.2025.00217) | 差分隐私、图像生成 | — |
+
+</details>
 
 <a name="ieeesp2025-w"></a>
 
-### 图像水印 · 1 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [UnMarker: A Universal Attack on Defensive Image Watermarking](https://doi.org/10.1109/SP61157.2025.00005) | 鲁棒性 | [出处](https://www.ieee-security.org/TC/SP2025/accepted-papers.html) |
+| [UnMarker: A Universal Attack on Defensive Image Watermarking](https://doi.org/10.1109/SP61157.2025.00005) | 鲁棒性 | — |
 
----
+</details>
+
+</details>
 
 <a name="ndss2025"></a>
 
-## NDSS 2025
+<details>
+<summary><strong>NDSS 2025</strong>　·　3 篇</summary>
 
-[隐私保护 3 篇](#ndss2025-p)　·　[回到会议目录](#venues)
+<a name="ndss2025-d"></a>
+
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
 
 <a name="ndss2025-p"></a>
 
-### 隐私保护 · 3 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　3 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1202,17 +1430,33 @@
 | [GAP-Diff: Protecting JPEG-Compressed Images from Diffusion-based Facial Customization](https://www.ndss-symposium.org/ndss-paper/gap-diff-protecting-jpeg-compressed-images-from-diffusion-based-facial-customization/) | 人脸隐私、扩散模型 | — |
 | [A Key-Driven Framework for Identity-Preserving Face Anonymization](https://www.ndss-symposium.org/ndss-paper/a-key-driven-framework-for-identity-preserving-face-anonymization/) | 人脸隐私、匿名化 | — |
 
----
+</details>
+
+<a name="ndss2025-w"></a>
+
+<details>
+<summary>　<strong>视觉水印</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
+
+</details>
+
+[回到会议目录](#venues)
+
+
+## 2024
 
 <a name="acmmm2024"></a>
 
-## ACM MM 2024
-
-[AI 生成检测 10 篇](#acmmm2024-d)　·　[隐私保护 7 篇](#acmmm2024-p)　·　[图像水印 5 篇](#acmmm2024-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>ACM MM 2024</strong>　·　22 篇</summary>
 
 <a name="acmmm2024-d"></a>
 
-### AI 生成检测 · 10 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　10 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1227,9 +1471,12 @@
 | [Rethinking Image Editing Detection in the Era of Generative AI Revolution](https://openreview.net/forum?id=m83dD4v0SZ) | 图像 | [PDF](https://openreview.net/pdf?id=m83dD4v0SZ) |
 | [Boosting Non-causal Semantic Elimination: An Unconventional Harnessing of LVM for Open-World Deepfake Interpretation](https://openreview.net/forum?id=mAzGIYpLka) | 深度伪造 | [PDF](https://openreview.net/pdf?id=mAzGIYpLka) |
 
+</details>
+
 <a name="acmmm2024-p"></a>
 
-### 隐私保护 · 7 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　7 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1241,9 +1488,12 @@
 | [Once-for-all: Efficient Visual Face Privacy Protection via Person-specific Veils](https://openreview.net/forum?id=o82T2PzswK) | 人脸 | [PDF](https://openreview.net/pdf?id=o82T2PzswK) |
 | [DP-RAE: A Dual-Phase Merging Reversible Adversarial Example for Image Privacy Protection](https://openreview.net/forum?id=zTLZvVdgUt) | 对抗扰动、图像 | [PDF](https://openreview.net/pdf?id=zTLZvVdgUt) |
 
+</details>
+
 <a name="acmmm2024-w"></a>
 
-### 图像水印 · 5 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　5 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1253,88 +1503,98 @@
 | [Safe-SD: Safe and Traceable Stable Diffusion with Text Prompt Trigger for Invisible Generative Watermarking](https://openreview.net/forum?id=KKLB4ZRboY) | 扩散模型、不可见水印 | [PDF](https://openreview.net/pdf?id=KKLB4ZRboY) |
 | [DERO: Diffusion-Model-Erasure Robust Watermarking](https://openreview.net/forum?id=ktMvfLYFas) | 扩散模型、鲁棒性 | [PDF](https://openreview.net/pdf?id=ktMvfLYFas) |
 
----
+</details>
+
+</details>
 
 <a name="cvpr2024"></a>
 
-## CVPR 2024
-
-[AI 生成检测 15 篇](#cvpr2024-d)　·　[隐私保护 21 篇](#cvpr2024-p)　·　[图像水印 6 篇](#cvpr2024-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>CVPR 2024</strong>　·　42 篇</summary>
 
 <a name="cvpr2024-d"></a>
 
-### AI 生成检测 · 15 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　15 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [AEROBLADE: Training-Free Detection of Latent Diffusion Images Using Autoencoder Reconstruction Error](https://openaccess.thecvf.com/content/CVPR2024/html/Ricker_AEROBLADE_Training-Free_Detection_of_Latent_Diffusion_Images_Using_Autoencoder_Reconstruction_CVPR_2024_paper.html) | 生成图像检测、扩散模型、免训练 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Ricker_AEROBLADE_Training-Free_Detection_of_Latent_Diffusion_Images_Using_Autoencoder_Reconstruction_CVPR_2024_paper.pdf) · [代码](https://github.com/jonasricker/aeroblade) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [LAA-Net: Localized Artifact Attention Network for Quality-Agnostic and Generalizable Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2024/html/Nguyen_LAA-Net_Localized_Artifact_Attention_Network_for_Quality-Agnostic_and_Generalizable_Deepfake_CVPR_2024_paper.html) | 深度伪造、泛化能力、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Nguyen_LAA-Net_Localized_Artifact_Attention_Network_for_Quality-Agnostic_and_Generalizable_Deepfake_CVPR_2024_paper.pdf) · [代码](https://github.com/10Ring/LAA-Net) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Preserving Fairness Generalization in Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2024/html/Lin_Preserving_Fairness_Generalization_in_Deepfake_Detection_CVPR_2024_paper.html) | 深度伪造、泛化能力、公平性 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Lin_Preserving_Fairness_Generalization_in_Deepfake_Detection_CVPR_2024_paper.pdf) · [代码](https://github.com/Purdue-M2/Fairness-Generalization) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Rethinking the Up-Sampling Operations in CNN-based Generative Network for Generalizable Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2024/html/Tan_Rethinking_the_Up-Sampling_Operations_in_CNN-based_Generative_Network_for_Generalizable_CVPR_2024_paper.html) | 深度伪造、生成图像检测、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Tan_Rethinking_the_Up-Sampling_Operations_in_CNN-based_Generative_Network_for_Generalizable_CVPR_2024_paper.pdf) · [代码](https://github.com/chuangchuangtan/NPR-DeepfakeDetection) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Towards Modern Image Manipulation Localization: A Large-Scale Dataset and Novel Methods](https://openaccess.thecvf.com/content/CVPR2024/html/Qu_Towards_Modern_Image_Manipulation_Localization_A_Large-Scale_Dataset_and_Novel_CVPR_2024_paper.html) | 篡改检测、评测基准、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Qu_Towards_Modern_Image_Manipulation_Localization_A_Large-Scale_Dataset_and_Novel_CVPR_2024_paper.pdf) · [代码](https://github.com/qcf-568/MIML) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [AVFF: Audio-Visual Feature Fusion for Video Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2024/html/Oorloff_AVFF_Audio-Visual_Feature_Fusion_for_Video_Deepfake_Detection_CVPR_2024_paper.html) | 音视频检测、视频检测、深度伪造 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Oorloff_AVFF_Audio-Visual_Feature_Fusion_for_Video_Deepfake_Detection_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Contrastive Learning for DeepFake Classification and Localization via Multi-Label Ranking](https://openaccess.thecvf.com/content/CVPR2024/html/Hong_Contrastive_Learning_for_DeepFake_Classification_and_Localization_via_Multi-Label_Ranking_CVPR_2024_paper.html) | 深度伪造、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Hong_Contrastive_Learning_for_DeepFake_Classification_and_Localization_via_Multi-Label_Ranking_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [DiffForensics: Leveraging Diffusion Prior to Image Forgery Detection and Localization](https://openaccess.thecvf.com/content/CVPR2024/html/Yu_DiffForensics_Leveraging_Diffusion_Prior_to_Image_Forgery_Detection_and_Localization_CVPR_2024_paper.html) | 篡改检测、扩散模型、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Yu_DiffForensics_Leveraging_Diffusion_Prior_to_Image_Forgery_Detection_and_Localization_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Exploiting Style Latent Flows for Generalizing Deepfake Video Detection](https://openaccess.thecvf.com/content/CVPR2024/html/Choi_Exploiting_Style_Latent_Flows_for_Generalizing_Deepfake_Video_Detection_CVPR_2024_paper.html) | 视频检测、深度伪造、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Choi_Exploiting_Style_Latent_Flows_for_Generalizing_Deepfake_Video_Detection_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [FakeInversion: Learning to Detect Images from Unseen Text-to-Image Models by Inverting Stable Diffusion](https://openaccess.thecvf.com/content/CVPR2024/html/Cazenavette_FakeInversion_Learning_to_Detect_Images_from_Unseen_Text-to-Image_Models_by_CVPR_2024_paper.html) | 生成图像检测、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Cazenavette_FakeInversion_Learning_to_Detect_Images_from_Unseen_Text-to-Image_Models_by_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Forgery-aware Adaptive Transformer for Generalizable Synthetic Image Detection](https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Forgery-aware_Adaptive_Transformer_for_Generalizable_Synthetic_Image_Detection_CVPR_2024_paper.html) | 篡改检测、生成图像检测、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Liu_Forgery-aware_Adaptive_Transformer_for_Generalizable_Synthetic_Image_Detection_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [LaRE^2: Latent Reconstruction Error Based Method for Diffusion-Generated Image Detection](https://openaccess.thecvf.com/content/CVPR2024/html/Luo_LaRE2_Latent_Reconstruction_Error_Based_Method_for_Diffusion-Generated_Image_Detection_CVPR_2024_paper.html) | 生成图像检测、扩散模型、图像重建 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Luo_LaRE2_Latent_Reconstruction_Error_Based_Method_for_Diffusion-Generated_Image_Detection_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [ManiFPT: Defining and Analyzing Fingerprints of Generative Models](https://openaccess.thecvf.com/content/CVPR2024/html/Song_ManiFPT_Defining_and_Analyzing_Fingerprints_of_Generative_Models_CVPR_2024_paper.html) | 生成溯源、生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Song_ManiFPT_Defining_and_Analyzing_Fingerprints_of_Generative_Models_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Transcending Forgery Specificity with Latent Space Augmentation for Generalizable Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2024/html/Yan_Transcending_Forgery_Specificity_with_Latent_Space_Augmentation_for_Generalizable_Deepfake_CVPR_2024_paper.html) | 深度伪造、篡改检测、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Yan_Transcending_Forgery_Specificity_with_Latent_Space_Augmentation_for_Generalizable_Deepfake_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [UnionFormer: Unified-Learning Transformer with Multi-View Representation for Image Manipulation Detection and Localization](https://openaccess.thecvf.com/content/CVPR2024/html/Li_UnionFormer_Unified-Learning_Transformer_with_Multi-View_Representation_for_Image_Manipulation_Detection_CVPR_2024_paper.html) | 篡改检测、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Li_UnionFormer_Unified-Learning_Transformer_with_Multi-View_Representation_for_Image_Manipulation_Detection_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
+| [AEROBLADE: Training-Free Detection of Latent Diffusion Images Using Autoencoder Reconstruction Error](https://openaccess.thecvf.com/content/CVPR2024/html/Ricker_AEROBLADE_Training-Free_Detection_of_Latent_Diffusion_Images_Using_Autoencoder_Reconstruction_CVPR_2024_paper.html) | 生成图像检测、扩散模型、免训练 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Ricker_AEROBLADE_Training-Free_Detection_of_Latent_Diffusion_Images_Using_Autoencoder_Reconstruction_CVPR_2024_paper.pdf) · [代码](https://github.com/jonasricker/aeroblade) |
+| [LAA-Net: Localized Artifact Attention Network for Quality-Agnostic and Generalizable Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2024/html/Nguyen_LAA-Net_Localized_Artifact_Attention_Network_for_Quality-Agnostic_and_Generalizable_Deepfake_CVPR_2024_paper.html) | 深度伪造、泛化能力、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Nguyen_LAA-Net_Localized_Artifact_Attention_Network_for_Quality-Agnostic_and_Generalizable_Deepfake_CVPR_2024_paper.pdf) · [代码](https://github.com/10Ring/LAA-Net) |
+| [Preserving Fairness Generalization in Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2024/html/Lin_Preserving_Fairness_Generalization_in_Deepfake_Detection_CVPR_2024_paper.html) | 深度伪造、泛化能力、公平性 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Lin_Preserving_Fairness_Generalization_in_Deepfake_Detection_CVPR_2024_paper.pdf) · [代码](https://github.com/Purdue-M2/Fairness-Generalization) |
+| [Rethinking the Up-Sampling Operations in CNN-based Generative Network for Generalizable Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2024/html/Tan_Rethinking_the_Up-Sampling_Operations_in_CNN-based_Generative_Network_for_Generalizable_CVPR_2024_paper.html) | 深度伪造、生成图像检测、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Tan_Rethinking_the_Up-Sampling_Operations_in_CNN-based_Generative_Network_for_Generalizable_CVPR_2024_paper.pdf) · [代码](https://github.com/chuangchuangtan/NPR-DeepfakeDetection) |
+| [Towards Modern Image Manipulation Localization: A Large-Scale Dataset and Novel Methods](https://openaccess.thecvf.com/content/CVPR2024/html/Qu_Towards_Modern_Image_Manipulation_Localization_A_Large-Scale_Dataset_and_Novel_CVPR_2024_paper.html) | 篡改检测、评测基准、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Qu_Towards_Modern_Image_Manipulation_Localization_A_Large-Scale_Dataset_and_Novel_CVPR_2024_paper.pdf) · [代码](https://github.com/qcf-568/MIML) |
+| [AVFF: Audio-Visual Feature Fusion for Video Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2024/html/Oorloff_AVFF_Audio-Visual_Feature_Fusion_for_Video_Deepfake_Detection_CVPR_2024_paper.html) | 音视频检测、视频检测、深度伪造 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Oorloff_AVFF_Audio-Visual_Feature_Fusion_for_Video_Deepfake_Detection_CVPR_2024_paper.pdf) |
+| [Contrastive Learning for DeepFake Classification and Localization via Multi-Label Ranking](https://openaccess.thecvf.com/content/CVPR2024/html/Hong_Contrastive_Learning_for_DeepFake_Classification_and_Localization_via_Multi-Label_Ranking_CVPR_2024_paper.html) | 深度伪造、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Hong_Contrastive_Learning_for_DeepFake_Classification_and_Localization_via_Multi-Label_Ranking_CVPR_2024_paper.pdf) |
+| [DiffForensics: Leveraging Diffusion Prior to Image Forgery Detection and Localization](https://openaccess.thecvf.com/content/CVPR2024/html/Yu_DiffForensics_Leveraging_Diffusion_Prior_to_Image_Forgery_Detection_and_Localization_CVPR_2024_paper.html) | 篡改检测、扩散模型、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Yu_DiffForensics_Leveraging_Diffusion_Prior_to_Image_Forgery_Detection_and_Localization_CVPR_2024_paper.pdf) |
+| [Exploiting Style Latent Flows for Generalizing Deepfake Video Detection](https://openaccess.thecvf.com/content/CVPR2024/html/Choi_Exploiting_Style_Latent_Flows_for_Generalizing_Deepfake_Video_Detection_CVPR_2024_paper.html) | 视频检测、深度伪造、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Choi_Exploiting_Style_Latent_Flows_for_Generalizing_Deepfake_Video_Detection_CVPR_2024_paper.pdf) |
+| [FakeInversion: Learning to Detect Images from Unseen Text-to-Image Models by Inverting Stable Diffusion](https://openaccess.thecvf.com/content/CVPR2024/html/Cazenavette_FakeInversion_Learning_to_Detect_Images_from_Unseen_Text-to-Image_Models_by_CVPR_2024_paper.html) | 生成图像检测、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Cazenavette_FakeInversion_Learning_to_Detect_Images_from_Unseen_Text-to-Image_Models_by_CVPR_2024_paper.pdf) |
+| [Forgery-aware Adaptive Transformer for Generalizable Synthetic Image Detection](https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Forgery-aware_Adaptive_Transformer_for_Generalizable_Synthetic_Image_Detection_CVPR_2024_paper.html) | 篡改检测、生成图像检测、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Liu_Forgery-aware_Adaptive_Transformer_for_Generalizable_Synthetic_Image_Detection_CVPR_2024_paper.pdf) |
+| [LaRE^2: Latent Reconstruction Error Based Method for Diffusion-Generated Image Detection](https://openaccess.thecvf.com/content/CVPR2024/html/Luo_LaRE2_Latent_Reconstruction_Error_Based_Method_for_Diffusion-Generated_Image_Detection_CVPR_2024_paper.html) | 生成图像检测、扩散模型、图像重建 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Luo_LaRE2_Latent_Reconstruction_Error_Based_Method_for_Diffusion-Generated_Image_Detection_CVPR_2024_paper.pdf) |
+| [ManiFPT: Defining and Analyzing Fingerprints of Generative Models](https://openaccess.thecvf.com/content/CVPR2024/html/Song_ManiFPT_Defining_and_Analyzing_Fingerprints_of_Generative_Models_CVPR_2024_paper.html) | 生成溯源、生成图像检测 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Song_ManiFPT_Defining_and_Analyzing_Fingerprints_of_Generative_Models_CVPR_2024_paper.pdf) |
+| [Transcending Forgery Specificity with Latent Space Augmentation for Generalizable Deepfake Detection](https://openaccess.thecvf.com/content/CVPR2024/html/Yan_Transcending_Forgery_Specificity_with_Latent_Space_Augmentation_for_Generalizable_Deepfake_CVPR_2024_paper.html) | 深度伪造、篡改检测、泛化能力 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Yan_Transcending_Forgery_Specificity_with_Latent_Space_Augmentation_for_Generalizable_Deepfake_CVPR_2024_paper.pdf) |
+| [UnionFormer: Unified-Learning Transformer with Multi-View Representation for Image Manipulation Detection and Localization](https://openaccess.thecvf.com/content/CVPR2024/html/Li_UnionFormer_Unified-Learning_Transformer_with_Multi-View_Representation_for_Image_Manipulation_Detection_CVPR_2024_paper.html) | 篡改检测、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Li_UnionFormer_Unified-Learning_Transformer_with_Multi-View_Representation_for_Image_Manipulation_Detection_CVPR_2024_paper.pdf) |
+
+</details>
 
 <a name="cvpr2024-p"></a>
 
-### 隐私保护 · 21 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　21 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [A2XP: Towards Private Domain Generalization](https://openaccess.thecvf.com/content/CVPR2024/html/Yu_A2XP_Towards_Private_Domain_Generalization_CVPR_2024_paper.html) | 视觉隐私、域泛化 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Yu_A2XP_Towards_Private_Domain_Generalization_CVPR_2024_paper.pdf) · [代码](https://github.com/AIRLABkhu/A2XP) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Can Protective Perturbation Safeguard Personal Data from Being Exploited by Stable Diffusion?](https://openaccess.thecvf.com/content/CVPR2024/html/Zhao_Can_Protective_Perturbation_Safeguard_Personal_Data_from_Being_Exploited_by_CVPR_2024_paper.html) | 防止滥用、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Zhao_Can_Protective_Perturbation_Safeguard_Personal_Data_from_Being_Exploited_by_CVPR_2024_paper.pdf) · [代码](https://github.com/ZhengyueZhao/GrIDPure) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Collaborative Learning of Anomalies with Privacy (CLAP) for Unsupervised Video Anomaly Detection: A New Baseline](https://openaccess.thecvf.com/content/CVPR2024/html/Al-lahham_Collaborative_Learning_of_Anomalies_with_Privacy_CLAP_for_Unsupervised_Video_CVPR_2024_paper.html) | 视频隐私、无监督 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Al-lahham_Collaborative_Learning_of_Anomalies_with_Privacy_CLAP_for_Unsupervised_Video_CVPR_2024_paper.pdf) · [代码](https://github.com/AnasEmad11/CLAP) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [DiffAM: Diffusion-based Adversarial Makeup Transfer for Facial Privacy Protection](https://openaccess.thecvf.com/content/CVPR2024/html/Sun_DiffAM_Diffusion-based_Adversarial_Makeup_Transfer_for_Facial_Privacy_Protection_CVPR_2024_paper.html) | 身份保护、扩散模型、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Sun_DiffAM_Diffusion-based_Adversarial_Makeup_Transfer_for_Facial_Privacy_Protection_CVPR_2024_paper.pdf) · [代码](https://github.com/HansSunY/DiffAM) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Generative Unlearning for Any Identity](https://openaccess.thecvf.com/content/CVPR2024/html/Seo_Generative_Unlearning_for_Any_Identity_CVPR_2024_paper.html) | 机器遗忘、身份保护 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Seo_Generative_Unlearning_for_Any_Identity_CVPR_2024_paper.pdf) · [代码](https://github.com/KHU-AGI/GUIDE) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [In-distribution Public Data Synthesis with Diffusion Models for Differentially Private Image Classification](https://openaccess.thecvf.com/content/CVPR2024/html/Park_In-distribution_Public_Data_Synthesis_with_Diffusion_Models_for_Differentially_Private_CVPR_2024_paper.html) | 差分隐私、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Park_In-distribution_Public_Data_Synthesis_with_Diffusion_Models_for_Differentially_Private_CVPR_2024_paper.pdf) · [代码](https://github.com/JinseongP/DPTrainer) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [MetaCloak: Preventing Unauthorized Subject-driven Text-to-image Diffusion-based Synthesis via Meta-learning](https://openaccess.thecvf.com/content/CVPR2024/html/Liu_MetaCloak_Preventing_Unauthorized_Subject-driven_Text-to-image_Diffusion-based_Synthesis_via_Meta-learning_CVPR_2024_paper.html) | 防止滥用、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Liu_MetaCloak_Preventing_Unauthorized_Subject-driven_Text-to-image_Diffusion-based_Synthesis_via_Meta-learning_CVPR_2024_paper.pdf) · [代码](https://github.com/liuyixin-louis/MetaCloak) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [OpticalDR: A Deep Optical Imaging Model for Privacy-Protective Depression Recognition](https://openaccess.thecvf.com/content/CVPR2024/html/Pan_OpticalDR_A_Deep_Optical_Imaging_Model_for_Privacy-Protective_Depression_Recognition_CVPR_2024_paper.html) | 防止滥用、光学成像 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Pan_OpticalDR_A_Deep_Optical_Imaging_Model_for_Privacy-Protective_Depression_Recognition_CVPR_2024_paper.pdf) · [代码](https://github.com/divertingPan/OpticalDR) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Privacy-Preserving Face Recognition Using Trainable Feature Subtraction](https://openaccess.thecvf.com/content/CVPR2024/html/Mi_Privacy-Preserving_Face_Recognition_Using_Trainable_Feature_Subtraction_CVPR_2024_paper.html) | 身份保护、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Mi_Privacy-Preserving_Face_Recognition_Using_Trainable_Feature_Subtraction_CVPR_2024_paper.pdf) · [代码](https://github.com/Tencent/TFace) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [SimAC: A Simple Anti-Customization Method for Protecting Face Privacy against Text-to-Image Synthesis of Diffusion Models](https://openaccess.thecvf.com/content/CVPR2024/html/Wang_SimAC_A_Simple_Anti-Customization_Method_for_Protecting_Face_Privacy_against_CVPR_2024_paper.html) | 身份保护、防止滥用、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_SimAC_A_Simple_Anti-Customization_Method_for_Protecting_Face_Privacy_against_CVPR_2024_paper.pdf) · [代码](https://github.com/somuchtome/SimAC) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Validating Privacy-Preserving Face Recognition under a Minimum Assumption](https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_Validating_Privacy-Preserving_Face_Recognition_under_a_Minimum_Assumption_CVPR_2024_paper.html) | 身份保护、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Zhang_Validating_Privacy-Preserving_Face_Recognition_under_a_Minimum_Assumption_CVPR_2024_paper.pdf) · [代码](https://github.com/Beauty9882/MAP2V) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [All Rivers Run to the Sea: Private Learning with Asymmetric Flows](https://openaccess.thecvf.com/content/CVPR2024/html/Niu_All_Rivers_Run_to_the_Sea_Private_Learning_with_Asymmetric_CVPR_2024_paper.html) | 视觉隐私、流模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Niu_All_Rivers_Run_to_the_Sea_Private_Learning_with_Asymmetric_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Efficient Privacy-Preserving Visual Localization Using 3D Ray Clouds](https://openaccess.thecvf.com/content/CVPR2024/html/Moon_Efficient_Privacy-Preserving_Visual_Localization_Using_3D_Ray_Clouds_CVPR_2024_paper.html) | 位置隐私、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Moon_Efficient_Privacy-Preserving_Visual_Localization_Using_3D_Ray_Clouds_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Facial Identity Anonymization via Intrinsic and Extrinsic Attention Distraction](https://openaccess.thecvf.com/content/CVPR2024/html/Kuang_Facial_Identity_Anonymization_via_Intrinsic_and_Extrinsic_Attention_Distraction_CVPR_2024_paper.html) | 匿名化、身份保护、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Kuang_Facial_Identity_Anonymization_via_Intrinsic_and_Extrinsic_Attention_Distraction_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Model Inversion Robustness: Can Transfer Learning Help?](https://openaccess.thecvf.com/content/CVPR2024/html/Ho_Model_Inversion_Robustness_Can_Transfer_Learning_Help_CVPR_2024_paper.html) | 反演攻击 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Ho_Model_Inversion_Robustness_Can_Transfer_Learning_Help_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Privacy-Preserving Optics for Enhancing Protection in Face De-Identification](https://openaccess.thecvf.com/content/CVPR2024/html/Lopez_Privacy-Preserving_Optics_for_Enhancing_Protection_in_Face_De-Identification_CVPR_2024_paper.html) | 匿名化、身份保护、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Lopez_Privacy-Preserving_Optics_for_Enhancing_Protection_in_Face_De-Identification_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Selective Interpretable and Motion Consistent Privacy Attribute Obfuscation for Action Recognition](https://openaccess.thecvf.com/content/CVPR2024/html/Ilic_Selective_Interpretable_and_Motion_Consistent_Privacy_Attribute_Obfuscation_for_Action_CVPR_2024_paper.html) | 匿名化、视频隐私、可解释性 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Ilic_Selective_Interpretable_and_Motion_Consistent_Privacy_Attribute_Obfuscation_for_Action_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [ToonerGAN: Reinforcing GANs for Obfuscating Automated Facial Indexing](https://openaccess.thecvf.com/content/CVPR2024/html/Thakral_ToonerGAN_Reinforcing_GANs_for_Obfuscating_Automated_Facial_Indexing_CVPR_2024_paper.html) | 匿名化、身份保护、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Thakral_ToonerGAN_Reinforcing_GANs_for_Obfuscating_Automated_Facial_Indexing_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Distraction is All You Need: Memory-Efficient Image Immunization against Diffusion-Based Image Editing](https://openaccess.thecvf.com/content/CVPR2024/html/Lo_Distraction_is_All_You_Need_Memory-Efficient_Image_Immunization_against_Diffusion-Based_CVPR_2024_paper.html) | 防止滥用、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Lo_Distraction_is_All_You_Need_Memory-Efficient_Image_Immunization_against_Diffusion-Based_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [IDGuard: Robust General Identity-centric POI Proactive Defense Against Face Editing Abuse](https://openaccess.thecvf.com/content/CVPR2024/html/Dai_IDGuard_Robust_General_Identity-centric_POI_Proactive_Defense_Against_Face_Editing_CVPR_2024_paper.html) | 身份保护、防止滥用、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Dai_IDGuard_Robust_General_Identity-centric_POI_Proactive_Defense_Against_Face_Editing_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Towards Memorization-Free Diffusion Models](https://openaccess.thecvf.com/content/CVPR2024/html/Chen_Towards_Memorization-Free_Diffusion_Models_CVPR_2024_paper.html) | 训练数据记忆、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Chen_Towards_Memorization-Free_Diffusion_Models_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
+| [A2XP: Towards Private Domain Generalization](https://openaccess.thecvf.com/content/CVPR2024/html/Yu_A2XP_Towards_Private_Domain_Generalization_CVPR_2024_paper.html) | 视觉隐私、域泛化 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Yu_A2XP_Towards_Private_Domain_Generalization_CVPR_2024_paper.pdf) · [代码](https://github.com/AIRLABkhu/A2XP) |
+| [Can Protective Perturbation Safeguard Personal Data from Being Exploited by Stable Diffusion?](https://openaccess.thecvf.com/content/CVPR2024/html/Zhao_Can_Protective_Perturbation_Safeguard_Personal_Data_from_Being_Exploited_by_CVPR_2024_paper.html) | 防止滥用、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Zhao_Can_Protective_Perturbation_Safeguard_Personal_Data_from_Being_Exploited_by_CVPR_2024_paper.pdf) · [代码](https://github.com/ZhengyueZhao/GrIDPure) |
+| [Collaborative Learning of Anomalies with Privacy (CLAP) for Unsupervised Video Anomaly Detection: A New Baseline](https://openaccess.thecvf.com/content/CVPR2024/html/Al-lahham_Collaborative_Learning_of_Anomalies_with_Privacy_CLAP_for_Unsupervised_Video_CVPR_2024_paper.html) | 视频隐私、无监督 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Al-lahham_Collaborative_Learning_of_Anomalies_with_Privacy_CLAP_for_Unsupervised_Video_CVPR_2024_paper.pdf) · [代码](https://github.com/AnasEmad11/CLAP) |
+| [DiffAM: Diffusion-based Adversarial Makeup Transfer for Facial Privacy Protection](https://openaccess.thecvf.com/content/CVPR2024/html/Sun_DiffAM_Diffusion-based_Adversarial_Makeup_Transfer_for_Facial_Privacy_Protection_CVPR_2024_paper.html) | 身份保护、扩散模型、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Sun_DiffAM_Diffusion-based_Adversarial_Makeup_Transfer_for_Facial_Privacy_Protection_CVPR_2024_paper.pdf) · [代码](https://github.com/HansSunY/DiffAM) |
+| [Generative Unlearning for Any Identity](https://openaccess.thecvf.com/content/CVPR2024/html/Seo_Generative_Unlearning_for_Any_Identity_CVPR_2024_paper.html) | 机器遗忘、身份保护 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Seo_Generative_Unlearning_for_Any_Identity_CVPR_2024_paper.pdf) · [代码](https://github.com/KHU-AGI/GUIDE) |
+| [In-distribution Public Data Synthesis with Diffusion Models for Differentially Private Image Classification](https://openaccess.thecvf.com/content/CVPR2024/html/Park_In-distribution_Public_Data_Synthesis_with_Diffusion_Models_for_Differentially_Private_CVPR_2024_paper.html) | 差分隐私、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Park_In-distribution_Public_Data_Synthesis_with_Diffusion_Models_for_Differentially_Private_CVPR_2024_paper.pdf) · [代码](https://github.com/JinseongP/DPTrainer) |
+| [MetaCloak: Preventing Unauthorized Subject-driven Text-to-image Diffusion-based Synthesis via Meta-learning](https://openaccess.thecvf.com/content/CVPR2024/html/Liu_MetaCloak_Preventing_Unauthorized_Subject-driven_Text-to-image_Diffusion-based_Synthesis_via_Meta-learning_CVPR_2024_paper.html) | 防止滥用、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Liu_MetaCloak_Preventing_Unauthorized_Subject-driven_Text-to-image_Diffusion-based_Synthesis_via_Meta-learning_CVPR_2024_paper.pdf) · [代码](https://github.com/liuyixin-louis/MetaCloak) |
+| [OpticalDR: A Deep Optical Imaging Model for Privacy-Protective Depression Recognition](https://openaccess.thecvf.com/content/CVPR2024/html/Pan_OpticalDR_A_Deep_Optical_Imaging_Model_for_Privacy-Protective_Depression_Recognition_CVPR_2024_paper.html) | 防止滥用、光学成像 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Pan_OpticalDR_A_Deep_Optical_Imaging_Model_for_Privacy-Protective_Depression_Recognition_CVPR_2024_paper.pdf) · [代码](https://github.com/divertingPan/OpticalDR) |
+| [Privacy-Preserving Face Recognition Using Trainable Feature Subtraction](https://openaccess.thecvf.com/content/CVPR2024/html/Mi_Privacy-Preserving_Face_Recognition_Using_Trainable_Feature_Subtraction_CVPR_2024_paper.html) | 身份保护、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Mi_Privacy-Preserving_Face_Recognition_Using_Trainable_Feature_Subtraction_CVPR_2024_paper.pdf) · [代码](https://github.com/Tencent/TFace) |
+| [SimAC: A Simple Anti-Customization Method for Protecting Face Privacy against Text-to-Image Synthesis of Diffusion Models](https://openaccess.thecvf.com/content/CVPR2024/html/Wang_SimAC_A_Simple_Anti-Customization_Method_for_Protecting_Face_Privacy_against_CVPR_2024_paper.html) | 身份保护、防止滥用、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_SimAC_A_Simple_Anti-Customization_Method_for_Protecting_Face_Privacy_against_CVPR_2024_paper.pdf) · [代码](https://github.com/somuchtome/SimAC) |
+| [Validating Privacy-Preserving Face Recognition under a Minimum Assumption](https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_Validating_Privacy-Preserving_Face_Recognition_under_a_Minimum_Assumption_CVPR_2024_paper.html) | 身份保护、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Zhang_Validating_Privacy-Preserving_Face_Recognition_under_a_Minimum_Assumption_CVPR_2024_paper.pdf) · [代码](https://github.com/Beauty9882/MAP2V) |
+| [All Rivers Run to the Sea: Private Learning with Asymmetric Flows](https://openaccess.thecvf.com/content/CVPR2024/html/Niu_All_Rivers_Run_to_the_Sea_Private_Learning_with_Asymmetric_CVPR_2024_paper.html) | 视觉隐私、流模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Niu_All_Rivers_Run_to_the_Sea_Private_Learning_with_Asymmetric_CVPR_2024_paper.pdf) |
+| [Efficient Privacy-Preserving Visual Localization Using 3D Ray Clouds](https://openaccess.thecvf.com/content/CVPR2024/html/Moon_Efficient_Privacy-Preserving_Visual_Localization_Using_3D_Ray_Clouds_CVPR_2024_paper.html) | 位置隐私、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Moon_Efficient_Privacy-Preserving_Visual_Localization_Using_3D_Ray_Clouds_CVPR_2024_paper.pdf) |
+| [Facial Identity Anonymization via Intrinsic and Extrinsic Attention Distraction](https://openaccess.thecvf.com/content/CVPR2024/html/Kuang_Facial_Identity_Anonymization_via_Intrinsic_and_Extrinsic_Attention_Distraction_CVPR_2024_paper.html) | 匿名化、身份保护、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Kuang_Facial_Identity_Anonymization_via_Intrinsic_and_Extrinsic_Attention_Distraction_CVPR_2024_paper.pdf) |
+| [Model Inversion Robustness: Can Transfer Learning Help?](https://openaccess.thecvf.com/content/CVPR2024/html/Ho_Model_Inversion_Robustness_Can_Transfer_Learning_Help_CVPR_2024_paper.html) | 反演攻击 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Ho_Model_Inversion_Robustness_Can_Transfer_Learning_Help_CVPR_2024_paper.pdf) |
+| [Privacy-Preserving Optics for Enhancing Protection in Face De-Identification](https://openaccess.thecvf.com/content/CVPR2024/html/Lopez_Privacy-Preserving_Optics_for_Enhancing_Protection_in_Face_De-Identification_CVPR_2024_paper.html) | 匿名化、身份保护、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Lopez_Privacy-Preserving_Optics_for_Enhancing_Protection_in_Face_De-Identification_CVPR_2024_paper.pdf) |
+| [Selective Interpretable and Motion Consistent Privacy Attribute Obfuscation for Action Recognition](https://openaccess.thecvf.com/content/CVPR2024/html/Ilic_Selective_Interpretable_and_Motion_Consistent_Privacy_Attribute_Obfuscation_for_Action_CVPR_2024_paper.html) | 匿名化、视频隐私、可解释性 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Ilic_Selective_Interpretable_and_Motion_Consistent_Privacy_Attribute_Obfuscation_for_Action_CVPR_2024_paper.pdf) |
+| [ToonerGAN: Reinforcing GANs for Obfuscating Automated Facial Indexing](https://openaccess.thecvf.com/content/CVPR2024/html/Thakral_ToonerGAN_Reinforcing_GANs_for_Obfuscating_Automated_Facial_Indexing_CVPR_2024_paper.html) | 匿名化、身份保护、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Thakral_ToonerGAN_Reinforcing_GANs_for_Obfuscating_Automated_Facial_Indexing_CVPR_2024_paper.pdf) |
+| [Distraction is All You Need: Memory-Efficient Image Immunization against Diffusion-Based Image Editing](https://openaccess.thecvf.com/content/CVPR2024/html/Lo_Distraction_is_All_You_Need_Memory-Efficient_Image_Immunization_against_Diffusion-Based_CVPR_2024_paper.html) | 防止滥用、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Lo_Distraction_is_All_You_Need_Memory-Efficient_Image_Immunization_against_Diffusion-Based_CVPR_2024_paper.pdf) |
+| [IDGuard: Robust General Identity-centric POI Proactive Defense Against Face Editing Abuse](https://openaccess.thecvf.com/content/CVPR2024/html/Dai_IDGuard_Robust_General_Identity-centric_POI_Proactive_Defense_Against_Face_Editing_CVPR_2024_paper.html) | 身份保护、防止滥用、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Dai_IDGuard_Robust_General_Identity-centric_POI_Proactive_Defense_Against_Face_Editing_CVPR_2024_paper.pdf) |
+| [Towards Memorization-Free Diffusion Models](https://openaccess.thecvf.com/content/CVPR2024/html/Chen_Towards_Memorization-Free_Diffusion_Models_CVPR_2024_paper.html) | 训练数据记忆、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Chen_Towards_Memorization-Free_Diffusion_Models_CVPR_2024_paper.pdf) |
+
+</details>
 
 <a name="cvpr2024-w"></a>
 
-### 图像水印 · 6 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　6 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [WOUAF: Weight Modulation for User Attribution and Fingerprinting in Text-to-Image Diffusion Models](https://openaccess.thecvf.com/content/CVPR2024/html/Kim_WOUAF_Weight_Modulation_for_User_Attribution_and_Fingerprinting_in_Text-to-Image_CVPR_2024_paper.html) | 版权溯源、生成式水印、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Kim_WOUAF_Weight_Modulation_for_User_Attribution_and_Fingerprinting_in_Text-to-Image_CVPR_2024_paper.pdf) · [代码](https://github.com/kylemin/WOUAF) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Countering Personalized Text-to-Image Generation with Influence Watermarks](https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Countering_Personalized_Text-to-Image_Generation_with_Influence_Watermarks_CVPR_2024_paper.html) | 生成式水印、来源追踪 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Liu_Countering_Personalized_Text-to-Image_Generation_with_Influence_Watermarks_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [EditGuard: Versatile Image Watermarking for Tamper Localization and Copyright Protection](https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_EditGuard_Versatile_Image_Watermarking_for_Tamper_Localization_and_Copyright_Protection_CVPR_2024_paper.html) | 篡改定位、版权保护、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Zhang_EditGuard_Versatile_Image_Watermarking_for_Tamper_Localization_and_Copyright_Protection_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Gaussian Shading: Provable Performance-Lossless Image Watermarking for Diffusion Models](https://openaccess.thecvf.com/content/CVPR2024/html/Yang_Gaussian_Shading_Provable_Performance-Lossless_Image_Watermarking_for_Diffusion_Models_CVPR_2024_paper.html) | 生成式水印、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Yang_Gaussian_Shading_Provable_Performance-Lossless_Image_Watermarking_for_Diffusion_Models_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [ProMark: Proactive Diffusion Watermarking for Causal Attribution](https://openaccess.thecvf.com/content/CVPR2024/html/Asnani_ProMark_Proactive_Diffusion_Watermarking_for_Causal_Attribution_CVPR_2024_paper.html) | 版权溯源、生成式水印、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Asnani_ProMark_Proactive_Diffusion_Watermarking_for_Causal_Attribution_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
-| [Watermark-embedded Adversarial Examples for Copyright Protection against Diffusion Models](https://openaccess.thecvf.com/content/CVPR2024/html/Zhu_Watermark-embedded_Adversarial_Examples_for_Copyright_Protection_against_Diffusion_Models_CVPR_2024_paper.html) | 生成式水印、版权保护、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Zhu_Watermark-embedded_Adversarial_Examples_for_Copyright_Protection_against_Diffusion_Models_CVPR_2024_paper.pdf) · [出处](https://openaccess.thecvf.com/CVPR2024?day=all) |
+| [WOUAF: Weight Modulation for User Attribution and Fingerprinting in Text-to-Image Diffusion Models](https://openaccess.thecvf.com/content/CVPR2024/html/Kim_WOUAF_Weight_Modulation_for_User_Attribution_and_Fingerprinting_in_Text-to-Image_CVPR_2024_paper.html) | 版权溯源、生成式水印、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Kim_WOUAF_Weight_Modulation_for_User_Attribution_and_Fingerprinting_in_Text-to-Image_CVPR_2024_paper.pdf) · [代码](https://github.com/kylemin/WOUAF) |
+| [Countering Personalized Text-to-Image Generation with Influence Watermarks](https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Countering_Personalized_Text-to-Image_Generation_with_Influence_Watermarks_CVPR_2024_paper.html) | 生成式水印、来源追踪 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Liu_Countering_Personalized_Text-to-Image_Generation_with_Influence_Watermarks_CVPR_2024_paper.pdf) |
+| [EditGuard: Versatile Image Watermarking for Tamper Localization and Copyright Protection](https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_EditGuard_Versatile_Image_Watermarking_for_Tamper_Localization_and_Copyright_Protection_CVPR_2024_paper.html) | 篡改定位、版权保护、定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Zhang_EditGuard_Versatile_Image_Watermarking_for_Tamper_Localization_and_Copyright_Protection_CVPR_2024_paper.pdf) |
+| [Gaussian Shading: Provable Performance-Lossless Image Watermarking for Diffusion Models](https://openaccess.thecvf.com/content/CVPR2024/html/Yang_Gaussian_Shading_Provable_Performance-Lossless_Image_Watermarking_for_Diffusion_Models_CVPR_2024_paper.html) | 生成式水印、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Yang_Gaussian_Shading_Provable_Performance-Lossless_Image_Watermarking_for_Diffusion_Models_CVPR_2024_paper.pdf) |
+| [ProMark: Proactive Diffusion Watermarking for Causal Attribution](https://openaccess.thecvf.com/content/CVPR2024/html/Asnani_ProMark_Proactive_Diffusion_Watermarking_for_Causal_Attribution_CVPR_2024_paper.html) | 版权溯源、生成式水印、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Asnani_ProMark_Proactive_Diffusion_Watermarking_for_Causal_Attribution_CVPR_2024_paper.pdf) |
+| [Watermark-embedded Adversarial Examples for Copyright Protection against Diffusion Models](https://openaccess.thecvf.com/content/CVPR2024/html/Zhu_Watermark-embedded_Adversarial_Examples_for_Copyright_Protection_against_Diffusion_Models_CVPR_2024_paper.html) | 生成式水印、版权保护、扩散模型 | [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Zhu_Watermark-embedded_Adversarial_Examples_for_Copyright_Protection_against_Diffusion_Models_CVPR_2024_paper.pdf) |
 
----
+</details>
+
+</details>
 
 <a name="eccv2024"></a>
 
-## ECCV 2024
-
-[AI 生成检测 7 篇](#eccv2024-d)　·　[隐私保护 8 篇](#eccv2024-p)　·　[图像水印 8 篇](#eccv2024-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>ECCV 2024</strong>　·　23 篇</summary>
 
 <a name="eccv2024-d"></a>
 
-### AI 生成检测 · 7 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　7 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1346,9 +1606,12 @@
 | [Real Appearance Modeling for More General Deepfake Detection](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6913_ECCV_2024_paper.php) | 深度伪造 | [PDF](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/06913.pdf) |
 | [Zero-Shot Detection of AI-Generated Images](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/2665_ECCV_2024_paper.php) | 零样本、生成图像 | [PDF](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/02665.pdf) |
 
+</details>
+
 <a name="eccv2024-p"></a>
 
-### 隐私保护 · 8 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　8 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1361,9 +1624,12 @@
 | [Privacy-Preserving Adaptive Re-Identification without Image Transfer](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6850_ECCV_2024_paper.php) | 重识别、图像 | [PDF](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/06850.pdf) |
 | [Unveiling Privacy Risks in Stochastic Neural Networks Training: Effective Image Reconstruction from Gradients](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4439_ECCV_2024_paper.php) | 图像 | [PDF](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04439.pdf) |
 
+</details>
+
 <a name="eccv2024-w"></a>
 
-### 图像水印 · 8 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　8 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1376,17 +1642,19 @@
 | [Rethinking Tree-Ring Watermarking for Enhanced Multi-Key Identification](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4104_ECCV_2024_paper.php) | 数字水印 | [PDF](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04104.pdf) |
 | [Robust-Wide: Robust Watermarking against Instruction-driven Image Editing](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3220_ECCV_2024_paper.php) | 鲁棒性、图像 | [PDF](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/03220.pdf) |
 
----
+</details>
+
+</details>
 
 <a name="neurips2024"></a>
 
-## NeurIPS 2024
-
-[AI 生成检测 4 篇](#neurips2024-d)　·　[隐私保护 3 篇](#neurips2024-p)　·　[图像水印 4 篇](#neurips2024-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>NeurIPS 2024</strong>　·　11 篇</summary>
 
 <a name="neurips2024-d"></a>
 
-### AI 生成检测 · 4 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　4 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1395,9 +1663,12 @@
 | [Semi-Truths: A Large-Scale Dataset of AI-Augmented Images for Evaluating Robustness of AI-Generated Image detectors](https://proceedings.neurips.cc/paper_files/paper/2024/hash/d5cdf7e56422f2a229c497dd89c3b995-Abstract-Datasets_and_Benchmarks_Track.html) | 数据集与基准赛道、基准评测、鲁棒性 | [代码](https://github.com/J-Kruk/SemiTruths) |
 | [DF40: Toward Next-Generation Deepfake Detection](https://proceedings.neurips.cc/paper_files/paper/2024/hash/34239f60eca7ce9bee5280aaf81362d8-Abstract-Datasets_and_Benchmarks_Track.html) | 数据集与基准赛道、深度伪造 | [代码](https://github.com/YZY-stack/DF40) |
 
+</details>
+
 <a name="neurips2024-p"></a>
 
-### 隐私保护 · 3 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　3 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1405,9 +1676,12 @@
 | [Membership Inference on Text-to-Image Diffusion Models via Conditional Likelihood Discrepancy](https://proceedings.neurips.cc/paper_files/paper/2024/hash/874411a224a1934b80d499068384808b-Abstract-Conference.html) | 成员推断、隐私风险、扩散模型 | — |
 | [Private Attribute Inference from Images with Vision-Language Models](https://proceedings.neurips.cc/paper_files/paper/2024/hash/bb97e9a7c811904c9b01f51fde66edcf-Abstract-Conference.html) | 隐私风险、多模态、图像隐私 | — |
 
+</details>
+
 <a name="neurips2024-w"></a>
 
-### 图像水印 · 4 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　4 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1416,25 +1690,30 @@
 | [ROBIN: Robust and Invisible Watermarks for Diffusion Models with Adversarial Optimization](https://proceedings.neurips.cc/paper_files/paper/2024/hash/073c8584ef86bee26fe9d639ec648e28-Abstract.html) | 生成式水印、鲁棒性、不可见水印 | — |
 | [RAW: A Robust and Agile Plug-and-Play Watermark Framework for AI-Generated Images with Provable Guarantees](https://proceedings.neurips.cc/paper_files/paper/2024/hash/ee62ab636066cf45a27246acca9545b7-Abstract-Conference.html) | 鲁棒性 | — |
 
----
+</details>
+
+</details>
 
 <a name="icml2024"></a>
 
-## ICML 2024
-
-[AI 生成检测 1 篇](#icml2024-d)　·　[隐私保护 5 篇](#icml2024-p)　·　[图像水印 2 篇](#icml2024-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>ICML 2024</strong>　·　8 篇</summary>
 
 <a name="icml2024-d"></a>
 
-### AI 生成检测 · 1 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [How to Trace Latent Generative Model Generated Images without Artificial Watermark?](https://proceedings.mlr.press/v235/wang24bj.html) | 生成溯源、图像检测 | — |
 
+</details>
+
 <a name="icml2024-p"></a>
 
-### 隐私保护 · 5 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　5 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1444,34 +1723,42 @@
 | [PerceptAnon: Exploring the Human Perception of Image Anonymization Beyond Pseudonymization for GDPR](https://proceedings.mlr.press/v235/patwari24a.html) | 匿名化、图像隐私 | — |
 | [Differentially Private Representation Learning via Image Captioning](https://proceedings.mlr.press/v235/sander24b.html) | 差分隐私、图像隐私 | — |
 
+</details>
+
 <a name="icml2024-w"></a>
 
-### 图像水印 · 2 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　2 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [WAVES: Benchmarking the Robustness of Image Watermarks](https://proceedings.mlr.press/v235/an24a.html) | 鲁棒性、基准评测 | — |
 | [AquaLoRA: Toward White-box Protection for Customized Stable Diffusion Models via Watermark LoRA](https://proceedings.mlr.press/v235/feng24k.html) | 生成式水印 | — |
 
----
+</details>
+
+</details>
 
 <a name="iclr2024"></a>
 
-## ICLR 2024
-
-[AI 生成检测 1 篇](#iclr2024-d)　·　[隐私保护 3 篇](#iclr2024-p)　·　[图像水印 1 篇](#iclr2024-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>ICLR 2024</strong>　·　5 篇</summary>
 
 <a name="iclr2024-d"></a>
 
-### AI 生成检测 · 1 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Robustness of AI-Image Detectors: Fundamental Limits and Practical Attacks](https://proceedings.iclr.cc/paper_files/paper/2024/hash/744e09d3213ee53de88f04164a9b06ab-Abstract-Conference.html) | 鲁棒性、图像检测 | — |
 
+</details>
+
 <a name="iclr2024-p"></a>
 
-### 隐私保护 · 3 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　3 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1479,25 +1766,30 @@
 | [Differentially Private Synthetic Data via Foundation Model APIs 1: Images](https://proceedings.iclr.cc/paper_files/paper/2024/hash/96ddb8106a3f47a4b2ed755b3edd865a-Abstract-Conference.html) | 差分隐私、图像隐私 | [代码](https://github.com/microsoft/DPSDA) |
 | [Toward effective protection against diffusion-based mimicry through score distillation](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6dcf277ea32ce3288914faf369fe6de0-Abstract-Conference.html) | 防未授权使用、扩散模型 | — |
 
+</details>
+
 <a name="iclr2024-w"></a>
 
-### 图像水印 · 1 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Leveraging Optimization for Adaptive Attacks on Image Watermarks](https://proceedings.iclr.cc/paper_files/paper/2024/hash/33ae99f57181554090fb6a9071a512a9-Abstract-Conference.html) | 水印安全 | — |
 
----
+</details>
+
+</details>
 
 <a name="aaai2024"></a>
 
-## AAAI 2024
-
-[AI 生成检测 3 篇](#aaai2024-d)　·　[隐私保护 2 篇](#aaai2024-p)　·　[图像水印 2 篇](#aaai2024-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>AAAI 2024</strong>　·　7 篇</summary>
 
 <a name="aaai2024-d"></a>
 
-### AI 生成检测 · 3 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　3 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1505,118 +1797,171 @@
 | [Frequency-Aware Deepfake Detection: Improving Generalizability through Frequency Space Domain Learning](https://ojs.aaai.org/index.php/AAAI/article/view/28310) | 深度伪造 | [PDF](https://ojs.aaai.org/index.php/AAAI/article/view/28310/28609) · [代码](https://github.com/chuangchuangtan/FreqNet-DeepfakeDetection) |
 | [TraceEvader: Making DeepFakes More Untraceable via Evading the Forgery Model Attribution](https://ojs.aaai.org/index.php/AAAI/article/view/29973) | 深度伪造、模型溯源 | [PDF](https://ojs.aaai.org/index.php/AAAI/article/view/29973/31705) |
 
+</details>
+
 <a name="aaai2024-p"></a>
 
-### 隐私保护 · 2 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　2 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Blind-Touch: Homomorphic Encryption-Based Distributed Neural Network Inference for Privacy-Preserving Fingerprint Authentication](https://ojs.aaai.org/index.php/AAAI/article/view/30200) | 视觉隐私 | [PDF](https://ojs.aaai.org/index.php/AAAI/article/view/30200/32131) |
 | [Disguise without Disruption: Utility-Preserving Face De-identification](https://ojs.aaai.org/index.php/AAAI/article/view/27851) | 人脸、匿名化 | [PDF](https://ojs.aaai.org/index.php/AAAI/article/view/27851/27728) |
 
+</details>
+
 <a name="aaai2024-w"></a>
 
-### 图像水印 · 2 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　2 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [MuST: Robust Image Watermarking for Multi-Source Tracing](https://ojs.aaai.org/index.php/AAAI/article/view/28344) | 模型溯源、鲁棒性 | [PDF](https://ojs.aaai.org/index.php/AAAI/article/view/28344/28675) · [代码](https://github.com/MrCrims/MuST) |
 | [Removing Interference and Recovering Content Imaginatively for Visible Watermark Removal](https://ojs.aaai.org/index.php/AAAI/article/view/28080) | 水印移除 | [PDF](https://ojs.aaai.org/index.php/AAAI/article/view/28080/28166) |
 
----
+</details>
+
+</details>
 
 <a name="ijcai2024"></a>
 
-## IJCAI 2024
-
-[AI 生成检测 2 篇](#ijcai2024-d)　·　[隐私保护 1 篇](#ijcai2024-p)　·　[图像水印 1 篇](#ijcai2024-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>IJCAI 2024</strong>　·　4 篇</summary>
 
 <a name="ijcai2024-d"></a>
 
-### AI 生成检测 · 2 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　2 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Are Watermarks Bugs for Deepfake Detectors? Rethinking Proactive Forensics](https://www.ijcai.org/proceedings/2024/673) | 深度伪造 | [PDF](https://www.ijcai.org/proceedings/2024/0673.pdf) |
 | [Delocate: Detection and Localization for Deepfake Videos with Randomly-Located Tampered Traces](https://www.ijcai.org/proceedings/2024/648) | 深度伪造、视频 | [PDF](https://www.ijcai.org/proceedings/2024/0648.pdf) |
 
+</details>
+
 <a name="ijcai2024-p"></a>
 
-### 隐私保护 · 1 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [HyDiscGAN: A Hybrid Distributed cGAN for Audio-Visual Privacy Preservation in Multimodal Sentiment Analysis](https://www.ijcai.org/proceedings/2024/724) | 生成对抗网络、多模态 | [PDF](https://www.ijcai.org/proceedings/2024/0724.pdf) |
 
+</details>
+
 <a name="ijcai2024-w"></a>
 
-### 图像水印 · 1 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Pluggable Watermarking of Deepfake Models for Deepfake Detection](https://www.ijcai.org/proceedings/2024/37) | 深度伪造 | [PDF](https://www.ijcai.org/proceedings/2024/0037.pdf) · [代码](https://github.com/GuaiZao/Pluggable-Watermarking) |
 
----
+</details>
+
+</details>
 
 <a name="usenixsecurity2024"></a>
 
-## USENIX Security 2024
-
-[AI 生成检测 1 篇](#usenixsecurity2024-d)　·　[隐私保护 2 篇](#usenixsecurity2024-p)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>USENIX Security 2024</strong>　·　3 篇</summary>
 
 <a name="usenixsecurity2024-d"></a>
 
-### AI 生成检测 · 1 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Double Face: Leveraging User Intelligence to Characterize and Recognize AI-synthesized Faces](https://www.usenix.org/conference/usenixsecurity24/presentation/joslin) | 合成人脸 | — |
 
+</details>
+
 <a name="usenixsecurity2024-p"></a>
 
-### 隐私保护 · 2 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　2 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [FaceObfuscator: Defending Deep Learning-based Privacy Attacks with Gradient Descent-resistant Features in Face Recognition](https://www.usenix.org/conference/usenixsecurity24/presentation/jin-shuaifan) | 人脸隐私 | — |
 | [Rethinking the Invisible Protection against Unauthorized Image Usage in Stable Diffusion](https://www.usenix.org/conference/usenixsecurity24/presentation/an) | 图像保护、扩散模型 | — |
 
----
+</details>
+
+<a name="usenixsecurity2024-w"></a>
+
+<details>
+<summary>　<strong>视觉水印</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
+
+</details>
 
 <a name="ieeesp2024"></a>
 
-## IEEE S&P 2024
-
-[AI 生成检测 2 篇](#ieeesp2024-d)　·　[隐私保护 1 篇](#ieeesp2024-p)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>IEEE S&amp;P 2024</strong>　·　3 篇</summary>
 
 <a name="ieeesp2024-d"></a>
 
-### AI 生成检测 · 2 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　2 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [AVA: Inconspicuous Attribute Variation-based Adversarial Attack bypassing DeepFake Detection](https://doi.org/10.1109/SP54263.2024.00155) | 深度伪造、鲁棒性 | [出处](https://www.ieee-security.org/TC/SP2024/accepted-papers.html) |
-| [An Analysis of Recent Advances in Deepfake Image Detection in an Evolving Threat Landscape](https://doi.org/10.1109/SP54263.2024.00194) | 深度伪造 | [出处](https://www.ieee-security.org/TC/SP2024/accepted-papers.html) |
+| [AVA: Inconspicuous Attribute Variation-based Adversarial Attack bypassing DeepFake Detection](https://doi.org/10.1109/SP54263.2024.00155) | 深度伪造、鲁棒性 | — |
+| [An Analysis of Recent Advances in Deepfake Image Detection in an Evolving Threat Landscape](https://doi.org/10.1109/SP54263.2024.00194) | 深度伪造 | — |
+
+</details>
 
 <a name="ieeesp2024-p"></a>
 
-### 隐私保护 · 1 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [Scores Tell Everything about Bob: Non-adaptive Face Reconstruction on Face Recognition Systems](https://doi.org/10.1109/SP54263.2024.00161) | 人脸隐私 | [出处](https://www.ieee-security.org/TC/SP2024/accepted-papers.html) |
+| [Scores Tell Everything about Bob: Non-adaptive Face Reconstruction on Face Recognition Systems](https://doi.org/10.1109/SP54263.2024.00161) | 人脸隐私 | — |
 
----
+</details>
+
+<a name="ieeesp2024-w"></a>
+
+<details>
+<summary>　<strong>视觉水印</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
+
+</details>
 
 <a name="ndss2024"></a>
 
-## NDSS 2024
+<details>
+<summary><strong>NDSS 2024</strong>　·　3 篇</summary>
 
-[隐私保护 3 篇](#ndss2024-p)　·　[回到会议目录](#venues)
+<a name="ndss2024-d"></a>
+
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
 
 <a name="ndss2024-p"></a>
 
-### 隐私保护 · 3 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　3 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1624,17 +1969,33 @@
 | [CamPro: Camera-based Anti-Facial Recognition](https://www.ndss-symposium.org/ndss-paper/campro-camera-based-anti-facial-recognition/) | 人脸隐私 | — |
 | [You Can Use But Cannot Recognize: Preserving Visual Privacy in Deep Neural Networks](https://www.ndss-symposium.org/ndss-paper/you-can-use-but-cannot-recognize-preserving-visual-privacy-in-deep-neural-networks/) | 视觉隐私 | — |
 
----
+</details>
+
+<a name="ndss2024-w"></a>
+
+<details>
+<summary>　<strong>视觉水印</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
+
+</details>
+
+[回到会议目录](#venues)
+
+
+## 2023
 
 <a name="cvpr2023"></a>
 
-## CVPR 2023
-
-[AI 生成检测 10 篇](#cvpr2023-d)　·　[隐私保护 10 篇](#cvpr2023-p)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>CVPR 2023</strong>　·　20 篇</summary>
 
 <a name="cvpr2023-d"></a>
 
-### AI 生成检测 · 10 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　10 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1649,9 +2010,12 @@
 | [Implicit Identity Driven Deepfake Face Swapping Detection](https://openaccess.thecvf.com/content/CVPR2023/html/Huang_Implicit_Identity_Driven_Deepfake_Face_Swapping_Detection_CVPR_2023_paper.html) | 深度伪造、人脸 | [PDF](https://openaccess.thecvf.com/content/CVPR2023/papers/Huang_Implicit_Identity_Driven_Deepfake_Face_Swapping_Detection_CVPR_2023_paper.pdf) |
 | [Towards Universal Fake Image Detectors That Generalize Across Generative Models](https://openaccess.thecvf.com/content/CVPR2023/html/Ojha_Towards_Universal_Fake_Image_Detectors_That_Generalize_Across_Generative_Models_CVPR_2023_paper.html) | 图像 | [PDF](https://openaccess.thecvf.com/content/CVPR2023/papers/Ojha_Towards_Universal_Fake_Image_Detectors_That_Generalize_Across_Generative_Models_CVPR_2023_paper.pdf) |
 
+</details>
+
 <a name="cvpr2023-p"></a>
 
-### 隐私保护 · 10 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　10 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1666,86 +2030,108 @@
 | [Private Image Generation With Dual-Purpose Auxiliary Classifier](https://openaccess.thecvf.com/content/CVPR2023/html/Chen_Private_Image_Generation_With_Dual-Purpose_Auxiliary_Classifier_CVPR_2023_paper.html) | 图像 | [PDF](https://openaccess.thecvf.com/content/CVPR2023/papers/Chen_Private_Image_Generation_With_Dual-Purpose_Auxiliary_Classifier_CVPR_2023_paper.pdf) |
 | [SegLoc: Learning Segmentation-Based Representations for Privacy-Preserving Visual Localization](https://openaccess.thecvf.com/content/CVPR2023/html/Pietrantoni_SegLoc_Learning_Segmentation-Based_Representations_for_Privacy-Preserving_Visual_Localization_CVPR_2023_paper.html) | 定位 | [PDF](https://openaccess.thecvf.com/content/CVPR2023/papers/Pietrantoni_SegLoc_Learning_Segmentation-Based_Representations_for_Privacy-Preserving_Visual_Localization_CVPR_2023_paper.pdf) |
 
----
+</details>
+
+<a name="cvpr2023-w"></a>
+
+<details>
+<summary>　<strong>视觉水印</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
+
+</details>
 
 <a name="iccv2023"></a>
 
-## ICCV 2023
-
-[AI 生成检测 12 篇](#iccv2023-d)　·　[隐私保护 17 篇](#iccv2023-p)　·　[图像水印 2 篇](#iccv2023-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>ICCV 2023</strong>　·　31 篇</summary>
 
 <a name="iccv2023-d"></a>
 
-### AI 生成检测 · 12 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　12 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [DIRE for Diffusion-Generated Image Detection](https://openaccess.thecvf.com/content/ICCV2023/html/Wang_DIRE_for_Diffusion-Generated_Image_Detection_ICCV_2023_paper.html) | 生成图像检测、扩散模型 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Wang_DIRE_for_Diffusion-Generated_Image_Detection_ICCV_2023_paper.pdf) · [代码](https://github.com/ZhendongWang6/DIRE) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [Pre-Training-Free Image Manipulation Localization through Non-Mutually Exclusive Contrastive Learning](https://openaccess.thecvf.com/content/ICCV2023/html/Zhou_Pre-Training-Free_Image_Manipulation_Localization_through_Non-Mutually_Exclusive_Contrastive_Learning_ICCV_2023_paper.html) | 篡改检测、免训练、定位 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Zhou_Pre-Training-Free_Image_Manipulation_Localization_through_Non-Mutually_Exclusive_Contrastive_Learning_ICCV_2023_paper.pdf) · [代码](https://github.com/Knightzjz/NCL-IML) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [TALL: Thumbnail Layout for Deepfake Video Detection](https://openaccess.thecvf.com/content/ICCV2023/html/Xu_TALL_Thumbnail_Layout_for_Deepfake_Video_Detection_ICCV_2023_paper.html) | 视频检测、深度伪造 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Xu_TALL_Thumbnail_Layout_for_Deepfake_Video_Detection_ICCV_2023_paper.pdf) · [代码](https://github.com/rainy-xu/TALL4Deepfake) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [Contrastive Pseudo Learning for Open-World DeepFake Attribution](https://openaccess.thecvf.com/content/ICCV2023/html/Sun_Contrastive_Pseudo_Learning_for_Open-World_DeepFake_Attribution_ICCV_2023_paper.html) | 深度伪造、生成溯源 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Sun_Contrastive_Pseudo_Learning_for_Open-World_DeepFake_Attribution_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [Controllable Guide-Space for Generalizable Face Forgery Detection](https://openaccess.thecvf.com/content/ICCV2023/html/Guo_Controllable_Guide-Space_for_Generalizable_Face_Forgery_Detection_ICCV_2023_paper.html) | 深度伪造、篡改检测、泛化能力 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Guo_Controllable_Guide-Space_for_Generalizable_Face_Forgery_Detection_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [Quality-Agnostic Deepfake Detection with Intra-model Collaborative Learning](https://openaccess.thecvf.com/content/ICCV2023/html/Le_Quality-Agnostic_Deepfake_Detection_with_Intra-model_Collaborative_Learning_ICCV_2023_paper.html) | 深度伪造 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Le_Quality-Agnostic_Deepfake_Detection_with_Intra-model_Collaborative_Learning_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [SAFL-Net: Semantic-Agnostic Feature Learning Network with Auxiliary Plugins for Image Manipulation Detection](https://openaccess.thecvf.com/content/ICCV2023/html/Sun_SAFL-Net_Semantic-Agnostic_Feature_Learning_Network_with_Auxiliary_Plugins_for_Image_ICCV_2023_paper.html) | 篡改检测、语义分析 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Sun_SAFL-Net_Semantic-Agnostic_Feature_Learning_Network_with_Auxiliary_Plugins_for_Image_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [SeeABLE: Soft Discrepancies and Bounded Contrastive Learning for Exposing Deepfakes](https://openaccess.thecvf.com/content/ICCV2023/html/Larue_SeeABLE_Soft_Discrepancies_and_Bounded_Contrastive_Learning_for_Exposing_Deepfakes_ICCV_2023_paper.html) | 深度伪造 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Larue_SeeABLE_Soft_Discrepancies_and_Bounded_Contrastive_Learning_for_Exposing_Deepfakes_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [Towards Generic Image Manipulation Detection with Weakly-Supervised Self-Consistency Learning](https://openaccess.thecvf.com/content/ICCV2023/html/Zhai_Towards_Generic_Image_Manipulation_Detection_with_Weakly-Supervised_Self-Consistency_Learning_ICCV_2023_paper.html) | 篡改检测 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Zhai_Towards_Generic_Image_Manipulation_Detection_with_Weakly-Supervised_Self-Consistency_Learning_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [Towards Understanding the Generalization of Deepfake Detectors from a Game-Theoretical View](https://openaccess.thecvf.com/content/ICCV2023/html/Yao_Towards_Understanding_the_Generalization_of_Deepfake_Detectors_from_a_Game-Theoretical_ICCV_2023_paper.html) | 深度伪造、泛化能力 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Yao_Towards_Understanding_the_Generalization_of_Deepfake_Detectors_from_a_Game-Theoretical_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [UCF: Uncovering Common Features for Generalizable Deepfake Detection](https://openaccess.thecvf.com/content/ICCV2023/html/Yan_UCF_Uncovering_Common_Features_for_Generalizable_Deepfake_Detection_ICCV_2023_paper.html) | 深度伪造、泛化能力 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Yan_UCF_Uncovering_Common_Features_for_Generalizable_Deepfake_Detection_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [Uncertainty-guided Learning for Improving Image Manipulation Detection](https://openaccess.thecvf.com/content/ICCV2023/html/Ji_Uncertainty-guided_Learning_for_Improving_Image_Manipulation_Detection_ICCV_2023_paper.html) | 篡改检测 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Ji_Uncertainty-guided_Learning_for_Improving_Image_Manipulation_Detection_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
+| [DIRE for Diffusion-Generated Image Detection](https://openaccess.thecvf.com/content/ICCV2023/html/Wang_DIRE_for_Diffusion-Generated_Image_Detection_ICCV_2023_paper.html) | 生成图像检测、扩散模型 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Wang_DIRE_for_Diffusion-Generated_Image_Detection_ICCV_2023_paper.pdf) · [代码](https://github.com/ZhendongWang6/DIRE) |
+| [Pre-Training-Free Image Manipulation Localization through Non-Mutually Exclusive Contrastive Learning](https://openaccess.thecvf.com/content/ICCV2023/html/Zhou_Pre-Training-Free_Image_Manipulation_Localization_through_Non-Mutually_Exclusive_Contrastive_Learning_ICCV_2023_paper.html) | 篡改检测、免训练、定位 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Zhou_Pre-Training-Free_Image_Manipulation_Localization_through_Non-Mutually_Exclusive_Contrastive_Learning_ICCV_2023_paper.pdf) · [代码](https://github.com/Knightzjz/NCL-IML) |
+| [TALL: Thumbnail Layout for Deepfake Video Detection](https://openaccess.thecvf.com/content/ICCV2023/html/Xu_TALL_Thumbnail_Layout_for_Deepfake_Video_Detection_ICCV_2023_paper.html) | 视频检测、深度伪造 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Xu_TALL_Thumbnail_Layout_for_Deepfake_Video_Detection_ICCV_2023_paper.pdf) · [代码](https://github.com/rainy-xu/TALL4Deepfake) |
+| [Contrastive Pseudo Learning for Open-World DeepFake Attribution](https://openaccess.thecvf.com/content/ICCV2023/html/Sun_Contrastive_Pseudo_Learning_for_Open-World_DeepFake_Attribution_ICCV_2023_paper.html) | 深度伪造、生成溯源 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Sun_Contrastive_Pseudo_Learning_for_Open-World_DeepFake_Attribution_ICCV_2023_paper.pdf) |
+| [Controllable Guide-Space for Generalizable Face Forgery Detection](https://openaccess.thecvf.com/content/ICCV2023/html/Guo_Controllable_Guide-Space_for_Generalizable_Face_Forgery_Detection_ICCV_2023_paper.html) | 深度伪造、篡改检测、泛化能力 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Guo_Controllable_Guide-Space_for_Generalizable_Face_Forgery_Detection_ICCV_2023_paper.pdf) |
+| [Quality-Agnostic Deepfake Detection with Intra-model Collaborative Learning](https://openaccess.thecvf.com/content/ICCV2023/html/Le_Quality-Agnostic_Deepfake_Detection_with_Intra-model_Collaborative_Learning_ICCV_2023_paper.html) | 深度伪造 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Le_Quality-Agnostic_Deepfake_Detection_with_Intra-model_Collaborative_Learning_ICCV_2023_paper.pdf) |
+| [SAFL-Net: Semantic-Agnostic Feature Learning Network with Auxiliary Plugins for Image Manipulation Detection](https://openaccess.thecvf.com/content/ICCV2023/html/Sun_SAFL-Net_Semantic-Agnostic_Feature_Learning_Network_with_Auxiliary_Plugins_for_Image_ICCV_2023_paper.html) | 篡改检测、语义分析 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Sun_SAFL-Net_Semantic-Agnostic_Feature_Learning_Network_with_Auxiliary_Plugins_for_Image_ICCV_2023_paper.pdf) |
+| [SeeABLE: Soft Discrepancies and Bounded Contrastive Learning for Exposing Deepfakes](https://openaccess.thecvf.com/content/ICCV2023/html/Larue_SeeABLE_Soft_Discrepancies_and_Bounded_Contrastive_Learning_for_Exposing_Deepfakes_ICCV_2023_paper.html) | 深度伪造 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Larue_SeeABLE_Soft_Discrepancies_and_Bounded_Contrastive_Learning_for_Exposing_Deepfakes_ICCV_2023_paper.pdf) |
+| [Towards Generic Image Manipulation Detection with Weakly-Supervised Self-Consistency Learning](https://openaccess.thecvf.com/content/ICCV2023/html/Zhai_Towards_Generic_Image_Manipulation_Detection_with_Weakly-Supervised_Self-Consistency_Learning_ICCV_2023_paper.html) | 篡改检测 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Zhai_Towards_Generic_Image_Manipulation_Detection_with_Weakly-Supervised_Self-Consistency_Learning_ICCV_2023_paper.pdf) |
+| [Towards Understanding the Generalization of Deepfake Detectors from a Game-Theoretical View](https://openaccess.thecvf.com/content/ICCV2023/html/Yao_Towards_Understanding_the_Generalization_of_Deepfake_Detectors_from_a_Game-Theoretical_ICCV_2023_paper.html) | 深度伪造、泛化能力 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Yao_Towards_Understanding_the_Generalization_of_Deepfake_Detectors_from_a_Game-Theoretical_ICCV_2023_paper.pdf) |
+| [UCF: Uncovering Common Features for Generalizable Deepfake Detection](https://openaccess.thecvf.com/content/ICCV2023/html/Yan_UCF_Uncovering_Common_Features_for_Generalizable_Deepfake_Detection_ICCV_2023_paper.html) | 深度伪造、泛化能力 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Yan_UCF_Uncovering_Common_Features_for_Generalizable_Deepfake_Detection_ICCV_2023_paper.pdf) |
+| [Uncertainty-guided Learning for Improving Image Manipulation Detection](https://openaccess.thecvf.com/content/ICCV2023/html/Ji_Uncertainty-guided_Learning_for_Improving_Image_Manipulation_Detection_ICCV_2023_paper.html) | 篡改检测 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Ji_Uncertainty-guided_Learning_for_Improving_Image_Manipulation_Detection_ICCV_2023_paper.pdf) |
+
+</details>
 
 <a name="iccv2023-p"></a>
 
-### 隐私保护 · 17 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　17 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [Anti-DreamBooth: Protecting Users from Personalized Text-to-image Synthesis](https://openaccess.thecvf.com/content/ICCV2023/html/Van_Le_Anti-DreamBooth_Protecting_Users_from_Personalized_Text-to-image_Synthesis_ICCV_2023_paper.html) | 防止滥用、扩散模型 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Van_Le_Anti-DreamBooth_Protecting_Users_from_Personalized_Text-to-image_Synthesis_ICCV_2023_paper.pdf) · [代码](https://github.com/VinAIResearch/Anti-DreamBooth) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [AutoReP: Automatic ReLU Replacement for Fast Private Network Inference](https://openaccess.thecvf.com/content/ICCV2023/html/Peng_AutoReP_Automatic_ReLU_Replacement_for_Fast_Private_Network_Inference_ICCV_2023_paper.html) | 隐私推理 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Peng_AutoReP_Automatic_ReLU_Replacement_for_Fast_Private_Network_Inference_ICCV_2023_paper.pdf) · [代码](https://github.com/HarveyP123/AutoReP) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [Exploring the Benefits of Visual Prompting in Differential Privacy](https://openaccess.thecvf.com/content/ICCV2023/html/Li_Exploring_the_Benefits_of_Visual_Prompting_in_Differential_Privacy_ICCV_2023_paper.html) | 差分隐私、提示学习 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Li_Exploring_the_Benefits_of_Visual_Prompting_in_Differential_Privacy_ICCV_2023_paper.pdf) · [代码](https://github.com/EzzzLi/Prompt-PATE) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [Hiding Visual Information via Obfuscating Adversarial Perturbations](https://openaccess.thecvf.com/content/ICCV2023/html/Su_Hiding_Visual_Information_via_Obfuscating_Adversarial_Perturbations_ICCV_2023_paper.html) | 匿名化 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Su_Hiding_Visual_Information_via_Obfuscating_Adversarial_Perturbations_ICCV_2023_paper.pdf) · [代码](https://github.com/suzhigangssz/AVIH) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [Person Re-Identification without Identification via Event anonymization](https://openaccess.thecvf.com/content/ICCV2023/html/Ahmad_Person_Re-Identification_without_Identification_via_Event_anonymization_ICCV_2023_paper.html) | 匿名化、身份保护 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Ahmad_Person_Re-Identification_without_Identification_via_Event_anonymization_ICCV_2023_paper.pdf) · [代码](https://github.com/IIT-PAVIS/ReId_without_Id) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [Practical Membership Inference Attacks Against Large-Scale Multi-Modal Models: A Pilot Study](https://openaccess.thecvf.com/content/ICCV2023/html/Ko_Practical_Membership_Inference_Attacks_Against_Large-Scale_Multi-Modal_Models_A_Pilot_ICCV_2023_paper.html) | 成员推断、多模态 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Ko_Practical_Membership_Inference_Attacks_Against_Large-Scale_Multi-Modal_Models_A_Pilot_ICCV_2023_paper.pdf) · [代码](https://github.com/ruoxi-jia-group/CLIP-MIA) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [Privacy-Preserving Face Recognition Using Random Frequency Components](https://openaccess.thecvf.com/content/ICCV2023/html/Mi_Privacy-Preserving_Face_Recognition_Using_Random_Frequency_Components_ICCV_2023_paper.html) | 身份保护、频域分析、人脸 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Mi_Privacy-Preserving_Face_Recognition_Using_Random_Frequency_Components_ICCV_2023_paper.pdf) · [代码](https://github.com/Tencent/TFace) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [Adaptive Image Anonymization in the Context of Image Classification with Neural Networks](https://openaccess.thecvf.com/content/ICCV2023/html/Shvai_Adaptive_Image_Anonymization_in_the_Context_of_Image_Classification_with_ICCV_2023_paper.html) | 匿名化 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Shvai_Adaptive_Image_Anonymization_in_the_Context_of_Image_Classification_with_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [Divide and Conquer: a Two-Step Method for High Quality Face De-identification with Model Explainability](https://openaccess.thecvf.com/content/ICCV2023/html/Wen_Divide_and_Conquer_a_Two-Step_Method_for_High_Quality_Face_ICCV_2023_paper.html) | 匿名化、身份保护、可解释性 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Wen_Divide_and_Conquer_a_Two-Step_Method_for_High_Quality_Face_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [Enhancing Privacy Preservation in Federated Learning via Learning Rate Perturbation](https://openaccess.thecvf.com/content/ICCV2023/html/Wan_Enhancing_Privacy_Preservation_in_Federated_Learning_via_Learning_Rate_Perturbation_ICCV_2023_paper.html) | 联邦学习 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Wan_Enhancing_Privacy_Preservation_in_Federated_Learning_via_Learning_Rate_Perturbation_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [LDP-Feat: Image Features with Local Differential Privacy](https://openaccess.thecvf.com/content/ICCV2023/html/Pittaluga_LDP-Feat_Image_Features_with_Local_Differential_Privacy_ICCV_2023_paper.html) | 差分隐私 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Pittaluga_LDP-Feat_Image_Features_with_Local_Differential_Privacy_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [PIRNet: Privacy-Preserving Image Restoration Network via Wavelet Lifting](https://openaccess.thecvf.com/content/ICCV2023/html/Deng_PIRNet_Privacy-Preserving_Image_Restoration_Network_via_Wavelet_Lifting_ICCV_2023_paper.html) | 视觉隐私 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Deng_PIRNet_Privacy-Preserving_Image_Restoration_Network_via_Wavelet_Lifting_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [Privacy Preserving Localization via Coordinate Permutations](https://openaccess.thecvf.com/content/ICCV2023/html/Pan_Privacy_Preserving_Localization_via_Coordinate_Permutations_ICCV_2023_paper.html) | 位置隐私、定位 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Pan_Privacy_Preserving_Localization_via_Coordinate_Permutations_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [SAL-ViT: Towards Latency Efficient Private Inference on ViT using Selective Attention Search with a Learnable Softmax Approximation](https://openaccess.thecvf.com/content/ICCV2023/html/Zhang_SAL-ViT_Towards_Latency_Efficient_Private_Inference_on_ViT_using_Selective_ICCV_2023_paper.html) | 隐私推理 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Zhang_SAL-ViT_Towards_Latency_Efficient_Private_Inference_on_ViT_using_Selective_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [STPrivacy: Spatio-Temporal Privacy-Preserving Action Recognition](https://openaccess.thecvf.com/content/ICCV2023/html/Li_STPrivacy_Spatio-Temporal_Privacy-Preserving_Action_Recognition_ICCV_2023_paper.html) | 视频隐私、动作识别 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Li_STPrivacy_Spatio-Temporal_Privacy-Preserving_Action_Recognition_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [TeD-SPAD: Temporal Distinctiveness for Self-Supervised Privacy-Preservation for Video Anomaly Detection](https://openaccess.thecvf.com/content/ICCV2023/html/Fioresi_TeD-SPAD_Temporal_Distinctiveness_for_Self-Supervised_Privacy-Preservation_for_Video_Anomaly_Detection_ICCV_2023_paper.html) | 视频隐私 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Fioresi_TeD-SPAD_Temporal_Distinctiveness_for_Self-Supervised_Privacy-Preservation_for_Video_Anomaly_Detection_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [Template Inversion Attack against Face Recognition Systems using 3D Face Reconstruction](https://openaccess.thecvf.com/content/ICCV2023/html/Shahreza_Template_Inversion_Attack_against_Face_Recognition_Systems_using_3D_Face_ICCV_2023_paper.html) | 反演攻击、身份保护、图像重建 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Shahreza_Template_Inversion_Attack_against_Face_Recognition_Systems_using_3D_Face_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
+| [Anti-DreamBooth: Protecting Users from Personalized Text-to-image Synthesis](https://openaccess.thecvf.com/content/ICCV2023/html/Van_Le_Anti-DreamBooth_Protecting_Users_from_Personalized_Text-to-image_Synthesis_ICCV_2023_paper.html) | 防止滥用、扩散模型 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Van_Le_Anti-DreamBooth_Protecting_Users_from_Personalized_Text-to-image_Synthesis_ICCV_2023_paper.pdf) · [代码](https://github.com/VinAIResearch/Anti-DreamBooth) |
+| [AutoReP: Automatic ReLU Replacement for Fast Private Network Inference](https://openaccess.thecvf.com/content/ICCV2023/html/Peng_AutoReP_Automatic_ReLU_Replacement_for_Fast_Private_Network_Inference_ICCV_2023_paper.html) | 隐私推理 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Peng_AutoReP_Automatic_ReLU_Replacement_for_Fast_Private_Network_Inference_ICCV_2023_paper.pdf) · [代码](https://github.com/HarveyP123/AutoReP) |
+| [Exploring the Benefits of Visual Prompting in Differential Privacy](https://openaccess.thecvf.com/content/ICCV2023/html/Li_Exploring_the_Benefits_of_Visual_Prompting_in_Differential_Privacy_ICCV_2023_paper.html) | 差分隐私、提示学习 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Li_Exploring_the_Benefits_of_Visual_Prompting_in_Differential_Privacy_ICCV_2023_paper.pdf) · [代码](https://github.com/EzzzLi/Prompt-PATE) |
+| [Hiding Visual Information via Obfuscating Adversarial Perturbations](https://openaccess.thecvf.com/content/ICCV2023/html/Su_Hiding_Visual_Information_via_Obfuscating_Adversarial_Perturbations_ICCV_2023_paper.html) | 匿名化 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Su_Hiding_Visual_Information_via_Obfuscating_Adversarial_Perturbations_ICCV_2023_paper.pdf) · [代码](https://github.com/suzhigangssz/AVIH) |
+| [Person Re-Identification without Identification via Event anonymization](https://openaccess.thecvf.com/content/ICCV2023/html/Ahmad_Person_Re-Identification_without_Identification_via_Event_anonymization_ICCV_2023_paper.html) | 匿名化、身份保护 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Ahmad_Person_Re-Identification_without_Identification_via_Event_anonymization_ICCV_2023_paper.pdf) · [代码](https://github.com/IIT-PAVIS/ReId_without_Id) |
+| [Practical Membership Inference Attacks Against Large-Scale Multi-Modal Models: A Pilot Study](https://openaccess.thecvf.com/content/ICCV2023/html/Ko_Practical_Membership_Inference_Attacks_Against_Large-Scale_Multi-Modal_Models_A_Pilot_ICCV_2023_paper.html) | 成员推断、多模态 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Ko_Practical_Membership_Inference_Attacks_Against_Large-Scale_Multi-Modal_Models_A_Pilot_ICCV_2023_paper.pdf) · [代码](https://github.com/ruoxi-jia-group/CLIP-MIA) |
+| [Privacy-Preserving Face Recognition Using Random Frequency Components](https://openaccess.thecvf.com/content/ICCV2023/html/Mi_Privacy-Preserving_Face_Recognition_Using_Random_Frequency_Components_ICCV_2023_paper.html) | 身份保护、频域分析、人脸 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Mi_Privacy-Preserving_Face_Recognition_Using_Random_Frequency_Components_ICCV_2023_paper.pdf) · [代码](https://github.com/Tencent/TFace) |
+| [Adaptive Image Anonymization in the Context of Image Classification with Neural Networks](https://openaccess.thecvf.com/content/ICCV2023/html/Shvai_Adaptive_Image_Anonymization_in_the_Context_of_Image_Classification_with_ICCV_2023_paper.html) | 匿名化 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Shvai_Adaptive_Image_Anonymization_in_the_Context_of_Image_Classification_with_ICCV_2023_paper.pdf) |
+| [Divide and Conquer: a Two-Step Method for High Quality Face De-identification with Model Explainability](https://openaccess.thecvf.com/content/ICCV2023/html/Wen_Divide_and_Conquer_a_Two-Step_Method_for_High_Quality_Face_ICCV_2023_paper.html) | 匿名化、身份保护、可解释性 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Wen_Divide_and_Conquer_a_Two-Step_Method_for_High_Quality_Face_ICCV_2023_paper.pdf) |
+| [Enhancing Privacy Preservation in Federated Learning via Learning Rate Perturbation](https://openaccess.thecvf.com/content/ICCV2023/html/Wan_Enhancing_Privacy_Preservation_in_Federated_Learning_via_Learning_Rate_Perturbation_ICCV_2023_paper.html) | 联邦学习 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Wan_Enhancing_Privacy_Preservation_in_Federated_Learning_via_Learning_Rate_Perturbation_ICCV_2023_paper.pdf) |
+| [LDP-Feat: Image Features with Local Differential Privacy](https://openaccess.thecvf.com/content/ICCV2023/html/Pittaluga_LDP-Feat_Image_Features_with_Local_Differential_Privacy_ICCV_2023_paper.html) | 差分隐私 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Pittaluga_LDP-Feat_Image_Features_with_Local_Differential_Privacy_ICCV_2023_paper.pdf) |
+| [PIRNet: Privacy-Preserving Image Restoration Network via Wavelet Lifting](https://openaccess.thecvf.com/content/ICCV2023/html/Deng_PIRNet_Privacy-Preserving_Image_Restoration_Network_via_Wavelet_Lifting_ICCV_2023_paper.html) | 视觉隐私 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Deng_PIRNet_Privacy-Preserving_Image_Restoration_Network_via_Wavelet_Lifting_ICCV_2023_paper.pdf) |
+| [Privacy Preserving Localization via Coordinate Permutations](https://openaccess.thecvf.com/content/ICCV2023/html/Pan_Privacy_Preserving_Localization_via_Coordinate_Permutations_ICCV_2023_paper.html) | 位置隐私、定位 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Pan_Privacy_Preserving_Localization_via_Coordinate_Permutations_ICCV_2023_paper.pdf) |
+| [SAL-ViT: Towards Latency Efficient Private Inference on ViT using Selective Attention Search with a Learnable Softmax Approximation](https://openaccess.thecvf.com/content/ICCV2023/html/Zhang_SAL-ViT_Towards_Latency_Efficient_Private_Inference_on_ViT_using_Selective_ICCV_2023_paper.html) | 隐私推理 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Zhang_SAL-ViT_Towards_Latency_Efficient_Private_Inference_on_ViT_using_Selective_ICCV_2023_paper.pdf) |
+| [STPrivacy: Spatio-Temporal Privacy-Preserving Action Recognition](https://openaccess.thecvf.com/content/ICCV2023/html/Li_STPrivacy_Spatio-Temporal_Privacy-Preserving_Action_Recognition_ICCV_2023_paper.html) | 视频隐私、动作识别 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Li_STPrivacy_Spatio-Temporal_Privacy-Preserving_Action_Recognition_ICCV_2023_paper.pdf) |
+| [TeD-SPAD: Temporal Distinctiveness for Self-Supervised Privacy-Preservation for Video Anomaly Detection](https://openaccess.thecvf.com/content/ICCV2023/html/Fioresi_TeD-SPAD_Temporal_Distinctiveness_for_Self-Supervised_Privacy-Preservation_for_Video_Anomaly_Detection_ICCV_2023_paper.html) | 视频隐私 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Fioresi_TeD-SPAD_Temporal_Distinctiveness_for_Self-Supervised_Privacy-Preservation_for_Video_Anomaly_Detection_ICCV_2023_paper.pdf) |
+| [Template Inversion Attack against Face Recognition Systems using 3D Face Reconstruction](https://openaccess.thecvf.com/content/ICCV2023/html/Shahreza_Template_Inversion_Attack_against_Face_Recognition_Systems_using_3D_Face_ICCV_2023_paper.html) | 反演攻击、身份保护、图像重建 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Shahreza_Template_Inversion_Attack_against_Face_Recognition_Systems_using_3D_Face_ICCV_2023_paper.pdf) |
+
+</details>
 
 <a name="iccv2023-w"></a>
 
-### 图像水印 · 2 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　2 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [Fine-grained Visible Watermark Removal](https://openaccess.thecvf.com/content/ICCV2023/html/Niu_Fine-grained_Visible_Watermark_Removal_ICCV_2023_paper.html) | 可见水印、水印安全 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Niu_Fine-grained_Visible_Watermark_Removal_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
-| [The Stable Signature: Rooting Watermarks in Latent Diffusion Models](https://openaccess.thecvf.com/content/ICCV2023/html/Fernandez_The_Stable_Signature_Rooting_Watermarks_in_Latent_Diffusion_Models_ICCV_2023_paper.html) | 生成式水印、扩散模型 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Fernandez_The_Stable_Signature_Rooting_Watermarks_in_Latent_Diffusion_Models_ICCV_2023_paper.pdf) · [出处](https://openaccess.thecvf.com/ICCV2023?day=all) |
+| [Fine-grained Visible Watermark Removal](https://openaccess.thecvf.com/content/ICCV2023/html/Niu_Fine-grained_Visible_Watermark_Removal_ICCV_2023_paper.html) | 可见水印、水印安全 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Niu_Fine-grained_Visible_Watermark_Removal_ICCV_2023_paper.pdf) |
+| [The Stable Signature: Rooting Watermarks in Latent Diffusion Models](https://openaccess.thecvf.com/content/ICCV2023/html/Fernandez_The_Stable_Signature_Rooting_Watermarks_in_Latent_Diffusion_Models_ICCV_2023_paper.html) | 生成式水印、扩散模型 | [PDF](https://openaccess.thecvf.com/content/ICCV2023/papers/Fernandez_The_Stable_Signature_Rooting_Watermarks_in_Latent_Diffusion_Models_ICCV_2023_paper.pdf) |
 
----
+</details>
+
+</details>
 
 <a name="neurips2023"></a>
 
-## NeurIPS 2023
-
-[AI 生成检测 2 篇](#neurips2023-d)　·　[隐私保护 3 篇](#neurips2023-p)　·　[图像水印 1 篇](#neurips2023-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>NeurIPS 2023</strong>　·　6 篇</summary>
 
 <a name="neurips2023-d"></a>
 
-### AI 生成检测 · 2 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　2 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Seeing is not always believing: Benchmarking Human and Model Perception of AI-Generated Images](https://proceedings.neurips.cc/paper_files/paper/2023/hash/505df5ea30f630661074145149274af0-Abstract-Datasets_and_Benchmarks.html) | 数据集与基准赛道、基准评测、图像检测 | [代码](https://github.com/Inf-imagine/Sentry) |
 | [GenImage: A Million-Scale Benchmark for Detecting AI-Generated Image](https://proceedings.neurips.cc/paper_files/paper/2023/hash/f4d4a021f9051a6c18183b059117e8b5-Abstract-Datasets_and_Benchmarks.html) | 数据集与基准赛道、基准评测、图像检测 | — |
 
+</details>
+
 <a name="neurips2023-p"></a>
 
-### 隐私保护 · 3 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　3 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1753,50 +2139,78 @@
 | [IMPRESS: Evaluating the Resilience of Imperceptible Perturbations Against Unauthorized Data Usage in Diffusion-Based Generative AI](https://proceedings.neurips.cc/paper_files/paper/2023/hash/222dda29587fbc2979ca99fd5ed00735-Abstract.html) | 防未授权使用、扩散模型 | — |
 | [Privacy Assessment on Reconstructed Images: Are Existing Evaluation Metrics Faithful to Human Perception?](https://proceedings.neurips.cc/paper_files/paper/2023/hash/2082273791021571c410f41d565d0b45-Abstract-Conference.html) | 隐私风险、图像隐私 | — |
 
+</details>
+
 <a name="neurips2023-w"></a>
 
-### 图像水印 · 1 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Tree-Rings Watermarks: Invisible Fingerprints for Diffusion Images](https://proceedings.neurips.cc/paper_files/paper/2023/hash/b54d1757c190ba20dbc4f9e4a2f54149-Abstract-Conference.html) | 生成式水印、不可见水印 | — |
 
----
+</details>
+
+</details>
 
 <a name="icml2023"></a>
 
-## ICML 2023
+<details>
+<summary><strong>ICML 2023</strong>　·　1 篇</summary>
 
-[隐私保护 1 篇](#icml2023-p)　·　[回到会议目录](#venues)
+<a name="icml2023-d"></a>
+
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
 
 <a name="icml2023-p"></a>
 
-### 隐私保护 · 1 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Are Diffusion Models Vulnerable to Membership Inference Attacks?](https://proceedings.mlr.press/v202/duan23b.html) | 成员推断、隐私风险、扩散模型 | — |
 
----
+</details>
+
+<a name="icml2023-w"></a>
+
+<details>
+<summary>　<strong>视觉水印</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
+
+</details>
 
 <a name="aaai2023"></a>
 
-## AAAI 2023
-
-[AI 生成检测 2 篇](#aaai2023-d)　·　[隐私保护 4 篇](#aaai2023-p)　·　[图像水印 2 篇](#aaai2023-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>AAAI 2023</strong>　·　8 篇</summary>
 
 <a name="aaai2023-d"></a>
 
-### AI 生成检测 · 2 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　2 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Deepfake Video Detection via Facial Action Dependencies Estimation](https://ojs.aaai.org/index.php/AAAI/article/view/25658) | 深度伪造、人脸 | [PDF](https://ojs.aaai.org/index.php/AAAI/article/view/25658/25430) |
 | [Noise Based Deepfake Detection via Multi-Head Relative-Interaction](https://ojs.aaai.org/index.php/AAAI/article/view/26701) | 深度伪造 | [PDF](https://ojs.aaai.org/index.php/AAAI/article/view/26701/26473) |
 
+</details>
+
 <a name="aaai2023-p"></a>
 
-### 隐私保护 · 4 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　4 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1805,42 +2219,76 @@
 | [People Taking Photos That Faces Never Share: Privacy Protection and Fairness Enhancement from Camera to User](https://ojs.aaai.org/index.php/AAAI/article/view/26712) | 人脸 | [PDF](https://ojs.aaai.org/index.php/AAAI/article/view/26712/26484) |
 | [Practical Disruption of Image Translation Deepfake Networks](https://ojs.aaai.org/index.php/AAAI/article/view/26693) | 深度伪造、图像 | [PDF](https://ojs.aaai.org/index.php/AAAI/article/view/26693/26465) |
 
+</details>
+
 <a name="aaai2023-w"></a>
 
-### 图像水印 · 2 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　2 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [DENet: Disentangled Embedding Network for Visible Watermark Removal](https://ojs.aaai.org/index.php/AAAI/article/view/25337) | 水印移除 | [PDF](https://ojs.aaai.org/index.php/AAAI/article/view/25337/25109) · [代码](https://github.com/lianchengmingjue/DENet) |
 | [Flow-Based Robust Watermarking with Invertible Noise Layer for Black-Box Distortions](https://ojs.aaai.org/index.php/AAAI/article/view/25633) | 鲁棒性 | [PDF](https://ojs.aaai.org/index.php/AAAI/article/view/25633/25405) |
 
----
+</details>
+
+</details>
 
 <a name="ijcai2023"></a>
 
-## IJCAI 2023
-
-[AI 生成检测 1 篇](#ijcai2023-d)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>IJCAI 2023</strong>　·　1 篇</summary>
 
 <a name="ijcai2023-d"></a>
 
-### AI 生成检测 · 1 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [Towards Robust Gan-Generated Image Detection: A Multi-View Completion Representation](https://www.ijcai.org/proceedings/2023/52) | 鲁棒性、生成图像 | [PDF](https://www.ijcai.org/proceedings/2023/0052.pdf) |
 
----
+</details>
+
+<a name="ijcai2023-p"></a>
+
+<details>
+<summary>　<strong>隐私保护</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
+
+<a name="ijcai2023-w"></a>
+
+<details>
+<summary>　<strong>视觉水印</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
+
+</details>
 
 <a name="usenixsecurity2023"></a>
 
-## USENIX Security 2023
+<details>
+<summary><strong>USENIX Security 2023</strong>　·　5 篇</summary>
 
-[隐私保护 4 篇](#usenixsecurity2023-p)　·　[图像水印 1 篇](#usenixsecurity2023-w)　·　[回到会议目录](#venues)
+<a name="usenixsecurity2023-d"></a>
+
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
 
 <a name="usenixsecurity2023-p"></a>
 
-### 隐私保护 · 4 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　4 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
@@ -1849,52 +2297,105 @@
 | [FACE-AUDITOR: Data Auditing in Facial Recognition Systems](https://www.usenix.org/conference/usenixsecurity23/presentation/chen-min) | 人脸隐私 | — |
 | [Fairness Properties of Face Recognition and Obfuscation Systems](https://www.usenix.org/conference/usenixsecurity23/presentation/rosenberg) | 人脸隐私 | — |
 
+</details>
+
 <a name="usenixsecurity2023-w"></a>
 
-### 图像水印 · 1 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
 | [PTW: Pivotal Tuning Watermarking for Pre-Trained Image Generators](https://www.usenix.org/conference/usenixsecurity23/presentation/lukas) | 生成式水印 | — |
 
----
+</details>
+
+</details>
 
 <a name="acmccs2023"></a>
 
-## ACM CCS 2023
-
-[AI 生成检测 1 篇](#acmccs2023-d)　·　[图像水印 1 篇](#acmccs2023-w)　·　[回到会议目录](#venues)
+<details>
+<summary><strong>ACM CCS 2023</strong>　·　2 篇</summary>
 
 <a name="acmccs2023-d"></a>
 
-### AI 生成检测 · 1 篇
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [DE-FAKE: Detection and Attribution of Fake Images Generated by Text-to-Image Generation Models](https://doi.org/10.1145/3576915.3616588) | 图像检测、生成溯源 | [出处](https://www.sigsac.org/ccs/CCS2023/tocs/tocs-ccs23.html) |
+| [DE-FAKE: Detection and Attribution of Fake Images Generated by Text-to-Image Generation Models](https://doi.org/10.1145/3576915.3616588) | 图像检测、生成溯源 | — |
+
+</details>
+
+<a name="acmccs2023-p"></a>
+
+<details>
+<summary>　<strong>隐私保护</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
 
 <a name="acmccs2023-w"></a>
 
-### 图像水印 · 1 篇
+<details>
+<summary>　<strong>视觉水印</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [Evading Watermark based Detection of AI-Generated Content](https://doi.org/10.1145/3576915.3623189) | 生成式水印、鲁棒性 | [出处](https://www.sigsac.org/ccs/CCS2023/tocs/tocs-ccs23.html) |
+| [Evading Watermark based Detection of AI-Generated Content](https://doi.org/10.1145/3576915.3623189) | 生成式水印、鲁棒性 | — |
 
----
+</details>
+
+</details>
 
 <a name="ieeesp2023"></a>
 
-## IEEE S&P 2023
+<details>
+<summary><strong>IEEE S&amp;P 2023</strong>　·　1 篇</summary>
 
-[隐私保护 1 篇](#ieeesp2023-p)　·　[回到会议目录](#venues)
+<a name="ieeesp2023-d"></a>
+
+<details>
+<summary>　<strong>AI视觉生成检测</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
 
 <a name="ieeesp2023-p"></a>
 
-### 隐私保护 · 1 篇
+<details>
+<summary>　<strong>隐私保护</strong>　·　1 篇</summary>
 
 | 论文 | 关键词 | 资源 |
 | :--- | :--- | :--- |
-| [SoK: Anti-Facial Recognition Technology](https://doi.org/10.1109/SP46215.2023.10179445) | 人脸隐私 | [出处](https://www.ieee-security.org/TC/SP2023/program-papers.html) |
+| [SoK: Anti-Facial Recognition Technology](https://doi.org/10.1109/SP46215.2023.10179445) | 人脸隐私 | — |
+
+</details>
+
+<a name="ieeesp2023-w"></a>
+
+<details>
+<summary>　<strong>视觉水印</strong>　·　0 篇</summary>
+
+本库尚未收录本届该方向的论文。
+
+</details>
+
+</details>
 
 [回到会议目录](#venues)
+
+<a name="scope"></a>
+
+## 收录说明
+
+每篇论文按主要方向计数一次，关键词可体现交叉研究。收录范围包括主会论文和正式数据集与评测赛道。各届覆盖程度不同，最终题名和作者信息以正式论文集为准。
+
+<a name="contribute"></a>
+
+## 补充论文
+
+欢迎通过 Issue 或 Pull Request 补充论文。请附会议和年份、完整标题、作者、研究方向、论文链接及录用依据。如有公开代码，也欢迎一并提供。
