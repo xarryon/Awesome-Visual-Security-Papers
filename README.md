@@ -1,18 +1,16 @@
-# PaperScope · 视觉安全论文库
+# 视觉安全论文库
 
-**AI 生成检测 · 隐私保护 · 图像水印**
+**本项目主要围绕 AI视觉生成检测 | 隐私保护 | 视觉水印 方向对以往顶会论文进行汇总**
 
-按会议和年份整理图像与视频安全研究，收录论文原文、作者公开的代码和可核对的会议来源。
+按会议和年份整理视觉安全研究，收录论文原文、作者公开的代码和可核对的会议来源，方便研究人员进行快速调研。
 
-**729 篇论文**　·　13 个会议　·　44 届　·　155 条代码或项目链接　·　更新于 2026-12-30
+** 更新于 2026-12-30
 
-**[在线检索论文](https://xarryon.github.io/Awesome-Visual-Security-Papers/)**　·　[会议目录](#venues)　·　[收录说明](#scope)　·　[补充论文](#contribute)
+** [会议目录](#venues)　·　[收录说明](#scope)　·　[补充论文](#contribute)
 
 | AI 生成检测 | 隐私保护 | 图像水印 |
 | :--- | :--- | :--- |
-| **331 篇** | **253 篇** | **145 篇** |
 | 生成图像与视频检测、深度伪造、篡改定位和溯源 | 人脸匿名化、身份保护、视觉数据与生成模型隐私 | 水印嵌入与检测、鲁棒性和版权追踪 |
-
 
 <a name="venues"></a>
 
@@ -41,8 +39,6 @@
 ## 收录说明
 
 每篇论文按主要方向计数一次，关键词可体现交叉研究。收录范围包括主会论文和正式数据集与评测赛道。各届覆盖程度不同，最终题名和作者信息以正式论文集为准。
-
-题录来自各会议论文集、[CVF](https://openaccess.thecvf.com/)、[DBLP](https://dblp.org/)、[OpenReview](https://openreview.net/)、[Paper Copilot](https://github.com/papercopilot/paperlists)、[Still Coming Soon](https://github.com/Calvin1989/still-coming-soon) 和作者预印本。
 
 <a name="contribute"></a>
 
