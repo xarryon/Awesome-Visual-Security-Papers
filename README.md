@@ -1,6 +1,6 @@
 <a name="top"></a>
 
-# Awesome Visual Security Papers [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Visual Security Papers&nbsp;<a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome" width="79"></a>
 
 **Explore research on AI-generated image and video detection, privacy protection, and visual watermarking.**
 
