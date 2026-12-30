@@ -36,7 +36,7 @@ const lines=[]
 const put=(...s)=>lines.push(...s)
 const anchor=k=>'<a name="'+k+'"></a>'
 const nav=(label,k)=>link(label,'#'+k)
-put(anchor('top'),'','# Awesome Visual Security Papers [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)','',
+put(anchor('top'),'','# Awesome Visual Security Papers&nbsp;<a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome" width="79"></a>','',
   '**Explore research on AI-generated image and video detection, privacy protection, and visual watermarking.**','',
   '![A magnifying glass examines a digital image, a robot holds a privacy shield, and a fingerprint marks a photo.](./docs/visual-security.png)','',
   '**'+tally(papers.length)+'** across **'+current.length+' conferences** · '+years.at(-1)+'–'+years[0]+' · Updated '+dateLabel,'',
