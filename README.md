@@ -13,9 +13,6 @@
 | **331 篇** | **253 篇** | **145 篇** |
 | 生成图像与视频检测、深度伪造、篡改定位和溯源 | 人脸匿名化、身份保护、视觉数据与生成模型隐私 | 水印嵌入与检测、鲁棒性和版权追踪 |
 
-> **[ACM MM 2027](https://2027.acmmm.org/) · 录用名单待公布**
->
-> 会议将于 2027 年 11 月 8–12 日在香港举行。可先查看 [ACM MM 2026](#acmmm2026) 的三个研究方向。
 
 <a name="venues"></a>
 
@@ -45,7 +42,7 @@
 
 每篇论文按主要方向计数一次，关键词可体现交叉研究。收录范围包括主会论文和正式数据集与评测赛道。各届覆盖程度不同，最终题名和作者信息以正式论文集为准。
 
-整理参考 [Awesome AIGC Image/Video Detection](https://github.com/ant-research/Awesome-AIGC-Image-Video-Detection)。题录来自各会议论文集、[CVF](https://openaccess.thecvf.com/)、[DBLP](https://dblp.org/)、[OpenReview](https://openreview.net/)、[Paper Copilot](https://github.com/papercopilot/paperlists)、[Still Coming Soon](https://github.com/Calvin1989/still-coming-soon) 和作者预印本。
+题录来自各会议论文集、[CVF](https://openaccess.thecvf.com/)、[DBLP](https://dblp.org/)、[OpenReview](https://openreview.net/)、[Paper Copilot](https://github.com/papercopilot/paperlists)、[Still Coming Soon](https://github.com/Calvin1989/still-coming-soon) 和作者预印本。
 
 <a name="contribute"></a>
 
