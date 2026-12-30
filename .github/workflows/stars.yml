@@ -1,0 +1,39 @@
+name: Update star history
+
+on:
+  watch:
+    types: [started]
+  push:
+    branches: [main]
+    paths-ignore: ['star-history.svg']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: star-history
+  cancel-in-progress: false
+
+jobs:
+  chart:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Read star dates and draw the chart
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node star-history.mjs
+      - name: Save the chart only when it changes
+        run: |
+          git add -- star-history.svg
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh star history" -- star-history.svg
+            git push origin HEAD:main
+          fi
