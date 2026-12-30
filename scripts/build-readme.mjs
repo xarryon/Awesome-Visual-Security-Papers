@@ -1,8 +1,8 @@
 import {readFileSync, writeFileSync} from 'node:fs'
 import assert from 'node:assert/strict'
 import {fileURLToPath} from 'node:url'
-const root = new URL('.', import.meta.url)
-const input = readFileSync(new URL('data.js',root),'utf8')
+const root = new URL('../', import.meta.url)
+const input = readFileSync(new URL('docs/data.js',root),'utf8')
 const papers = JSON.parse(input.slice(input.indexOf('['),input.lastIndexOf(']')+1))
 const updated = process.argv[2] ?? '2026-12-30'
 assert(/^\d{4}-\d{2}-\d{2}$/.test(updated),'Use YYYY-MM-DD for the review date')
@@ -38,7 +38,7 @@ const anchor=k=>'<a name="'+k+'"></a>'
 const nav=(label,k)=>link(label,'#'+k)
 put(anchor('top'),'','# Awesome Visual Security Papers','',
   '**Explore research on AI-generated image and video detection, privacy protection, and visual watermarking.**','',
-  '![A magnifying glass examines a digital image, a robot holds a privacy shield, and a fingerprint marks a photo.](./visual-security.png)','',
+  '![A magnifying glass examines a digital image, a robot holds a privacy shield, and a fingerprint marks a photo.](./docs/visual-security.png)','',
   '**'+tally(papers.length)+'** across **'+current.length+' conferences** · '+years.at(-1)+'–'+years[0]+' · Updated '+dateLabel,'',
   [nav('📚 Browse conferences','venues'),nav('🙌 Suggest a paper','contribute'),nav('✉️ Contact Us','contact'),nav('⭐ Star History','star-history')].join('　·　'),'',
   '| 🔍 AI Detection | 🛡️ Privacy Protection | 💧 Visual Watermarking |','| :--- | :--- | :--- |',
@@ -78,7 +78,7 @@ put('---','',anchor('contribute'),'','## 🙌 Suggest a Paper','',
   'Have a question, a correction, or an idea for a collaboration? Write to '+link(email,'mailto:'+email)+'.','',
   nav('↑ Back to Top','top'),'','---','',
   anchor('star-history'),'','## ⭐ Star History','',
-  '[![GitHub stars over time for Awesome Visual Security Papers](./star-history.svg)]('+repo+'/stargazers)','',
+  '[![GitHub stars over time for Awesome Visual Security Papers](./docs/star-history.svg)]('+repo+'/stargazers)','',
   nav('↑ Back to Top','top'),'')
 const md=lines.join('\n')
 assert.equal((md.match(/^<details>$/gm)||[]).length,grouped.size*4)

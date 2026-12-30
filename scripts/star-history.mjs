@@ -84,6 +84,6 @@ export function chart(stars){
 if(process.argv[1]&&pathToFileURL(process.argv[1]).href===import.meta.url){
   const repo=process.env.GITHUB_REPOSITORY||'xarryon/Awesome-Visual-Security-Papers'
   const times=await getStars(repo,process.env.GITHUB_TOKEN)
-  writeFileSync(new URL('star-history.svg',import.meta.url),chart(times))
+  writeFileSync(new URL('../docs/star-history.svg',import.meta.url),chart(times))
   console.log('Chart updated from '+times.length+' current stars.')
 }

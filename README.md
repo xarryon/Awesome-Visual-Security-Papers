@@ -4,7 +4,7 @@
 
 **Explore research on AI-generated image and video detection, privacy protection, and visual watermarking.**
 
-![A magnifying glass examines a digital image, a robot holds a privacy shield, and a fingerprint marks a photo.](./visual-security.png)
+![A magnifying glass examines a digital image, a robot holds a privacy shield, and a fingerprint marks a photo.](./docs/visual-security.png)
 
 **729 papers** across **13 conferences** · 2023–2026 · Updated Dec 30, 2026
 
@@ -2412,6 +2412,6 @@ Have a question, a correction, or an idea for a collaboration? Write to [solarya
 
 ## ⭐ Star History
 
-[![GitHub stars over time for Awesome Visual Security Papers](./star-history.svg)](https://github.com/xarryon/Awesome-Visual-Security-Papers/stargazers)
+[![GitHub stars over time for Awesome Visual Security Papers](./docs/star-history.svg)](https://github.com/xarryon/Awesome-Visual-Security-Papers/stargazers)
 
 [↑ Back to Top](#top)
