@@ -1,15 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" role="img" aria-labelledby="chart-title desc">
-<title id="chart-title">Awesome Visual Security Papers · 1 GitHub star</title>
+<title id="chart-title">Awesome Visual Security Papers · 2 GitHub stars</title>
 <desc id="desc">GitHub stars by date, grouped by UTC day. Only current stars count.</desc>
 <style>text{font-family:system-ui,Arial,sans-serif;font-size:20px;fill:#536586}.bold{font-size:27px;font-weight:700;fill:#14264b}.line{stroke:#d8e2f3;stroke-width:1.4}.bg{fill:#f6f9ff;stroke:#dbe5f6}@media(prefers-color-scheme:dark){text{fill:#afbed9}.bold{fill:#f3f6ff}.line{stroke:#30405c}.bg{fill:#121d32;stroke:#2a3b55}}</style>
 <rect x="1" y="1" width="838" height="258" rx="20" class="bg"/>
 <path d="m46 19 5 11 12 1.5-9 8.3 2.4 12-10.4-6-10.5 6 2.5-12-9-8.3L41 30Z" fill="#ffbf36"/>
-<text x="77" y="46" class="bold">1 GitHub star</text>
+<text x="77" y="46" class="bold">2 GitHub stars</text>
 <text x="805" y="44" text-anchor="end">Awesome Visual Security Papers</text>
 <path d="M76 202H796" class="line"/>
 <text x="60" y="209" text-anchor="end">0</text>
+<path d="M76 142H796" class="line" stroke-dasharray="5 6"/>
+<text x="60" y="149" text-anchor="end">1</text>
 <path d="M76 82H796" class="line" stroke-dasharray="5 6"/>
-<text x="60" y="89" text-anchor="end">1</text>
+<text x="60" y="89" text-anchor="end">2</text>
 <path d="M76 202H76V82V202H76Z" fill="#ff715c" opacity=".10"/>
 <path d="M76 202H76V82" fill="none" stroke="#fa6352" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
 <circle cx="76" cy="82" r="12" fill="#ff715c" opacity=".18"/><circle cx="76" cy="82" r="5.5" fill="#f85c4a"/>
