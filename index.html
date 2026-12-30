@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>PaperScope · 视觉安全论文库</title>
+<meta name="description" content="检索多媒体、计算机视觉、人工智能和安全会议中的 AI 生成检测、视觉隐私保护和图像水印论文。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23e44535' d='M1 9 16 1l15 8-15 8zM1 14l15 8 15-8v5l-15 8-15-8z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="mast">
+ <div class="wrap top">
+  <a class="logo" href="#papers" data-act="home" aria-label="PaperScope 主页">
+   <svg viewBox="0 0 36 36" width="35" height="35" fill="currentColor" aria-hidden="true"><path d="M1 9 18 1l17 8-17 8z"/><path d="m1 14 17 8 17-8v4.8l-17 8-17-8z"/><path d="m1 23.5 17 8 17-8v4.6l-17 8-17-8z" transform="translate(0 -1)"/></svg>
+   PaperScope
+  </a>
+  <nav aria-label="主导航">
+   <button data-view="papers" aria-current="page">论文检索</button>
+   <button data-view="venues">会议总览</button>
+   <button data-view="saved">我的收藏<span id="saved-count"></span></button>
+  </nav>
+  <div class="links">
+   <button data-act="about"><span data-ico="book"></span>收录说明</button>
+   <i></i>
+   <a href="https://github.com/xarryon/Awesome-Visual-Security-Papers" class="icon" target="_blank" rel="noopener noreferrer" aria-label="PaperScope 的 GitHub 仓库" title="PaperScope 的 GitHub 仓库" data-ico="github"></a>
+  </div>
+ </div>
+</header>
+<main>
+ <section class="hero">
+  <div class="wrap hero-in">
+   <canvas id="wave" aria-hidden="true"></canvas>
+   <div class="intro">
+    <h1>视觉安全论文库</h1>
+    <p id="summary"></p>
+    <form id="search" role="search">
+      <span data-ico="search"></span>
+      <input type="search" id="q" aria-label="搜索论文标题、作者、关键词或会议" autocomplete="off" placeholder="搜索论文标题、作者、关键词或会议…">
+      <kbd id="shortcut">/</kbd>
+      <button class="icon" type="button" id="clear" data-act="clear" hidden aria-label="清除搜索" data-ico="x"></button>
+      <button type="submit" class="primary">搜索</button>
+    </form>
+   </div>
+  </div>
+ </section>
+ <div class="wrap workspace" id="workspace">
+   <aside>
+     <label class="select compact-venues"><span data-ico="layers"></span><select id="venue-mobile" aria-label="选择会议"></select><span data-ico="down"></span></label>
+     <div class="listbox">
+      <div class="aside-title"><span data-ico="layers"></span>会议目录</div>
+      <div id="venues" aria-label="按会议筛选"></div>
+     </div>
+     <button class="soon" data-act="soon"><span data-ico="calendar"></span><span>ACM MM 2027</span><small>待公布</small></button>
+   </aside>
+   <section class="main" aria-label="论文列表">
+     <div class="toolbar">
+       <div class="topics" id="topics" aria-label="按主题筛选"></div>
+       <div class="tools">
+        <label class="select"><span data-ico="calendar"></span><select id="year" aria-label="按年份筛选"></select><span data-ico="down"></span></label>
+        <button class="export" id="export" data-act="export" title="导出当前结果为 CSV"><span data-ico="download"></span>导出</button>
+       </div>
+     </div>
+     <div id="active"></div>
+     <div id="status" role="status" class="sr"></div>
+     <div id="results"></div>
+   </section>
+ </div>
+</main>
+<footer><div class="wrap"><span>PaperScope <b>·</b> 视觉安全论文库</span><button data-act="about">数据更新于 2026 年 12 月 30 日</button></div></footer>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+<div id="toast" role="status" hidden></div>
+<button class="back icon" data-act="back" title="回到顶部" aria-label="回到顶部" data-ico="up" hidden></button>
+<noscript>请开启 JavaScript 以使用论文检索功能。</noscript>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
