@@ -3,6 +3,8 @@
 const $ = id => document.getElementById(id);
 const text = s => String(s??'').replace(/[&<>"']/g,v=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[v]));
 const path={
+ mail:'M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm-1 2 9 6 9-6',
+ star:'m12 2.2 3 6.25 6.9 1-5 4.85 1.18 6.85L12 18l-6.08 3.15L7.1 14.3l-5-4.85 6.9-1Z',
  layers:'M12 3 2 8l10 5 10-5-10-5Zm-10 9 10 5 10-5M2 16l10 5 10-5',
  book:'M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14',
  calendar:'M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm2-3v6m10-6v6M3 11h18',
@@ -29,6 +31,7 @@ function draw(){
  c.width=w*dpr;c.height=h*dpr;
  const g=c.getContext('2d');g.scale(dpr*w/820,dpr*h/250);
  const sin=Math.sin,exp=Math.exp;
+ const tone=x=>Math.max(0,Math.min(1,(x-180)/560));
  function surface(x,v){
    const t=x/820;
    const a=85*exp(-((t-.6-.13*v)**2)/.019);
@@ -41,14 +44,14 @@ function draw(){
    g.beginPath();
    for(let x=0;x<830;x+=3)g.lineTo(x,surface(x,v));
    let grad=g.createLinearGradient(0,0,820,0);
-   grad.addColorStop(.01,'rgba(231,61,40,0)');grad.addColorStop(.55,'rgba(231,61,40,.15)');grad.addColorStop(.99,'rgba(231,61,40,.08)');
+   grad.addColorStop(.01,'rgba(0,154,171,0)');grad.addColorStop(.45,'rgba(27,119,222,.18)');grad.addColorStop(.7,'rgba(134,77,207,.18)');grad.addColorStop(.99,'rgba(236,85,44,.12)');
    g.strokeStyle=grad;g.lineWidth=.58;g.stroke();
    for(let i=0;i<135;i++){
     const x=i*6.55+v*14+10*sin(v*3+i*.04),y=surface(x,v);
     const a=Math.min(1,Math.max(0,(x-60)/320))*Math.min(1,Math.max(0,(255-y)/70));
     const weight=.48+.5*sin((i/135)*9-v*4.3+1.9);
     g.beginPath();g.arc(x,y,(.72+.65*weight)*(.75+.35*v),0,Math.PI*2);
-    g.fillStyle=`rgba(${Math.floor(229+17*v)},${Math.floor(55+53*v)},${Math.floor(32+48*v)},${a*(.47+.45*weight)})`;g.fill()
+    g.fillStyle=`hsla(${178+174*tone(x)+16*v},79%,${43+13*v}%,${a*(.47+.45*weight)})`;g.fill()
    }
  }
  for(let j=0;j<23;j++){
@@ -56,12 +59,14 @@ function draw(){
    for(let i=0;i<132;i++){
      const x=i*6.9+9*v,t=x/820,y=128+42*v+53*sin(8.7*t-4.65+v*1.3)-34*Math.cos(t*6.3+v*.7);
      const a=Math.min(1,Math.max(0,(x-95)/360));
-     g.beginPath();g.arc(x,y,.72+.45*(1-v),0,2*Math.PI);g.fillStyle=`rgba(232,70,46,${a*(.22+.43*(1-v))})`;g.fill();
+     g.beginPath();g.arc(x,y,.72+.45*(1-v),0,2*Math.PI);g.fillStyle=`hsla(${188+185*tone(x)},81%,54%,${a*(.22+.43*(1-v))})`;g.fill();
    }
  }
 }
 new ResizeObserver(draw).observe($('wave'));draw();
-const topics={all:"全部主题",d:"AI视觉生成检测",p:"隐私保护",w:"视觉水印"};
+const topics={all:'All topics',d:'AI-Generated Content Detection',p:'Privacy Protection',w:'Visual Watermarking'};
+const shortTopics={all:'All',d:'AI Detection',p:'Privacy',w:'Watermarking'};
+const paperCount=n=>n+' '+(n===1?'paper':'papers');
 const keys=['d','p','w'],data=window.PAPERS;
 const venues=[...new Set(data.map(x=>x.venue))],years=[...new Set([2027,...data.map(x=>x.year)])].sort((a,b)=>b-a);
 const order=['ACM MM','CVPR','ICCV','ECCV','NeurIPS','ICML','ICLR','AAAI','IJCAI','USENIX Security','ACM CCS','IEEE S&P','NDSS'];
@@ -70,8 +75,8 @@ const aliases={'ACM MM':'acmmm mm multimedia acmmultimedia 多媒体','CVPR':'�
 const normalize=s=>String(s).normalize('NFKD').toLowerCase().replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,'');
 function haystack(r){
  let s=[r.venue,aliases[r.venue]||'',r.year,r.title,r.authors,...r.tags,topics[r.topic]].join(' ').toLowerCase();
- if(r.topic==='d')s+=' aigc 生成式人工智能检测 ai生成检测';
- if(r.topic==='w'||/watermark/.test(s))s+=' watermark 视觉水印 图像水印';
+ if(r.topic==='d')s+=' aigc ai detection synthetic media 生成式人工智能检测 ai视觉生成检测 ai生成检测';
+ if(r.topic==='w'||/watermark/.test(s))s+=' watermark watermarking 视觉水印 图像水印';
  if(r.topic==='p')s+=' privacy 隐私保护';
  for(const [re,label] of [[/deep.?fake|face forgery|伪造/,'deepfake 深伪 深度伪造 换脸'],[/diffusion/,'扩散模型'],[/video/,'视频'],[/image/,'图像 图片'],[/face|facial/,'人脸 面部'],[/localization/,'定位'],[/zero.shot/,'零样本'],[/benchmark|dataset/,'评测 基准 数据集'],[/anonym|de.ident/,'匿名化 去标识'],[/robust/,'鲁棒性'],[/explain/,'解释性'],[/training.free/,'免训练'],[/attribution/,'归因 溯源']])if(re.test(s))s+=' '+label;
  return normalize(s)+' '+normalize(r.venue+r.year)+' '+(r.venue==='ACM MM'?'mm'+r.year+' acmmm'+r.year:'')
@@ -113,13 +118,13 @@ const link=(url,body,css='',title='')=>`<a class="${css}" href="${text(url)}" ta
 function count(rows,t){return rows.filter(x=>x.topic===t).length}
 function topicTag(r,button=true){
  const el=button?'button':'span';
- return `<${el} class="tag ${r.topic}" ${button?'data-topic="'+r.topic+'"':''}>${icon(r.topic)}${topics[r.topic]}</${el}>`
+ return `<${el} class="tag ${r.topic}" ${button?'data-topic="'+r.topic+'"':''}>${icon(r.topic)}${button?shortTopics[r.topic]:topics[r.topic]}</${el}>`
 }
 function tags(r,button=true){
  return `<div class="tags">${topicTag(r,button)}${r.tags.slice(0,button?2:3).map(t=>button?`<button class="tag" data-tag="${text(t)}">${text(t)}</button>`:`<span class="tag">${text(t)}</span>`).join('')}</div>`
 }
 function bookmark(r){
- const on=saved.has(r.id),label=on?'取消收藏':'收藏论文';
+ const on=saved.has(r.id),label=on?'Unsave':'Save paper';
  return `<button class="icon bookmark" aria-label="${label}" title="${label}" aria-pressed="${on}" data-save="${r.id}">${icon('bookmark',20)}</button>`
 }
 function paper(r){
@@ -127,18 +132,18 @@ function paper(r){
  <div class="content">
  <h3><button class="paper-title" data-paper="${r.id}">${text(r.title)}</button></h3>
  <p class="authors" title="${text(r.authors)}">${text(r.authors)}</p>
- <div class="meta">${tags(r)}${r.pdf?link(r.pdf,icon('paper')+'PDF','related','打开论文 PDF'):''}${r.code?link(r.code,icon('github')+'代码','related','查看代码仓库'):''}</div>
+ <div class="meta">${tags(r)}${r.pdf?link(r.pdf,icon('paper')+'PDF','related','Open PDF'):''}${r.code?link(r.code,icon('github')+'Code','related','View code'):''}</div>
  </div>${bookmark(r)}</article>`
 }
 function group([k,rows]){
  const sections=keys.filter(t=>state.topic==='all'||state.topic===t).map(t=>{
    const papers=rows.filter(r=>r.topic===t);
    return `<details class="track" data-track="${t}" data-ids="${papers.map(r=>r.id).join(' ')}">
-    <summary><span class="track-title ${t}">${icon(t,18)}${topics[t]}</span><span class="total">${papers.length} 篇</span>${icon('down',16)}</summary>
+    <summary><span class="track-title ${t}">${icon(t,18)}${topics[t]}</span><span class="total">${paperCount(papers.length)}</span>${icon('down',16)}</summary>
     <div class="entries"></div></details>`
  }).join('');
  return `<details class="group" data-session="${text(k)}">
-  <summary class="group-head"><span class="group-title">${text(k)}</span><span class="total">${rows.length} 篇</span>${icon('down')}</summary>
+  <summary class="group-head"><span class="group-title">${text(k)}</span><span class="total">${paperCount(rows.length)}</span>${icon('down')}</summary>
   ${sections}</details>`
 }
 // Only render the papers when their research direction is opened.
@@ -150,12 +155,12 @@ $('results').addEventListener('toggle',e=>{
  if(!box.matches('.track')||!box.open)return;
  const list=box.querySelector('.entries');
  const rows=box.dataset.ids.split(' ').filter(Boolean).map(id=>byId.get(id));
- list.innerHTML=rows.length?rows.map(paper).join(''):'<p class="no-papers">本库暂无符合当前条件的论文。</p>'
+ list.innerHTML=rows.length?rows.map(paper).join(''):'<p class="no-papers">No papers match these filters in this topic.</p>'
 },true);
 function overview(groups,soon){
  const rows=groups.map(([k,a])=>`<tr><td><button data-jump="${text(k)}">${text(k)}</button></td>${keys.map(t=>`<td>${count(a,t)?`<button data-topic="${t}" data-jump="${text(k)}">${count(a,t)}</button>`:'–'}</td>`).join('')}<td><button data-jump="${text(k)}">${a.length}</button></td></tr>`).join('');
- return `<h2>会议总览</h2><p class="guide">点击会议或篇数查看论文。统计仅涵盖本库已收录的论文，每篇按一个主要方向计数。</p>
- <div class="table-wrap"><table><thead><tr><th>会议与年份</th><th>AI视觉生成检测</th><th>隐私保护</th><th>视觉水印</th><th>合计</th></tr></thead><tbody>${soon?'<tr><td><button data-act="soon">ACM MM 2027</button></td><td colspan="4" class="pending"><button data-act="soon">录用名单待公布</button></td></tr>':''}${rows}</tbody></table></div>`
+ return `<h2>Conference overview</h2><p class="guide">Choose a conference to explore its topics, or select a count to go straight to the papers. Each paper appears under one primary topic.</p>
+ <div class="table-wrap"><table><thead><tr><th>Conference &amp; year</th><th>AI Detection</th><th>Privacy</th><th>Watermarking</th><th>Total</th></tr></thead><tbody>${soon?'<tr><td><button data-act="soon">ACM MM 2027</button></td><td colspan="4" class="pending"><button data-act="soon">Accepted papers pending</button></td></tr>':''}${rows}</tbody></table></div>`
 }
 
 function render(){
@@ -165,17 +170,17 @@ function render(){
  $('clear').hidden=!state.q;$('shortcut').hidden=!!state.q;
  document.querySelectorAll('[data-view]').forEach(x=>x.dataset.view===mode?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));
  $('saved-count').textContent=saved.size||'';
- $('year').innerHTML=['',...years].map(y=>`<option value="${y}" ${String(y)===year?'selected':''}>${y?y+' 年':'全部年份'}</option>`).join('');
- $('topics').innerHTML=Object.entries(topics).map(([k,v])=>`<button data-topic="${k}" aria-pressed="${k===state.topic}">${icon(k)}${v}</button>`).join('');
+ $('year').innerHTML=['',...years].map(y=>`<option value="${y}" ${String(y)===year?'selected':''}>${y||'All years'}</option>`).join('');
+ $('topics').innerHTML=Object.entries(topics).map(([k,v])=>`<button data-topic="${k}" aria-pressed="${k===state.topic}" title="${v}">${icon(k)}${shortTopics[k]}</button>`).join('');
  const soonScope=(!venue||venue==='ACM MM')&&!savedMode;
  const pending=soonScope&&year==='2027'&&!data.some(x=>x.venue==='ACM MM'&&x.year===2027);
- $('summary').innerHTML=savedMode?'收藏保存在当前浏览器，可按会议和主题检索或导出。':`汇集 <strong>${venues.length}</strong> 个顶会的 <strong>${data.length}</strong> 篇论文，涵盖 AI视觉生成检测、隐私保护与视觉水印`;
- document.querySelector('h1').textContent=savedMode?'我的收藏':'视觉安全论文库';
+ $('summary').innerHTML=savedMode?'Search and export the papers you saved in this browser.':`Explore <strong>${paperCount(data.length)}</strong> from <strong>${venues.length} conferences</strong> on AI-generated content detection, privacy protection and visual watermarking.`;
+ document.querySelector('h1').textContent=savedMode?'Saved Papers':'Visual Security Papers';
  const pool=data.filter(r=>(!savedMode||saved.has(r.id))&&(!year||r.year===+year)&&(state.topic==='all'||r.topic===state.topic)&&query.words.every(w=>index.get(r.id).includes(w)));
  const venueScroll=$('venues').scrollLeft;
- $('venues').innerHTML=['',...venues].map(v=>`<button aria-pressed="${venue===v}" data-venue="${text(v)}">${text(v||'全部会议')}<small>${year==='2027'?(v==='ACM MM'?'待公布':'–'):pool.filter(r=>!v||r.venue===v).length}</small></button>`).join('');
+ $('venues').innerHTML=['',...venues].map(v=>`<button aria-pressed="${venue===v}" data-venue="${text(v)}">${text(v||'All venues')}<small>${year==='2027'?(v==='ACM MM'?'Pending':'–'):pool.filter(r=>!v||r.venue===v).length}</small></button>`).join('');
  $('venues').scrollLeft=venueScroll;
- $('venue-mobile').innerHTML=['',...venues].map(v=>`<option value="${text(v)}" ${v===venue?'selected':''}>${text(v||'全部会议')}${year==='2027'?'':'  ('+pool.filter(r=>!v||r.venue===v).length+')'}</option>`).join('');
+ $('venue-mobile').innerHTML=['',...venues].map(v=>`<option value="${text(v)}" ${v===venue?'selected':''}>${text(v||'All venues')}${year==='2027'?'':'  ('+pool.filter(r=>!v||r.venue===v).length+')'}</option>`).join('');
  document.querySelector('.soon').classList.toggle('active',pending);
  filtered=pool.filter(r=>!venue||r.venue===venue);
  $('export').disabled=!filtered.length;
@@ -187,16 +192,16 @@ function render(){
  }
  const groups=[...grouped];
  const active=state.q||venue||state.topic!=='all'||year;
- $('status').textContent=pending?'ACM MM 2027 录用名单待公布':`检索到 ${filtered.length} 篇论文`;
- $('active').innerHTML=active?`<span>${[text(venue),text(year),state.topic==='all'?'':topics[state.topic],query.words.length?'“'+text(query.remainder)+'”':''].filter(Boolean).join(' · ')}${pending?'':'　<strong>'+filtered.length+' 篇</strong>'}</span><button data-act="reset">清除筛选</button>`:'';
+ $('status').textContent=pending?'ACM MM 2027 accepted papers pending':`${paperCount(filtered.length)} found`;
+ $('active').innerHTML=active?`<span>${[text(venue),text(year),state.topic==='all'?'':topics[state.topic],query.words.length?'“'+text(query.remainder)+'”':''].filter(Boolean).join(' · ')}${pending?'':' · <strong>'+paperCount(filtered.length)+'</strong>'}</span><button data-act="reset">Clear filters</button>`:'';
  if(pending){
-  $('results').innerHTML=`<div class="empty">${icon('calendar')}<h2>ACM MM 2027 · 录用名单待公布</h2><p>会议将于 2027 年 11 月 8–12 日在香港举行。<br>截至 2026 年 12 月 30 日，官网尚未公布录用论文。三个方向的篇数均待确认。</p>
-  <div class="detail-actions"><button class="primary" data-jump="ACM MM 2026">查看 ACM MM 2026</button>${link('https://2027.acmmm.org/','会议官网','ghost')}</div></div>`;
+  $('results').innerHTML=`<div class="empty">${icon('calendar')}<h2>ACM MM 2027 · Accepted papers pending</h2><p>Hong Kong · November 8–12, 2027<br>As of December 30, 2026, the conference has yet to announce accepted papers. Topic counts will be available after the list is published.</p>
+  <div class="detail-actions"><button class="primary" data-jump="ACM MM 2026">Browse ACM MM 2026</button>${link('https://2027.acmmm.org/','Conference website','ghost')}</div></div>`;
  }else if(overviewMode&&groups.length){
   $('results').innerHTML=overview(groups,soonScope&&!year&&!state.q);
  }else if(!groups.length){
   const empty=savedMode&&!saved.size;
-  $('results').innerHTML=`<div class="empty">${icon(empty?'bookmark':'search')}<h2>${empty?'还没有收藏论文':'本库暂无匹配论文'}</h2><p>${empty?'点击论文右侧的书签图标，即可在这里查看。':'试试其他关键词、会议或年份。未收录不代表该届没有相关研究。'}</p><div class="detail-actions"><button class="ghost" data-act="${empty?'home':'reset'}">${empty?'浏览论文':'清除筛选'}</button></div></div>`;
+  $('results').innerHTML=`<div class="empty">${icon(empty?'bookmark':'search')}<h2>${empty?'No saved papers yet':'No matches in this collection'}</h2><p>${empty?'Select the bookmark beside a paper to keep it here.':'Try a different keyword, conference or year. Coverage varies by conference.'}</p><div class="detail-actions"><button class="ghost" data-act="${empty?'home':'reset'}">${empty?'Browse papers':'Clear filters'}</button></div></div>`;
  }else $('results').innerHTML=groups.map(group).join('');
 }
 function toast(s){
@@ -206,28 +211,31 @@ function toast(s){
 }
 function exportCSV(){
  if(!filtered.length)return;
- let rows=[['会议','年份','主题','论文标题','作者','关键词','论文链接','代码','收录依据','备注'],...filtered.map(r=>[r.venue,r.year,topics[r.topic],r.title,r.authors,r.tags.join(' / '),r.url,r.code,r.source,r.note])];
+ let rows=[['Conference','Year','Topic','Title','Authors','Keywords','Paper URL','PDF','Code','Source','Notes'],...filtered.map(r=>[r.venue,r.year,topics[r.topic],r.title,r.authors,r.tags.join(' / '),r.url,r.pdf,r.code,r.source,r.note])];
  const escape=x=>'"'+String(x??'').replace(/^([=+@-])/,"'$1").replaceAll('"','""')+'"';
  const blob=new Blob(['\uFEFF',rows.map(row=>row.map(escape).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'});
  const a=document.createElement('a');a.download='PaperScope-'+filtered.length+'.csv';a.href=URL.createObjectURL(blob);
  document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000);
- toast('已生成 '+filtered.length+' 篇论文的 CSV')
+ toast('Exported '+paperCount(filtered.length)+' to CSV')
 }
 function show(content){
  document.body.appendChild($('toast'));$('toast').hidden=true;
  dialog.innerHTML=content;dialog.showModal();dialog.scrollTop=0
 }
-function closeButton(){return `<button class="icon" data-act="close" aria-label="关闭">${icon('x',21)}</button>`}
+function closeButton(){return `<button class="icon" data-act="close" aria-label="Close">${icon('x',21)}</button>`}
 function about(){
- show(`<div class="hline"><h2 id="dialog-title">收录说明</h2>${closeButton()}</div>
- <div class="info"><p>本库精选 2023–2026 年视觉安全相关论文，按会议、年份和主要研究方向归类。更新日期为 2026 年 12 月 30 日。</p>
- <h3>三个研究方向</h3>
- <p>AI视觉生成检测包括合成图像或视频识别、深度伪造取证、局部篡改定位和生成模型溯源。隐私保护聚焦视觉数据、人脸身份和生成模型中的隐私风险。视觉水印涵盖嵌入、检测、鲁棒性与版权追踪。</p>
- <h3>数据与出处</h3>
- <p>参考 ${link('https://github.com/ant-research/Awesome-AIGC-Image-Video-Detection','Awesome AIGC Image/Video Detection')} 的目录和资源链接。论文元数据整理自会议论文集、${link('https://openaccess.thecvf.com/','CVF')}、${link('https://dblp.org/','DBLP')}、${link('https://openreview.net/','OpenReview')}、${link('https://github.com/papercopilot/paperlists','Paper Copilot')}、${link('https://github.com/Calvin1989/still-coming-soon','Still Coming Soon')} 及作者预印本。点击论文详情中的标题可打开论文页面。</p>
- <p>收录主会及正式数据集和评测赛道，按题名、关键词等筛选。交叉研究只计入一个主方向。各会议和年份覆盖程度不同，篇数仅为本站统计。预印本与最终出版版本可能有差异。</p>
- <h3>检索与收藏</h3>
- <p>可输入“ACM MM2026 水印”或用空格组合作者和关键词。收藏仅存于当前浏览器。导出会包含筛选结果中的全部论文。本站为静态索引，未来会议需在录用名单发布后另行更新。</p>
+ show(`<div class="hline"><h2 id="dialog-title">About PaperScope</h2>${closeButton()}</div>
+ <div class="info"><p>PaperScope collects visual security papers from 2023 to 2026. Choose a conference and year, then open a topic to browse the papers.</p>
+ <h3>Research topics</h3>
+ <p><strong>AI-Generated Content Detection</strong> covers synthetic images and videos, deepfakes, tamper localization and model attribution.</p>
+ <p><strong>Privacy Protection</strong> covers face anonymization, identity protection and privacy risks in visual data and generative models.</p>
+ <p><strong>Visual Watermarking</strong> covers watermark embedding and detection, robustness and copyright tracing.</p>
+ <h3>Coverage and sources</h3>
+ <p>We drew inspiration from ${link('https://github.com/ant-research/Awesome-AIGC-Image-Video-Detection','Awesome AIGC Image/Video Detection')}. Our records come from conference proceedings, ${link('https://openaccess.thecvf.com/','CVF')}, ${link('https://dblp.org/','DBLP')}, ${link('https://openreview.net/','OpenReview')}, ${link('https://github.com/papercopilot/paperlists','Paper Copilot')}, ${link('https://github.com/Calvin1989/still-coming-soon','Still Coming Soon')} and author preprints.</p>
+ <p>We select papers from main tracks and official dataset and benchmark tracks. Each paper counts once, under its primary topic. Coverage varies by year and venue. Open the title in a paper’s details to check the original record. Preprints may differ from published versions.</p>
+ <h3>Search and save</h3>
+ <p>Try “ACM MM 2026 watermark” or combine an author and a keyword. Bookmarks stay in this browser. The CSV export includes every filtered paper, even when its topic is collapsed.</p>
+ <p>We last updated this collection on December 30, 2026. We add future editions after the conferences announce accepted papers.</p>
  </div>`)
 }
 function bib(r){
@@ -243,14 +251,14 @@ function bib(r){
 }
 function detail(r){
  show(`<div class="hline"><span>${text(r.venue)} · ${r.year}</span>${closeButton()}</div>
- <h2 id="dialog-title">${link(r.url,text(r.title),'paper-link','打开论文页面')}</h2><p class="authors">${text(r.authors)}</p>
+ <h2 id="dialog-title">${link(r.url,text(r.title),'paper-link','Open paper page')}</h2><p class="authors">${text(r.authors)}</p>
  ${tags(r,false)}
- <div class="detail-actions">${r.pdf?link(r.pdf,icon('paper')+'PDF','primary'):''}${r.code?link(r.code,icon('github')+'代码','ghost'):''}<button class="ghost" data-save="${r.id}">${saved.has(r.id)?'取消收藏':'收藏'}</button></div>
- <details><summary>BibTeX 引用</summary><pre id="bib">${text(bib(r))}</pre><button class="ghost" data-act="copy">${icon('copy',16)}复制 BibTeX</button></details>`)
+ <div class="detail-actions">${r.pdf?link(r.pdf,icon('paper')+'PDF','primary'):''}${r.code?link(r.code,icon('github')+'Code','ghost'):''}<button class="ghost" data-save="${r.id}">${saved.has(r.id)?'Unsave':'Save'}</button></div>
+ <details><summary>BibTeX citation</summary><pre id="bib">${text(bib(r))}</pre><button class="ghost" data-act="copy">${icon('copy',16)}Copy BibTeX</button></details>`)
 }
 async function copy(){
- try{await navigator.clipboard.writeText($('bib').textContent);toast('已复制 BibTeX')}
- catch{const sel=getSelection();sel.removeAllRanges();sel.selectAllChildren($('bib'));toast('引用已选中，请按复制快捷键')}
+ try{await navigator.clipboard.writeText($('bib').textContent);toast('BibTeX copied')}
+ catch{const sel=getSelection();sel.removeAllRanges();sel.selectAllChildren($('bib'));toast('Citation selected. Use the copy shortcut.')}
 }
 function jump(k,topic){
  const year=k.slice(-4),venue=k.slice(0,-5);
@@ -280,7 +288,7 @@ function toggleSave(id,button){
  const adding=!saved.has(id);
  if(adding)saved.add(id);else saved.delete(id);
  try{localStorage.setItem('paperscope.saved.v1',JSON.stringify([...saved]));persist=true}catch{persist=false}
- if(dialog.open)button.textContent=adding?'取消收藏':'收藏';
+ if(dialog.open)button.textContent=adding?'Unsave':'Save';
  if(state.view==='saved'){
    const opened=new Map([...$('results').querySelectorAll('.group[open]')].map(box=>[box.dataset.session,[...box.querySelectorAll('.track[open]')].map(x=>x.dataset.track)]));
    render();
@@ -295,9 +303,9 @@ function toggleSave(id,button){
  else{
    $('saved-count').textContent=saved.size||'';
    const b=document.querySelector('article [data-save="'+id+'"]');
-   if(b){b.setAttribute('aria-pressed',String(adding));b.title=adding?'取消收藏':'收藏论文';b.setAttribute('aria-label',b.title)}
+   if(b){b.setAttribute('aria-pressed',String(adding));b.title=adding?'Unsave':'Save paper';b.setAttribute('aria-label',b.title)}
  }
- toast((adding?'已加入收藏':'已取消收藏')+(persist?'':'（仅本次有效）'))
+ toast((adding?'Paper saved':'Removed from saved papers')+(persist?'':' (this session only)'))
 }
 document.addEventListener('click',e=>{
  const el=e.target.closest('button,[data-act]');if(!el)return;
@@ -312,7 +320,10 @@ document.addEventListener('click',e=>{
     case 'copy':copy();break;
     case 'soon':change({...defaults(),year:'2027',venue:'ACM MM'});$('workspace').scrollIntoView();break;
     case 'reset':change({...defaults(),view:state.view});break;
-    case 'back':window.scrollTo(0,0);break;
+    case 'contact':case 'star-history':
+     $(d.act).focus({preventScroll:true});
+     $(d.act).scrollIntoView({block:'start'});break;
+    case 'back':document.querySelector('.logo').focus({preventScroll:true});window.scrollTo(0,0);break;
     case 'export':exportCSV();break
    }return
  }
